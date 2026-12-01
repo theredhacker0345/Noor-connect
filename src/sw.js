@@ -170,7 +170,18 @@ self.addEventListener('push', (event) => {
     return;
   }
 
-  const data = event.data.json();
+  let data;
+  try {
+    data = event.data.json();
+  } catch (error) {
+    console.warn('Service Worker: malformed push payload ignored', error);
+    return;
+  }
+  if (!data || typeof data !== 'object' || typeof data.title !== 'string') {
+    console.warn('Service Worker: push payload without a title ignored');
+    return;
+  }
+
   const options = {
     body: data.body,
     icon: '/icon-192x192.png',
@@ -194,7 +205,18 @@ self.addEventListener('notificationclick', (event) => {
 
   event.notification.close();
 
-  const urlToOpen = event.notification.data?.url || '/';
+  // A notification payload is untrusted: only same-origin URLs may be opened.
+  const rawUrl = event.notification.data?.url;
+  let target = new URL('/', self.location.origin);
+  if (typeof rawUrl === 'string' && !rawUrl.startsWith('//')) {
+    try {
+      const candidate = new URL(rawUrl, self.location.origin);
+      if (candidate.origin === self.location.origin) target = candidate;
+    } catch {
+      // Ignore malformed URLs and fall back to the home page.
+    }
+  }
+  const urlToOpen = target.href;
 
   event.waitUntil(
     clients.matchAll({ type: 'window', includeUncontrolled: true })
@@ -439,13 +461,23 @@ function formatTime(date) {
   return `${hours}:${minutes}`;
 }
 
-// Message handler from client
+// Message handler from client — only same-origin app clients may issue commands.
 self.addEventListener('message', (event) => {
+  let sourceOrigin = null;
+  try {
+    const sourceUrl = event.source && (event.source.url || event.source.scriptURL);
+    if (typeof sourceUrl === 'string') sourceOrigin = new URL(sourceUrl, self.location.origin).origin;
+  } catch {
+    // Malformed source URL — treat as foreign.
+  }
+  if (sourceOrigin !== self.location.origin) return;
   const data = event.data;
+  if (!data || typeof data !== 'object' || typeof data.type !== 'string') return;
+  const reply = event.ports?.[0];
 
   switch (data.type) {
     case 'GET_NOTIFICATION_HISTORY':
-      event.ports[0].postMessage({
+      reply?.postMessage({
         type: 'NOTIFICATION_HISTORY',
         data: notificationHistory
       });
@@ -453,7 +485,7 @@ self.addEventListener('message', (event) => {
 
     case 'CLEAR_NOTIFICATION_HISTORY':
       notificationHistory = [];
-      event.ports[0].postMessage({
+      reply?.postMessage({
         type: 'NOTIFICATION_HISTORY_CLEARED'
       });
       break;

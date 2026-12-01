@@ -146,7 +146,10 @@ class ServiceWorkerManager {
     if (!('serviceWorker' in navigator)) return;
 
     navigator.serviceWorker.addEventListener('message', (event) => {
+      // Only the app's own service worker may update in-memory history.
+      if (event.source !== navigator.serviceWorker.controller) return;
       const data = event.data;
+      if (!data || typeof data !== 'object' || data.type !== 'NOTIFICATION_HISTORY_UPDATE') return;
 
       switch (data.type) {
         case 'NOTIFICATION_HISTORY_UPDATE':
