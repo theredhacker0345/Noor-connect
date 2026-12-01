@@ -20,7 +20,8 @@ import java.util.Set;
  * - Immune to Doze mode (always fires on time)
  * - Immune to battery optimisation
  * - Shows ⏰ alarm icon in status bar (users expect this)
- * - Does NOT require USE_EXACT_ALARM or SCHEDULE_EXACT_ALARM permissions
+ * - Requires SCHEDULE_EXACT_ALARM on API 31+; when denied we fall back to
+ *   an inexact alarm and upgrade it via ExactAlarmPermissionReceiver
  * - No persistent foreground service needed
  *
  * Alarms are persisted in SharedPreferences so they can be restored
@@ -106,6 +107,14 @@ public final class NativeAdhanScheduler {
                 alarm.adhanUrl,
                 alarm.overrideSilent,
                 alarm.maxVolume);
+
+        if (!canUseExactAlarms(alarmManager)) {
+            Log.w(TAG, "Exact alarm permission not granted; adhan " + alarm.id + " may be delayed");
+            alarmManager.setAndAllowWhileIdle(
+                    AlarmManager.RTC_WAKEUP, alarm.triggerAtMillis, pendingIntent);
+            if (persist) persistAlarm(context, alarm);
+            return;
+        }
 
         // Create a PendingIntent that opens the app when user taps the alarm icon
         Intent showIntent = new Intent(context, MainActivity.class);

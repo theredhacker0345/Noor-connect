@@ -3,6 +3,7 @@ package com.noorconnect.app;
 import android.app.AlarmManager;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
+import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
@@ -149,9 +150,11 @@ public class MainActivity extends BridgeActivity {
             if (!canScheduleExactAlarms()) {
                 // Request the permission
                 Intent intent = new Intent(android.provider.Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM);
-                startActivityForResult(intent, EXACT_ALARM_PERMISSION_REQUEST);
-            } else {
-                // Permission already granted
+                try {
+                    startActivityForResult(intent, EXACT_ALARM_PERMISSION_REQUEST);
+                } catch (ActivityNotFoundException e) {
+                    Log.w("MainActivity", "Exact-alarm settings screen unavailable on this device", e);
+                }
             }
         }
     }
@@ -181,12 +184,11 @@ public class MainActivity extends BridgeActivity {
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == EXACT_ALARM_PERMISSION_REQUEST) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                if (canScheduleExactAlarms()) {
-                    // Permission granted; background work can now run without optimization limits.
-                }
-            }
+        if (requestCode == EXACT_ALARM_PERMISSION_REQUEST
+                && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+                && canScheduleExactAlarms()) {
+            // Upgrade the inexact alarms scheduled without the permission.
+            NativeAdhanScheduler.rescheduleAlarms(this);
         }
     }
 
