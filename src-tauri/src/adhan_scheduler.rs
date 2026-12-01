@@ -7,6 +7,9 @@
 //! enables the timers — so the adhan fires while the app is closed, survives
 //! reboots, and uses the same native mechanism every Linux desktop already
 //! trusts. Regeneration replaces the previous set wholesale.
+//!
+//! All IPC fields are untrusted: they are validated before reaching a path,
+//! a systemd unit, or an audio file.
 
 use std::fs;
 use std::path::PathBuf;
@@ -17,6 +20,10 @@ use serde::{Deserialize, Serialize};
 const UNIT_DIR_SUFFIX: &str = ".config/systemd/user";
 const DATA_DIR_SUFFIX: &str = ".local/share/NoorConnect/adhan";
 const UNIT_PREFIX: &str = "noor-adhan-";
+const MAX_ALARMS: usize = 100;
+const MAX_NAME_LEN: usize = 64;
+/// Base64 of the largest bundled adhan (~1.9 MB) is well under this cap.
+const MAX_AUDIO_BASE64: usize = 4 * 1024 * 1024;
 
 #[derive(Debug, Deserialize)]
 pub struct AdhanAlarm {
@@ -39,28 +46,91 @@ pub struct ScheduleResult {
     pub errors: Vec<String>,
 }
 
-fn home_dir() -> PathBuf {
-    PathBuf::from(std::env::var("HOME").unwrap_or_else(|_| "/root".into()))
+fn home_dir() -> Result<PathBuf, String> {
+    std::env::var_os("HOME")
+        .filter(|h| !h.is_empty())
+        .map(PathBuf::from)
+        .ok_or_else(|| "HOME is not set; cannot locate the systemd user directory".to_string())
 }
 
-fn unit_dir() -> PathBuf {
-    let mut p = home_dir();
+fn unit_dir() -> Result<PathBuf, String> {
+    let mut p = home_dir()?;
     p.push(UNIT_DIR_SUFFIX);
-    p
+    Ok(p)
 }
 
-fn audio_dir() -> PathBuf {
-    let mut p = home_dir();
+fn audio_dir() -> Result<PathBuf, String> {
+    let mut p = home_dir()?;
     p.push(DATA_DIR_SUFFIX);
-    p
+    Ok(p)
 }
 
-/// Safe slug for unit filenames: lowercase, alphanumerics only.
+/// Strip everything that could alter a systemd unit line or escape a directory.
+fn sanitize_text(input: &str, max_len: usize) -> String {
+    input
+        .chars()
+        .filter(|c| c.is_ascii_alphanumeric() || matches!(*c, ' ' | '-' | '_'))
+        .take(max_len)
+        .collect()
+}
+
 fn slugify(name: &str) -> String {
-    name.to_lowercase()
+    sanitize_text(name, MAX_NAME_LEN)
         .chars()
         .filter(|c| c.is_ascii_alphanumeric())
+        .flat_map(|c| c.to_lowercase())
         .collect()
+}
+
+/// Accept only the exact OnCalendar shape `YYYY-MM-DD HH:MM:SS`.
+/// Checking bytes first keeps the later string slices on ASCII boundaries.
+fn validate_calendar(at: &str) -> Result<(&str, &str), String> {
+    let b = at.as_bytes();
+    let separators = [4usize, 7, 10, 13, 16];
+    if b.len() != 19
+        || b[4] != b'-'
+        || b[7] != b'-'
+        || b[10] != b' '
+        || b[13] != b':'
+        || b[16] != b':'
+        || b.iter()
+            .enumerate()
+            .any(|(i, &c)| !separators.contains(&i) && !c.is_ascii_digit())
+    {
+        return Err(format!("invalid OnCalendar timestamp: {at:?}"));
+    }
+    Ok((&at[..10], &at[11..]))
+}
+
+/// Only the formats the app actually ships. Never let IPC choose a path component.
+fn validate_ext(ext: &str) -> Result<&str, String> {
+    if ext.eq_ignore_ascii_case("mp3") {
+        Ok("mp3")
+    } else {
+        Err(format!("unsupported audio extension: {ext:?}"))
+    }
+}
+
+/// Bound the payload and reject non-base64 bytes before decoding.
+fn validate_audio(audio: &str) -> Result<Vec<u8>, String> {
+    if audio.len() > MAX_AUDIO_BASE64 {
+        return Err(format!("audio payload too large: {} bytes", audio.len()));
+    }
+    if !audio.bytes().all(|b| {
+        b.is_ascii_alphanumeric() || matches!(b, b'+' | b'/' | b'=') || b.is_ascii_whitespace()
+    }) {
+        return Err("audio payload is not valid base64".to_string());
+    }
+    let decoded = base64_decode(audio);
+    if decoded.is_empty() {
+        return Err("audio payload decoded to zero bytes".to_string());
+    }
+    Ok(decoded)
+}
+
+/// systemd expands `%` specifiers in unit files; a literal `%` in a path must be doubled.
+fn escape_systemd_path(path: &str) -> String {
+    path.replace('%', "%%").replace('"', "\\\"")
 }
 
 /// Minimal base64 decoder (standard alphabet, ignores padding/whitespace).
@@ -111,7 +181,7 @@ pub fn service_unit(name: &str, date: &str, time: &str, audio_path: &str) -> Str
         name = name,
         date = date,
         time = time,
-        audio_path = audio_path
+        audio_path = escape_systemd_path(audio_path)
     )
 }
 
@@ -121,7 +191,6 @@ pub fn timer_unit(name: &str, date: &str, time: &str, unit_name: &str) -> String
          Description=Noor Connect Adhan timer - {name} ({date} {time})\n\n\
          [Timer]\n\
          OnCalendar={date} {time}\n\
-         Persistent=true\n\
          Unit={unit_name}\n\n\
          [Install]\n\
          WantedBy=timers.target\n",
@@ -142,8 +211,8 @@ fn systemctl_user(args: &[&str]) -> bool {
 }
 
 /// Remove every previous noor-adhan unit (files + enabled timer links).
-fn clear_stale_units() -> usize {
-    let dir = unit_dir();
+fn clear_stale_units() -> Result<usize, String> {
+    let dir = unit_dir()?;
     let mut cleared = 0;
     if let Ok(entries) = fs::read_dir(&dir) {
         let stale: Vec<PathBuf> = entries
@@ -165,59 +234,141 @@ fn clear_stale_units() -> usize {
             }
         }
     }
-    cleared
+    Ok(cleared)
 }
 
 /// Core scheduler — shared by the Tauri command and the CLI test mode.
 pub fn schedule_alarms(alarms: &[AdhanAlarm]) -> ScheduleResult {
     let mut errors: Vec<String> = Vec::new();
-    let cleared = clear_stale_units();
+    let cleared = match clear_stale_units() {
+        Ok(n) => n,
+        Err(e) => {
+            return ScheduleResult {
+                scheduled: 0,
+                cleared: 0,
+                daemon_reload_ok: false,
+                errors: vec![e],
+            }
+        }
+    };
 
-    let dir = unit_dir();
+    if alarms.len() > MAX_ALARMS {
+        errors.push(format!("too many alarms: {} (max {MAX_ALARMS})", alarms.len()));
+        return ScheduleResult {
+            scheduled: 0,
+            cleared,
+            daemon_reload_ok: false,
+            errors,
+        };
+    }
+
+    let dir = match unit_dir() {
+        Ok(d) => d,
+        Err(e) => {
+            errors.push(e);
+            return ScheduleResult {
+                scheduled: 0,
+                cleared,
+                daemon_reload_ok: false,
+                errors,
+            };
+        }
+    };
+    let adir = match audio_dir() {
+        Ok(d) => d,
+        Err(e) => {
+            errors.push(e);
+            return ScheduleResult {
+                scheduled: 0,
+                cleared,
+                daemon_reload_ok: false,
+                errors,
+            };
+        }
+    };
     if let Err(e) = fs::create_dir_all(&dir) {
         errors.push(format!("unit dir: {e}"));
-        return ScheduleResult { scheduled: 0, cleared, daemon_reload_ok: false, errors };
+        return ScheduleResult {
+            scheduled: 0,
+            cleared,
+            daemon_reload_ok: false,
+            errors,
+        };
     }
-    let adir = audio_dir();
     if let Err(e) = fs::create_dir_all(&adir) {
         errors.push(format!("audio dir: {e}"));
-        return ScheduleResult { scheduled: 0, cleared, daemon_reload_ok: false, errors };
+        return ScheduleResult {
+            scheduled: 0,
+            cleared,
+            daemon_reload_ok: false,
+            errors,
+        };
     }
 
     let mut scheduled = 0;
     let mut enabled_timers: Vec<String> = Vec::new();
 
     for alarm in alarms {
-        let slug = slugify(&alarm.name);
-        let compact_date: String = alarm.at.chars().take(10).filter(|c| *c != '-').collect();
-        let time_of_day = alarm.at.get(11..19).unwrap_or("00:00:00").to_string();
-        let compact_time: String = time_of_day.replace(':', "");
+        let safe_name = sanitize_text(&alarm.name, MAX_NAME_LEN);
+        if safe_name.is_empty() {
+            errors.push("alarm name is empty after validation".to_string());
+            continue;
+        }
+        let (date, time) = match validate_calendar(&alarm.at) {
+            Ok(parts) => parts,
+            Err(e) => {
+                errors.push(e);
+                continue;
+            }
+        };
+        let ext = match validate_ext(&alarm.ext) {
+            Ok(e) => e,
+            Err(e) => {
+                errors.push(e);
+                continue;
+            }
+        };
+        let decoded = match validate_audio(&alarm.audio) {
+            Ok(bytes) => bytes,
+            Err(e) => {
+                errors.push(format!("{}: {e}", alarm.name));
+                continue;
+            }
+        };
+
+        let slug = slugify(&safe_name);
+        let compact_date: String = date.chars().filter(|c| *c != '-').collect();
+        let compact_time: String = time.replace(':', "");
         let unit_base = format!("{UNIT_PREFIX}{slug}-{compact_date}-{compact_time}");
-        let audio_name = format!("{slug}.{}", alarm.ext);
+        let audio_name = format!("{slug}.{ext}");
 
         // Audio file: write only when changed (avoids rewriting MBs daily).
         let audio_path = adir.join(&audio_name);
-        let decoded = base64_decode(&alarm.audio);
         let needs_write = match fs::read(&audio_path) {
             Ok(existing) => existing != decoded,
             Err(_) => true,
         };
         if needs_write {
             if let Err(e) = fs::write(&audio_path, &decoded) {
-                errors.push(format!("audio {}: {e}", alarm.name));
+                errors.push(format!("audio {}: {e}", safe_name));
                 continue;
             }
         }
 
         let svc_name = format!("{unit_base}.service");
         let timer_name = format!("{unit_base}.timer");
-        if let Err(e) = fs::write(dir.join(&svc_name), service_unit(&alarm.name, &alarm.at[..10], &time_of_day, &audio_path.to_string_lossy()))
-        {
+        let audio_str = audio_path.to_string_lossy();
+        if let Err(e) = fs::write(
+            dir.join(&svc_name),
+            service_unit(&safe_name, date, time, &audio_str),
+        ) {
             errors.push(format!("write {svc_name}: {e}"));
             continue;
         }
-        if let Err(e) = fs::write(dir.join(&timer_name), timer_unit(&alarm.name, &alarm.at[..10], &time_of_day, &svc_name))
-        {
+        if let Err(e) = fs::write(
+            dir.join(&timer_name),
+            timer_unit(&safe_name, date, time, &svc_name),
+        ) {
             errors.push(format!("write {timer_name}: {e}"));
             continue;
         }
@@ -226,17 +377,42 @@ pub fn schedule_alarms(alarms: &[AdhanAlarm]) -> ScheduleResult {
     }
 
     let daemon_reload_ok = systemctl_user(&["daemon-reload"]);
+    if !daemon_reload_ok {
+        errors.push("systemctl --user daemon-reload failed".to_string());
+    }
     for t in &enabled_timers {
-        systemctl_user(&["enable", "--now", t]);
+        if !systemctl_user(&["enable", "--now", t]) {
+            errors.push(format!("failed to enable timer {t}"));
+        }
     }
 
-    ScheduleResult { scheduled, cleared, daemon_reload_ok, errors }
+    ScheduleResult {
+        scheduled,
+        cleared,
+        daemon_reload_ok,
+        errors,
+    }
 }
 
 pub fn clear_alarms() -> ScheduleResult {
-    let cleared = clear_stale_units();
+    let cleared = match clear_stale_units() {
+        Ok(n) => n,
+        Err(e) => {
+            return ScheduleResult {
+                scheduled: 0,
+                cleared: 0,
+                daemon_reload_ok: false,
+                errors: vec![e],
+            }
+        }
+    };
     let ok = systemctl_user(&["daemon-reload"]);
-    ScheduleResult { scheduled: 0, cleared, daemon_reload_ok: ok, errors: Vec::new() }
+    ScheduleResult {
+        scheduled: 0,
+        cleared,
+        daemon_reload_ok: ok,
+        errors: Vec::new(),
+    }
 }
 
 #[tauri::command]
@@ -266,7 +442,7 @@ mod tests {
 
     #[test]
     fn slugify_strips_non_alphanumeric() {
-        assert_eq!(slugify("Al-Fajr Adhān!"), " AlfajrAdhn".trim().to_lowercase().replace(' ', ""));
+        assert_eq!(slugify("Al-Fajr Adhān!"), "alfajradhn");
         assert_eq!(slugify("Fajr"), "fajr");
         assert_eq!(slugify("Maghrib 2"), "maghrib2");
     }
@@ -279,8 +455,71 @@ mod tests {
     }
 
     #[test]
+    fn calendar_accepts_exact_format_only() {
+        assert_eq!(
+            validate_calendar("2026-11-12 05:14:00").unwrap(),
+            ("2026-11-12", "05:14:00")
+        );
+        for bad in [
+            "",
+            "2026-11-12",
+            "../../../evil 00:00:00",
+            "2026-11-12 05:14:0é", // non-ASCII would panic on byte slicing
+            "2026-11-12T05:14:00",
+        ] {
+            assert!(validate_calendar(bad).is_err(), "accepted bad timestamp {bad:?}");
+        }
+    }
+
+    #[test]
+    fn ext_is_allowlisted() {
+        assert_eq!(validate_ext("mp3").unwrap(), "mp3");
+        assert_eq!(validate_ext("MP3").unwrap(), "mp3");
+        assert!(validate_ext("../../.bashrc").is_err());
+        assert!(validate_ext("mp3/../../evil").is_err());
+        assert!(validate_ext("sh").is_err());
+    }
+
+    #[test]
+    fn name_cannot_inject_unit_directives() {
+        let evil = "Fajr\nExecStart=/bin/sh -c evil\n";
+        assert_eq!(sanitize_text(evil, MAX_NAME_LEN), "FajrExecStartbinsh -c evil");
+        let unit = service_unit(
+            &sanitize_text(evil, MAX_NAME_LEN),
+            "2026-11-12",
+            "05:14:00",
+            "/tmp/adhan.mp3",
+        );
+        assert!(!unit.lines().any(|l| l.starts_with("ExecStart=/bin/sh")));
+    }
+
+    #[test]
+    fn oversized_and_invalid_audio_rejected() {
+        assert!(validate_audio(SAMPLE_AUDIO).is_ok());
+        assert!(validate_audio(&"A".repeat(MAX_AUDIO_BASE64 + 1)).is_err());
+        assert!(validate_audio("not@@base64").is_err());
+        assert!(validate_audio("").is_err());
+    }
+
+    #[test]
+    fn systemd_paths_escape_percent_specifiers() {
+        let unit = service_unit(
+            "Fajr",
+            "2026-11-12",
+            "05:14:00",
+            "/home/a%b/adhan.mp3",
+        );
+        assert!(unit.contains("/home/a%%b/adhan.mp3"));
+    }
+
+    #[test]
     fn service_unit_contains_exec_and_description() {
-        let s = service_unit("Fajr", "2026-11-12", "05:14:00", "/home/u/.local/share/NoorConnect/adhan/fajr.mp3");
+        let s = service_unit(
+            "Fajr",
+            "2026-11-12",
+            "05:14:00",
+            "/home/u/.local/share/NoorConnect/adhan/fajr.mp3",
+        );
         assert!(s.contains("Description=Noor Connect Adhan - Fajr (2026-11-12 05:14:00)"));
         assert!(s.contains("ExecStart=/usr/bin/mpv --really-quiet --no-video \"/home/u/.local/share/NoorConnect/adhan/fajr.mp3\""));
         assert!(s.starts_with("[Unit]"));
@@ -289,12 +528,24 @@ mod tests {
     }
 
     #[test]
-    fn timer_unit_points_to_service_and_uses_oncalendar() {
-        let s = timer_unit("Fajr", "2026-11-12", "05:14:00", "noor-adhan-fajr-20261112-051400.service");
-        
+    fn timer_unit_points_to_service_without_replaying_missed_alarms() {
+        let s = timer_unit(
+            "Fajr",
+            "2026-11-12",
+            "05:14:00",
+            "noor-adhan-fajr-20261112-051400.service",
+        );
         assert!(s.contains("OnCalendar=2026-11-12 05:14:00"));
         assert!(s.contains("Unit=noor-adhan-fajr-20261112-051400.service"));
-        assert!(s.contains("Persistent=true"));
+        assert!(!s.contains("Persistent=true")); // an adhan hours late is wrong
         assert!(s.contains("WantedBy=timers.target"));
+    }
+
+    #[test]
+    fn sample_alarm_still_well_formed() {
+        let alarm = sample_alarm("Fajr", "2026-11-12 05:14:00");
+        assert_eq!(validate_ext(&alarm.ext).unwrap(), "mp3");
+        assert!(validate_audio(&alarm.audio).is_ok());
+        assert!(validate_calendar(&alarm.at).is_ok());
     }
 }
