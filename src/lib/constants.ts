@@ -33,12 +33,8 @@ export const METAL_PRICE_CONSTANTS = {
   GOLD_PRICE_API: 'https://freegoldapi.com/data/latest.csv',
   GOLD_SILVER_RATIO_API: 'https://freegoldapi.com/data/gold_silver_ratio_enriched.csv',
 
-  // Islamic API endpoints
-  ZAKAT_NISAB_API: 'https://islamicapi.com/api/v1/zakat-nisab/',
-  FASTING_API: 'https://islamicapi.com/api/v1/fasting/',
-  RAMADAN_API: 'https://islamicapi.com/api/v1/ramadan/',
-  // API key is optional — when absent, all Islamic-API calls fall back to the offline fallback path.
-  ISLAMIC_API_KEY: (import.meta.env.VITE_ISLAMIC_API_KEY as string | undefined) ?? '',
+  // Islamic-API support was removed: an API key bundled into a client app is
+  // public, and every caller already has a complete offline fallback chain.
 
   // Storage keys
   CACHE_KEY: 'metal-prices-cache',

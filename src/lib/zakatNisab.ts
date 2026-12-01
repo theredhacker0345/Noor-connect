@@ -40,11 +40,6 @@ interface CachedNisab {
 }
 
 export class ZakatNisabService {
-  private static hasConfiguredApiKey(): boolean {
-    const apiKey = METAL_PRICE_CONSTANTS.ISLAMIC_API_KEY;
-    return Boolean(apiKey && apiKey.length > 0);
-  }
-
   /**
    * Get current Zakat Nisab values with caching
    */
@@ -60,58 +55,13 @@ export class ZakatNisabService {
         return cached;
       }
 
-      if (!this.hasConfiguredApiKey()) {
-        return this.getFallbackNisab(currency, standard, unit);
-      }
-
-      // Try to fetch from Islamic API
-      const apiData = await this.fetchFromIslamicAPI(currency, standard, unit);
-      this.saveToCache(apiData, currency, standard, unit);
-      return apiData;
+      const data = await this.getFallbackNisab(currency, standard, unit);
+      this.saveToCache(data, currency, standard, unit);
+      return data;
     } catch (error) {
-      console.warn('Failed to fetch Zakat Nisab from Islamic API, using fallback:', error);
+      console.warn('Failed to compute Zakat Nisab, using last-resort values:', error);
       return this.getFallbackNisab(currency, standard, unit);
     }
-  }
-
-  /**
-   * Fetch Nisab data from Islamic API
-   */
-  private static async fetchFromIslamicAPI(
-    currency: string,
-    standard: 'classical' | 'common',
-    unit: 'g' | 'oz'
-  ): Promise<ZakatNisabResponse> {
-    const apiKey: string = METAL_PRICE_CONSTANTS.ISLAMIC_API_KEY;
-    
-    // Skip API call if no API key is configured
-    if (!this.hasConfiguredApiKey()) {
-      throw new Error('Islamic API key not configured');
-    }
-
-    const url = new URL(METAL_PRICE_CONSTANTS.ZAKAT_NISAB_API);
-    url.searchParams.append('standard', standard);
-    url.searchParams.append('currency', currency.toLowerCase());
-    url.searchParams.append('unit', unit);
-    url.searchParams.append('api_key', apiKey);
-
-    const response = await fetch(url.toString());
-
-    if (!response.ok) {
-      throw new Error(`HTTP error: ${response.status}`);
-    }
-
-    const data: ZakatNisabResponse = await response.json();
-
-    if (data.status === 'error') {
-      throw new Error(data.message || 'Unknown API error');
-    }
-
-    if (data.code !== 200) {
-      throw new Error(`API returned code ${data.code}`);
-    }
-
-    return data;
   }
 
   /**

@@ -3,11 +3,6 @@
  * Fetches Ramadan 2026 fasting times, dua, and hadith from Islamic API with caching and fallback logic
  */
 
-import { METAL_PRICE_CONSTANTS } from './constants';
-
-// Warn once per session about the unconfigured Islamic API (see getRamadanData).
-let islamicApiFallbackWarned = false;
-
 export interface RamadanFastingTime {
   date: string;
   day: string;
@@ -92,18 +87,14 @@ export class IslamicRamadanAPI {
         return cached;
       }
 
-      // Fetch from Islamic Ramadan API
-      const apiData = await this.fetchFromRamadanAPI(latitude, longitude, method, options);
-      this.saveToCache(apiData, latitude, longitude, method);
-      this.cachedRamadanData = apiData;
-      return apiData;
+      // Islamic-API calls were removed (the key could never be private in a
+      // client bundle). The Aladhan/offline fallback is the single source.
+      const data = await this.getFallbackRamadanData(latitude, longitude, method);
+      this.saveToCache(data, latitude, longitude, method);
+      this.cachedRamadanData = data;
+      return data;
     } catch (error) {
-      // The API key is a build-time constant — when absent this fails on
-      // every mount of the Ramadan page. Warn once per session, not per call.
-      if (!islamicApiFallbackWarned) {
-        islamicApiFallbackWarned = true;
-        console.warn('Failed to fetch Ramadan data from Islamic API, using fallback:', error);
-      }
+      console.warn('Failed to compute Ramadan times, using last-resort values:', error);
       return this.getFallbackRamadanData(latitude, longitude, method);
     }
   }
@@ -156,58 +147,7 @@ export class IslamicRamadanAPI {
   }
 
   /**
-   * Fetch Ramadan data from Islamic API
-   */
-  private static async fetchFromRamadanAPI(
-    latitude: number,
-    longitude: number,
-    method: number,
-    options: {
-      calendar?: 'HJCoSA' | 'UAQ' | 'DIYANET' | 'MATHEMATICAL';
-      school?: 1 | 2;
-      format?: 12 | 24;
-      shifting?: -2 | -1 | 0 | 1 | 2;
-    }
-  ): Promise<RamadanResponse> {
-    const apiKey: string = METAL_PRICE_CONSTANTS.ISLAMIC_API_KEY;
-    
-    // Skip API call if no API key is configured
-    if (!apiKey) {
-      throw new Error('Islamic API key not configured');
-    }
-
-    const url = new URL(METAL_PRICE_CONSTANTS.RAMADAN_API);
-    url.searchParams.append('lat', latitude.toString());
-    url.searchParams.append('lon', longitude.toString());
-    url.searchParams.append('method', method.toString());
-    
-    if (options.calendar) url.searchParams.append('calender', options.calendar);
-    if (options.school) url.searchParams.append('school', options.school.toString());
-    if (options.format) url.searchParams.append('format', options.format.toString());
-    if (options.shifting) url.searchParams.append('shifting', options.shifting.toString());
-    url.searchParams.append('api_key', apiKey);
-
-    const response = await fetch(url.toString());
-
-    if (!response.ok) {
-      throw new Error(`HTTP error: ${response.status}`);
-    }
-
-    const data: RamadanResponse = await response.json();
-
-    if (data.status === 'error') {
-      throw new Error(data.message || 'Unknown API error');
-    }
-
-    if (data.code !== 200) {
-      throw new Error(`API returned code ${data.code}`);
-    }
-
-    return data;
-  }
-
-  /**
-   * Get fallback Ramadan data when API fails
+   * Get Ramadan data from Aladhan, with a local calculation as last resort
    */
   private static async getFallbackRamadanData(
     latitude: number,
