@@ -121,7 +121,6 @@ export default function QuranProgress() {
                         strokeDashoffset={`${2 * Math.PI * 48 * (1 - overallProgress?.percentage / 100)}`}
                         className="text-primary transition-all duration-500"
                         transform="rotate(-90 64 64)"
-                        transformOrigin="64 64"
                       />
                     </svg>
                     <div className="absolute inset-0 flex items-center justify-center">
