@@ -1,29 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
-    <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">qurango.net</domain>
-        <domain includeSubdomains="true">radiojar.com</domain>
-        <domain includeSubdomains="true">qurankareem.radio</domain>
-        <domain includeSubdomains="true">stream.radiojar.com</domain>
-        <domain includeSubdomains="true">backup.qurango.net</domain>
-    </domain-config>
-    
-    <!-- Allow cleartext traffic for development and specific radio domains -->
+    <!-- All app streams and APIs use HTTPS. Cleartext is disabled globally,
+         including radio/CDN hosts, to match the privacy-first promise. -->
     <base-config cleartextTrafficPermitted="false">
         <trust-anchors>
             <certificates src="system"/>
         </trust-anchors>
     </base-config>
-    
-    <!-- Allow specific radio domains to use cleartext -->
-    <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">radio-browser.info</domain>
-        <domain includeSubdomains="true">api.radio-browser.info</domain>
-        <domain includeSubdomains="true">all.api.radio-browser.info</domain>
-    </domain-config>
-    
-    <!-- Allow localhost for local Android asset loading -->
-    <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">localhost</domain>
-    </domain-config>
 </network-security-config>

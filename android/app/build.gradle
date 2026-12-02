@@ -94,8 +94,11 @@ task moveMushafImages {
             sourceDir.eachFile { file ->
                 if (file.name.endsWith('.webp')) {
                     def targetFile = new File(targetDir, file.name)
-                    targetFile.bytes = file.bytes
-                    copied++
+                    // Avoid rewriting identical files so repeated builds stay idempotent.
+                    if (!targetFile.exists() || targetFile.bytes != file.bytes) {
+                        targetFile.bytes = file.bytes
+                        copied++
+                    }
                 }
             }
             println "Copied ${copied} images to ${targetDir.absolutePath}"
