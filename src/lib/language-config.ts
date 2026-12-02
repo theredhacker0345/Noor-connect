@@ -5,7 +5,7 @@
  * Import from here instead of hard-coding codes elsewhere.
  */
 
-export type LanguageCode = 'en' | 'ar' | 'ur' | 'bn' | 'ru' | 'fr' | 'ko' | 'tr';
+export type LanguageCode = 'en' | 'ar' | 'ur' | 'bn' | 'ru' | 'fr' | 'ko' | 'tr' | 'zh';
 export type Direction = 'ltr' | 'rtl';
 
 export interface LanguageTypography {
@@ -94,6 +94,14 @@ export const LANGUAGES: Record<LanguageCode, LanguageConfig> = {
         dir: 'ltr',
         quranApiCode: 'tr',
         typography: { lineHeight: 1.5, fontSizeAdjust: '100%' },
+    },
+    zh: {
+        code: 'zh',
+        nativeLabel: '简体中文',
+        englishLabel: 'Chinese (Simplified)',
+        dir: 'ltr',
+        quranApiCode: 'zh',
+        typography: { lineHeight: 1.6, fontSizeAdjust: '100%' },
     },
 };
 

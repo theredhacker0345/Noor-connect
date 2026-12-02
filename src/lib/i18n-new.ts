@@ -12,6 +12,7 @@ import ruTranslations from '../locales/ru.json';
 import frTranslations from '../locales/fr.json';
 import koTranslations from '../locales/ko.json';
 import trTranslations from '../locales/tr.json';
+import zhTranslations from '../locales/zh.json';
 
 // Build i18next resources object
 const resources = {
@@ -23,6 +24,7 @@ const resources = {
   fr: { translation: frTranslations },
   ko: { translation: koTranslations },
   tr: { translation: trTranslations },
+  zh: { translation: zhTranslations },
 };
 
 // LanguageDetector was removed: setting `lng` below made it dead code — it never
