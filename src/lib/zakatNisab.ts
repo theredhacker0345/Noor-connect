@@ -1,6 +1,6 @@
 /**
  * Zakat Nisab Service
- * Fetches Zakat Nisab values from Islamic API with caching and fallback logic
+ * Computes Zakat Nisab values from local thresholds and live metal prices
  */
 
 import { METAL_PRICE_CONSTANTS } from './constants';

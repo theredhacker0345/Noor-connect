@@ -1,6 +1,6 @@
 /**
  * Islamic Ramadan API Service
- * Fetches Ramadan 2026 fasting times, dua, and hadith from Islamic API with caching and fallback logic
+ * Provides Ramadan fasting times from Aladhan with a local calculation fallback
  */
 
 export interface RamadanFastingTime {

@@ -284,7 +284,7 @@ export default function ZakatCalculator() {
   const silverPrice = metalPrices?.silverPricePerGram ||
     (METAL_PRICE_CONSTANTS.FALLBACK_SILVER_PRICE_PER_GRAM * (metalPrices?.exchangeRate || 1));
 
-  // Use nisab data from Islamic API when available, otherwise calculate from metal prices
+  // Nisab is computed on-device; live metal prices supply the spot rates
   const nisabGold = metalPrices?.nisabData?.data?.nisab_thresholds?.gold?.nisab_amount ||
     (METAL_PRICE_CONSTANTS.NISAB_GOLD_GRAMS * goldPrice);
   const nisabSilver = metalPrices?.nisabData?.data?.nisab_thresholds?.silver?.nisab_amount ||
@@ -402,7 +402,7 @@ export default function ZakatCalculator() {
                   </p>
                   {metalPrices?.nisabData && (
                     <p className="text-xs text-green-600 font-medium">
-                      ✓ Using Islamic API data ({metalPrices.nisabData.calculation_standard} standard)
+                      ✓ Nisab computed on-device ({metalPrices.nisabData.calculation_standard} standard)
                     </p>
                   )}
                 </div>

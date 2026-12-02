@@ -17,7 +17,7 @@ export interface MetalPrices {
   goldToSilverRatio?: number;
   currency?: string;
   exchangeRate?: number;
-  nisabData?: ZakatNisabResponse; // New field for Islamic API data
+  nisabData?: ZakatNisabResponse; // On-device computed nisab thresholds
 }
 
 interface CachedPrices {
@@ -59,13 +59,13 @@ export class MetalPricesService {
       // If we have metal prices, use them; otherwise use fallback
       const finalPrices = prices || await this.getFallbackPrices(currency);
 
-      // If we have nisab data from Islamic API, update the nisab values
+      // Apply on-device computed nisab values when available
       if (nisab && nisab.status === 'success') {
         finalPrices.goldNisab = nisab.data.nisab_thresholds.gold.nisab_amount;
         finalPrices.silverNisab = nisab.data.nisab_thresholds.silver.nisab_amount;
         finalPrices.nisabData = nisab;
         
-        // Update source if we have Islamic API data
+        // Mark the source as data-backed when nisab values are available
         if (finalPrices.source === 'fallback' && nisab) {
           finalPrices.source = 'api'; // We have some API data now
         }
