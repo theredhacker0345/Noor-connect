@@ -32,6 +32,8 @@ export default defineConfig(({ mode }) => ({
     },
     esbuild: {
       target: 'es2015',
+      // Production bundles keep zero console noise; dev builds stay verbose.
+      drop: ['console', 'debugger'],
       supported: {
         'optional-chaining': false,
         'nullish-coalescing': false,

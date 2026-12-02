@@ -165,16 +165,23 @@ export function useOfflineQuran(): UseOfflineQuranReturn {
     try {
       setError(null);
       
-      // In a real implementation, this would download from an API
-      // For now, we'll create a mock audio segment
+      // Offline cache is surah-level: download the real full-surah MP3 from
+      // the verified reciter directory. fromVerse/toVerse are kept for API
+      // compatibility but do not narrow a reciter's single-file recording.
+      const { QURAN_AUDIO_API } = await import('../lib/quran-audio');
+      const reciter = QURAN_AUDIO_API.RECITER_AUDIO_MAP[7]; // Mishary Alafasy (app default)
+      const url = `${reciter.url}/${surahNumber}.mp3`;
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`Audio download failed (${response.status})`);
+      const blob = await response.blob();
       const segment: AudioSegment = {
         surahNumber,
         fromVerse,
         toVerse: toVerse || fromVerse,
-        url: `https://example.com/audio/${surahNumber}/${fromVerse}-${toVerse || fromVerse}.mp3`,
-        size: 1024 * 1024, // 1MB mock size
+        url,
+        size: blob.size,
         downloaded: true,
-        blob: new Blob(['mock audio data'], { type: 'audio/mpeg' })
+        blob
       };
 
       await offlineQuranStorage.cacheAudioSegment(segment);
