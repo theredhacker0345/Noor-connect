@@ -1,5 +1,4 @@
 import { Capacitor } from '@capacitor/core';
-import { BackgroundRunner } from '@capacitor/background-runner';
 import { offlineSyncService } from './offline-sync-service';
 import { offlineQuranStorage } from './offline-quran-storage';
 
@@ -64,13 +63,9 @@ export class BackgroundSyncManager {
       return false;
     }
 
-    // Check if BackgroundRunner plugin is available
-    try {
-      // Use a more compatible approach to check plugin availability
-      return typeof BackgroundRunner !== 'undefined';
-    } catch {
-      return false;
-    }
+    // The native BackgroundRunner plugin is not bundled (FOSS build), so
+    // background tasks are unavailable; the service worker handles periodic work.
+    return false;
   }
 
   private async loadConfig(): Promise<void> {

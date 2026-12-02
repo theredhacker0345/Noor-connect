@@ -9,7 +9,12 @@ import { getAllCollections } from "@/data/hadith-collections";
 import { PageTransition } from "@/components/PageTransition";
 import { useI18n } from "@/hooks/useI18n";
 import i18n from "@/lib/i18n-new";
-import type { HadithItem } from '@/data/hadith.json';
+interface HadithItem {
+  text: string;
+  translation?: string;
+  source?: string;
+  number?: string | number;
+}
 
 interface HadithData {
   hadith: string;
@@ -284,7 +289,7 @@ const Hadith = () => {
         ) : (
           <Card className="p-8 text-center space-y-4 bg-card border-border/40 shadow-sm">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground">{t('unableToLoadHadith')}</p>
-            <Button onClick={fetchHadith} variant="outline" className="bg-[#1A1A1A] text-white hover:bg-[#333333] border-border/40 font-bold rounded-xl px-6 h-12">
+            <Button onClick={() => fetchHadith()} variant="outline" className="bg-[#1A1A1A] text-white hover:bg-[#333333] border-border/40 font-bold rounded-xl px-6 h-12">
               {t('tryAgain')}
             </Button>
           </Card>

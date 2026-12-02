@@ -164,7 +164,6 @@ export const cleanupMemory = (): void => {
   
   // Trigger garbage collection if available (Chrome dev tools)
   try {
-    // @ts-expect-error - window.gc is Chrome DevTools only
     window.gc();
   } catch {
     // Ignore if gc is not available

@@ -73,7 +73,7 @@ export function loadEnglishIndex(onProgress?: (pct: number) => void): Promise<vo
         const resp = await fetch("/data/hadith-index-en.bin");
         if (!resp.ok) throw new Error(`en index fetch failed: ${resp.status}`);
         const total = Number(resp.headers.get("content-length")) || 0;
-        if (!resp.body || !total) return (await resp.arrayBuffer()).buffer;
+        if (!resp.body || !total) return await resp.arrayBuffer();
         const reader = resp.body.getReader();
         const chunks: Uint8Array[] = [];
         let received = 0;
@@ -115,7 +115,7 @@ export function loadVerifierIndex(onProgress?: (pct: number) => void): Promise<v
         const resp = await fetch("/data/hadith-index.bin");
         if (!resp.ok) throw new Error(`index fetch failed: ${resp.status}`);
         const total = Number(resp.headers.get("content-length")) || 0;
-        if (!resp.body || !total) return new Uint32Array((await resp.arrayBuffer()).buffer).buffer;
+        if (!resp.body || !total) return await resp.arrayBuffer();
         const reader = resp.body.getReader();
         const chunks: Uint8Array[] = [];
         let received = 0;
@@ -159,7 +159,7 @@ export async function verifyHadithText(text: string): Promise<HadithVerifyResult
   // Two corpora: Arabic matn (always) and English translations (loaded only
   // when the paste contains latin words — keeps Arabic-only users at a 5 MB
   // download instead of 10 MB).
-  const arabicWords = (text.match(/[\u0600-\u06FF]+/g) || []).filter(w => w.length >= 2).length;
+  const arabicWords = (text.match(/[\u0600-\u06FF]+/g) ?? ([] as string[])).filter(w => w.length >= 2).length;
   const latinWords = (text.match(/[A-Za-z]{2,}/g) || []).length;
   const wantsEnglish = latinWords >= 3;
 
@@ -210,7 +210,7 @@ export async function verifyHadithText(text: string): Promise<HadithVerifyResult
   // Arabic matn scan
   const arabicSet = shingles(normalizeArabic(text));
   if (arabicSet.size > 0 && indexState) {
-    scanIndex(minhashSignature(arabicSet), arabicSet.size, indexState.bin, indexState.manifest);
+    scanIndex(minhashSignature(arabicSet), arabicSet.size, indexState.bin, indexState.manifest, "ar");
   }
 
   // English translation scan (lazy-loads the second index on first use)

@@ -322,7 +322,7 @@ const Heatmap = memo(function Heatmap({ cells, monthLabels, onSelect }: HeatmapP
 });
 
 interface MonthBarsProps {
-  bars: { key: string; ratio: number; isToday: boolean; day: number }[];
+  bars: { key: string; ratio: number; isToday: boolean }[];
   startLabel: string;
   endLabel: string;
 }

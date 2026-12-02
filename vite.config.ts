@@ -1,4 +1,5 @@
-import { defineConfig } from "vite";
+import { defineConfig, type ViteDevServer } from "vite";
+import type { IncomingMessage, ServerResponse } from "http";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import fs from "fs";
@@ -89,8 +90,8 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     {
       name: 'serve-android-assets',
-      configureServer(server) {
-        server.middlewares.use('/android_asset/mushaf', (req, res, next) => {
+      configureServer(server: ViteDevServer) {
+        server.middlewares.use('/android_asset/mushaf', (req: IncomingMessage, res: ServerResponse, next: () => void) => {
           const urlPath = req.url?.split('?')[0] || '';
           const filePath = path.join(__dirname, 'android/app/src/main/assets/mushaf', urlPath);
           if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {

@@ -490,6 +490,8 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
           isVertical={isVertical}
           toggleLayout={toggleLayout}
           downloadPdf={downloadPdf}
+          focusMode={focusMode}
+          onToggleFocus={() => setFocusMode(!focusMode)}
         />
         <div className="flex-1 flex items-center justify-center">
           <div className="text-center">
@@ -515,6 +517,8 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
           isVertical={isVertical}
           toggleLayout={toggleLayout}
           downloadPdf={downloadPdf}
+          focusMode={focusMode}
+          onToggleFocus={() => setFocusMode(!focusMode)}
         />
         <div className="flex-1 flex items-center justify-center px-4">
           <div className="text-center max-w-md">
@@ -572,6 +576,8 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
           isVertical={isVertical}
           toggleLayout={toggleLayout}
           downloadPdf={downloadPdf}
+          focusMode={focusMode}
+          onToggleFocus={() => setFocusMode(!focusMode)}
         />
 
         {/* Content - Embedded online reader */}

@@ -42,12 +42,12 @@ const containerVariants = {
 
 const moodCardVariants = {
   hidden: { opacity: 0, y: 16 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.3, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.3, ease: "easeOut" as const } },
 };
 
 const viewerTextVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" as const } },
 };
 
 export default function IslamicRemedies() {
@@ -231,7 +231,7 @@ export default function IslamicRemedies() {
         <AppBar
           title={t("islamicWellness") || "Islamic Wellness"}
           showBack={true}
-          action={
+          actions={
             <button onClick={() => navigate("/remedy-favorites")} className="relative">
               <Heart className="w-5 h-5 text-foreground/80" />
               {favorites.length > 0 && (

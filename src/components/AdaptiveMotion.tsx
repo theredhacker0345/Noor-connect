@@ -3,7 +3,7 @@ import { motion, HTMLMotionProps } from 'framer-motion';
 import { useAnimationTier } from '@/hooks/useAnimationTier';
 
 interface AdaptiveMotionProps extends HTMLMotionProps<'div'> {
-  disableOn?: ('minimal' | 'low' | 'medium')[];
+  disableOn?: ('minimal' | 'low' | 'medium' | 'high')[];
   fallback?: React.ReactNode;
   forceAnimate?: boolean;
   staggerDelay?: number;
@@ -31,7 +31,7 @@ export const AdaptiveMotion = forwardRef<HTMLDivElement, AdaptiveMotionProps>(
     const isDisabled = disableOn.includes(tier.tier) && !forceAnimate;
 
     if (isDisabled && !shouldAnimate) {
-      return <div ref={ref} style={style} {...props}>{fallback ?? children}</div>;
+      return <div ref={ref} style={style as React.CSSProperties} {...(props as unknown as React.HTMLAttributes<HTMLDivElement>)}>{fallback ?? (children as React.ReactNode)}</div>;
     }
 
     const maxStaggerAllowed = Math.min(maxStagger, tier.staggerLimit);
@@ -57,7 +57,7 @@ export const AdaptiveMotion = forwardRef<HTMLDivElement, AdaptiveMotionProps>(
         animate={animateProps}
         transition={transitionProps}
         initial={shouldAnimate ? { opacity: 0, y: 20 * stagger } : false}
-        exit={shouldAnimate ? { opacity: 0, y: -10 * stagger } : false}
+        exit={shouldAnimate ? { opacity: 0, y: -10 * stagger } : undefined}
         {...props}
       >
         {children}
@@ -73,7 +73,7 @@ interface AdaptiveMotionListProps {
   renderItem: (item: any, index: number, isLowEnd: boolean) => React.ReactNode;
   staggerDelay?: number;
   maxStagger?: number;
-  disableOn?: ('minimal' | 'low' | 'medium')[];
+  disableOn?: ('minimal' | 'low' | 'medium' | 'high')[];
   fallback?: React.ReactNode;
 }
 

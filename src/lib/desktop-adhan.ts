@@ -77,6 +77,7 @@ export async function scheduleDesktopAdhan(): Promise<{ scheduled: number; error
     const { getEffectiveAladhanMethodId } = await import("./prayer-method-resolver");
     const { AladhanAPI } = await import("./aladhan-api");
     const { zonedWallTimeToDate } = await import("./tz-time");
+    const { getMadhab } = await import("./storage");
 
     const config = adhanService.getAdhanConfig();
 
@@ -168,9 +169,9 @@ export async function scheduleDesktopAdhanIfChanged(): Promise<void> {
   }
 
   try {
-    const { getAdhanService } = await import("./adhan-service");
+    const { adhanService } = await import("./adhan-service");
     const { AladhanAPI } = await import("./aladhan-api");
-    const config = getAdhanService().getAdhanConfig();
+    const config = adhanService.getAdhanConfig();
     const locationRaw = localStorage.getItem("location-storage");
     const now = new Date();
     const dayData = locationRaw

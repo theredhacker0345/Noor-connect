@@ -134,7 +134,7 @@ function runWebGLBenchmark(): Promise<{ fps: number; jankScore: number }> {
     canvas.style.cssText = 'position:fixed;top:-200px;';
     document.body.appendChild(canvas);
     
-    const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+    const gl = (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')) as WebGLRenderingContext | null;
     if (!gl) {
       document.body.removeChild(canvas);
       resolve({ fps: 0, jankScore: 1 });
@@ -266,7 +266,7 @@ function getInitialTier(): AnimationTier['tier'] {
   // Apply early blur suppression immediately based on hardware hints,
   // before the async benchmark resolves (~1-2s later).  This closes the
   // "jank window" on the first scroll after cold boot.
-  if (tier === 'low' || tier === 'minimal') {
+  if (tier === 'low') {
     if (typeof document !== 'undefined') {
       document.documentElement.classList.add('reduce-blur');
       document.documentElement.dataset.animationTier = tier;
@@ -341,7 +341,9 @@ function createTierObject(tier: AnimationTier['tier'], fps: number, reasons: str
   };
 }
 
-export function useAnimationTier(): AnimationTier {
+export function useAnimationTier(): AnimationTier & {
+  onFPSChange: (callback: (fps: number) => void) => () => void;
+} {
   const [tier, setTier] = useState<AnimationTier>(() => createTierObject(currentTier, 60, ['Initial']));
   const [benchmarkDone, setBenchmarkDone] = useState(false);
 

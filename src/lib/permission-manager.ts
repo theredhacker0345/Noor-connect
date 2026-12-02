@@ -5,7 +5,9 @@
 
 import { unifiedNotifications } from './unified-notifications';
 import { GeolocationService } from './geolocation-service';
-import { App } from '@capacitor/app';
+import { Capacitor } from '@capacitor/core';
+
+const SettingsBridge = Capacitor.registerPlugin<{ open: () => Promise<void> }>('SettingsPlugin');
 
 export type PermissionType = 'location' | 'notifications';
 
@@ -231,7 +233,7 @@ class PermissionManager {
   async openSettings(type: PermissionType): Promise<boolean> {
     if (this.platform === 'mobile') {
       try {
-        await App.openSettings();
+        await SettingsBridge.open();
         return true;
       } catch (e) {
         console.warn('Failed to open app settings:', e);
