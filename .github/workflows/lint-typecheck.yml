@@ -27,4 +27,9 @@ jobs:
         run: npm run lint
 
       - name: TypeScript type check
-        run: npx tsc --noEmit
+        run: |
+          npx tsc --noEmit -p tsconfig.app.json
+          npx tsc --noEmit -p tsconfig.node.json
+
+      - name: Unit tests
+        run: npm test -- --run

@@ -12,6 +12,7 @@
     "build": "npm run version:sync && vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
+    "test": "vitest",
     "preview": "vite preview",
     "version:sync": "node scripts/sync-version.js",
     "import:hadith": "node scripts/import-hadith-data.js",
@@ -124,6 +125,12 @@
     "typescript-eslint": "^8.38.0",
     "vite": "^5.4.19",
     "vite-plugin-compression": "^0.5.1",
-    "vite-plugin-pwa": "^1.1.0"
+    "vite-plugin-pwa": "^1.1.0",
+    "vitest": "^2.1.9"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "@swc/core@1.13.2": true,
+    "core-js@3.49.0": true
   }
 }
