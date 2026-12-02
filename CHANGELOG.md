@@ -8,6 +8,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+- **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).
+- **Android**: bundled adhan URLs no longer get a double `public/` prefix, so the selected muezzin actually plays.
+- **Android**: honour `SCHEDULE_EXACT_ALARM` correctly and upgrade inexact alarms when permission is granted.
+- **Desktop**: validate all Tauri adhan-command input before touching the filesystem; enable a real CSP.
+- **Service worker**: validate message sources and restrict notification clicks to same-origin URLs.
+- **Security**: remove the public client-side Islamic API key; disable OS cloud backup of app data.
+- **Build**: fix all TypeScript errors, remove dead code and broken scripts, make CI typechecking/testing/auditing effective.
+
+### Added
+- Simplified Chinese locale (9 languages total) with fully synced keys.
+- Vitest unit tests for Hijri math, prayer times, non-repeating pickers and the Hadith MinHash core.
+
 ## [2.6.0] - 2026-11-10
 
 ### 🔍 Hadith Verifier (new feature)

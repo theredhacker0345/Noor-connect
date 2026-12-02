@@ -58,6 +58,22 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 ### 🙏 Credits
 - **Daniel** joined as a feedback contributor — both critical Android bugs above were found and reported by him. Credited in Settings → About
 
+## 🛠️ Maintenance Notes (this tree)
+
+A quality pass on top of v2.6.0 fixed the following, with a review → fix → review → commit cycle per item:
+
+- **Android data loss on upgrade** — the WebView data directory is no longer versioned, so localStorage (settings, progress, bookmarks, backups) survives app updates.
+- **Selected adhan never played** — removed a double `public/` prefix that made every non-default adhan fall back to the bundled Makkah recording.
+- **Exact-alarm permission** — now checked before requesting exact alarms; inexact alarms are upgraded when permission is granted (settings result or system broadcast).
+- **Tauri desktop IPC** — adhan command input is validated (extension allowlist, strict timestamp, sanitized unit text, bounded payloads); a real CSP replaces the disabled one.
+- **Service worker** — messages are accepted only from same-origin clients and notification clicks can only open same-origin URLs.
+- **Privacy defaults** — OS cloud backup off on Android, unused background-location permission removed, receivers unexported, cleartext traffic disabled.
+- **Security hygiene** — the client-side Islamic API key and its endpoints were removed (offline fallbacks are the single source); `jspdf` upgraded to v3.
+- **Build & tests** — all TypeScript errors fixed, dead code removed, broken npm scripts removed, real CI typechecking, 13 Vitest unit tests, CodeQL now scans Rust, and production bundles drop console noise.
+- **Languages** — Simplified Chinese added, bringing the UI to 9 fully synced locales.
+
+Run `npm ci && npm test -- --run && npm run build` to verify locally.
+
 ## 🗂️ Feature Index
 
 | Feature Area | One-line Summary | Documentation |
@@ -95,7 +111,7 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 | ☑️ Eid Checklist | Preparation checklists for Eid al-Fitr and Eid al-Adha | [Eid Checklist](#eid-checklist) |
 | 🎛️ Services Hub | One-tap launcher for every feature, with seasonal cards | [Services Hub](#services-hub) |
 | 🔐 Backup & Data Safety | Auto-backup every 20 minutes, one-tap restore, update safety | [Backup, Restore and Data Safety](#backup-restore-and-data-safety) |
-| 🌍 Languages | 7 languages with full RTL, locale-aware formatting | [Languages and Accessibility](#languages-and-accessibility) |
+| 🌍 Languages | 9 languages with full RTL, locale-aware formatting | [Languages and Accessibility](#languages-and-accessibility) |
 | ⚙️ Settings | 12 modular settings sections, gender profiles, haptics | [Settings and Personalization](#settings-and-personalization) |
 
 ---
@@ -192,7 +208,7 @@ The adhan is a first-class citizen, on web and natively on Android.
 A rich local-notification engine (no push server, nothing leaves your phone) keeps you on your deen throughout the day:
 
 - **Prayer notifications with quotes**: each prayer notification carries rotating quotes from the Qur'an and authentic hadith, with **action buttons** — ⏹ Stop Adhan and 🕌 Open App — on both native Android and PWA notifications.
-- **Prayer End Reminder**: an optional alert a few minutes before each prayer's valid time ends ("Asr ends in 15 minutes") — one-tap switch on the Profile page, lead time selectable (10/15/20/30 min) under Settings → Notifications; end boundaries follow the fiqh rule shown on the home cards (Fajr → sunrise, others → next prayer, Isha → Islamic midnight / dawn for Hanafi). Fully local scheduling, localized in all 7 languages.
+- **Prayer End Reminder**: an optional alert a few minutes before each prayer's valid time ends ("Asr ends in 15 minutes") — one-tap switch on the Profile page, lead time selectable (10/15/20/30 min) under Settings → Notifications; end boundaries follow the fiqh rule shown on the home cards (Fajr → sunrise, others → next prayer, Isha → Islamic midnight / dawn for Hanafi). Fully local scheduling, localized in all 9 languages.
 - **Night & day sunnah reminders**: Tahajjud prompts during the last third of the night, mid-morning Salat al-Duha alerts, Monday & Thursday sunnah-fasting reminders, an evening daily-Quran tilawat goal nudge, and bedtime Azkar (Ayatul Kursi and the protection surahs) plus rotating Islamic sleep reminders anchored to your Isha time.
 - **Friday Kahf reminder**, daily ayah/hadith, dhikr reminders, and morning/evening adhkar notifications.
 - **Ramadan**: Suhoor and Iftar countdown notifications (deterministic IDs so they update in place, and a boot-time safety clear that sweeps away ghost reminders outside Ramadan).
@@ -364,11 +380,11 @@ A unified backup service (v2.1) consolidates three generations of legacy backup 
 - **Always-on auto-backup**: a snapshot runs immediately at boot, then every 20 minutes of app use and on app close; the latest snapshot is kept and offered back automatically after a reinstall (first-launch restore prompt).
 - **Complete capture**: all localStorage keys, Capacitor Preferences, e-book metadata, Seerah/Qisas/Hadith progress, the quiz economy, sleep settings, global player state and Eid checklists — within sensible size budgets (4 MB native, 1.2 MB web).
 - **Real export on Android**: the export button opens the system share sheet, so you can save your backup to Downloads, Drive or Files; imports verify integrity, warn when importing older data over newer, and recover partially from failures with plain-language reports.
-- **Android Auto Backup** is wired via `backup_rules.xml` + `data_extraction_rules.xml` (WebView storage and preferences included, caches excluded to respect the 25 MB quota).
+- **No OS-level cloud backup**: `android:allowBackup="false"` keeps your spiritual data on the device. The app's own local auto-backup/restore above remains fully available.
 - **Update safety**: a boot-time, read-only check records app version changes and logs diagnostics if user data ever appears empty after an update — it never modifies anything. When storage pressure strikes, the app clears **only re-downloadable caches** (surah lists, reciter directory, daily content, cached times and rates); bookmarks, Quran progress, tasbeeh counts, notes, history and settings are never deleted.
 
 #### Languages and Accessibility
-- **7 interface languages**: English, Arabic, Urdu, Bengali, Russian, French and Korean — over 410 translated keys each, kept in sync, including notification strings.
+- **9 interface languages**: English, Arabic, Urdu, Bengali, Russian, French, Korean, Turkish and Simplified Chinese — over 1,200 translated keys each, kept in sync, including notification strings.
 - **Full right-to-left layout** for Arabic and Urdu with a dedicated RTL stylesheet and locale-aware time/number formatting throughout.
 - **Accessibility & comfort**: `prefers-reduced-motion` is respected, a global animation toggle, an animation-tier system that benchmarks your device once per session, and honest haptics — devices without a vibration motor are detected (via the W3C Vibration API contract, which desktop browsers fail) and told plainly that vibration won't work.
 

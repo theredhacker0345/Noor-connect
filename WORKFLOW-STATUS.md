@@ -1,55 +1,35 @@
-# GitHub Actions APK Build Status
+# CI Workflow Status
 
-## Current Workflow Files
+## Current workflows
 
-There are currently **3 APK build workflows** in this repository:
+The repository uses **GitHub Actions** for PR quality gates and releases, plus a **GitLab CI** pipeline that builds a test APK.
 
-### 1. `.github/workflows/build-apk.yml` (65 lines)
-**Status**: ❌ **Inactive/Problematic**
-- Simple workflow that validates keystore exists in repo
-- ❌ **Issue**: Not designed for GitHub secrets, expects keystore in repo
-- ❌ **Keystore location**: `android/noorconnectjks` (repo file)
+### GitHub Actions (`.github/workflows/`)
 
-### 2. `.github/workflows/build-apks-signed.yml` (3154 bytes)
-**Status**: 🟡 **Active but Failed**
-- ✅ **My main fix**: Uses KEYSTORE_BASE64, KEYSTORE_PASSWORD, etc. from GitHub secrets
-- ❌ **Issue**: Currently **FAILED** (2 workflow runs, both failed)
-- ✅ **Features**: Standard + F-Droid builds, release automation
+| Workflow | Trigger | Purpose |
+|---|---|---|
+| `pr-validation.yml` | PR to `main` | Lint, typecheck both TS projects, Vitest unit tests, production build |
+| `lint-typecheck.yml` | push/PR to `main` | ESLint, both TS project checks, unit tests |
+| `npm-audit.yml` | weekly / manual | `npm audit --audit-level=high` (blocking) |
+| `codeql-analysis.yml` | push/PR/weekly | CodeQL for JavaScript/TypeScript, Java/Kotlin and Rust |
+| `apk-size-check.yml` | schedule / manual | Unsigned APK size report |
+| `build-apks-signed.yml` | manual | Signed release APK using repository secrets |
+| `translation-sync.yml` | push/PR touching locales | Verifies all locale files have identical keys to `en.json` |
+| `vercel-preview.yml` | PR | Preview deployment |
+| `labeler.yml`, `welcome-bot.yml`, `stale-issue-closer.yml` | various | Repository housekeeping |
 
-### 3. `.github/workflows/build-signed-apks.yml` (3410 bytes)
-**Status**: 🟡 **Legacy**
-- ✅ **Legacy version**: Uses NOOR_KEYSTORE, NOOR_KEYSTORE_PASSWORD secrets
-- ❌ **Issue**: Older naming convention, less secure approach
+### GitLab CI (`.gitlab-ci.yml`)
 
-## Build Recommendations
+- Manual job `build-apk` builds the `fossRelease` APK with a **throwaway test key** (password `testtest`).
+- It is for smoke-testing only — never ship that artifact. F-Droid and Google Play re-sign with their own keys.
 
-### **Primary Workflow**: Use `build-apks-signed.yml`
+## Signed release setup
 
-**Why?**
-- ✅ **Secure**: Takes keystore from base64 secret
-- ✅ **Complete**: Standard + F-Droid builds + release automation
-- ✅ **Fixed**: Removed problematic `sdk.dir` configuration
+`build-apks-signed.yml` expects four GitHub secrets:
 
-**Setup Required**:
-1. Add 4 secrets in GitHub:
-   - `KEYSTORE_BASE64` (base64 encoded keystore file)
-   - `KEYSTORE_PASSWORD`
-   - `KEY_ALIAS`
-   - `KEY_PASSWORD`
+1. `KEYSTORE_BASE64`
+2. `KEYSTORE_PASSWORD`
+3. `KEY_ALIAS`
+4. `KEY_PASSWORD`
 
-**Trigger**: Automatic on tag push or manual workflow dispatch
-
-### **Alternative**: Use `build-apk.yml` (Only for testing)
-- Simpler, less secure
-- Keystore must be in repo
-- Not recommended for production
-
-**Current Status**:
-- ✅ **Code**: Fully configured and committed
-- ❌ **Secrets**: Not set up in GitHub repository
-- ❌ **Execution**: Both workflow runs failed
-
-**Next Steps**:
-1. Set up the 4 required GitHub secrets
-2. Trigger workflow by pushing a tag
-3. Check GitHub Actions tab for build output
+The Android build flavor is `foss` (F-Droid compatible); Gradle emits an unsigned APK when no signing properties are supplied.

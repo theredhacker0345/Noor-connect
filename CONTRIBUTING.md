@@ -58,12 +58,18 @@ npm run dev
 
 #### Testing
 
-Before submitting a pull request:
+Before submitting a pull request, run the same checks as CI:
 
-- Test your changes on both web and mobile (if applicable)
-- Ensure no console errors
-- Test on different screen sizes
-- Verify privacy features are not compromised
+```bash
+npm ci
+npm run lint
+npx tsc --noEmit -p tsconfig.app.json
+npx tsc --noEmit -p tsconfig.node.json
+npm test -- --run
+npm run build
+```
+
+Also test on web and mobile (if applicable), different screen sizes, and verify privacy features are not compromised. New pure logic (calendar math, calculations, parsers) should come with a Vitest unit test.
 
 ## 📝 Pull Request Process
 

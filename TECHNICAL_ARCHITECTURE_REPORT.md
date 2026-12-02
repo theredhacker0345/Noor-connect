@@ -6,9 +6,10 @@
 
 ## Project Classification
 
-### Application Type: **Hybrid PWA + Capacitor Native**
+### Application Type: **Hybrid PWA + Capacitor Android + Tauri Linux**
 - **Web**: React + TypeScript + Vite PWA with Service Worker
-- **Mobile**: Capacitor 6.x (native Android widgets were removed in v2.3.0)
+- **Mobile**: Capacitor 6.x, single `foss` flavor (native widgets removed in v2.3.0)
+- **Desktop**: Tauri 2 producing a Debian package; adhan fires through systemd user timers
 - **Cross-Platform**: Single codebase with platform-specific compilation
 
 ### Architecture: **Privacy-First, Offline-First**
@@ -94,7 +95,7 @@
 - **Navigation**: React Router DOM 6.30.1, Framer Motion
 - **Internationalization**: i18next 25.8.13 with 5 locales
 - **Form Handling**: React Hook Form 7.61.1, Zod 3.25.76
-- **API Integration**: Adhan 4.4.3, Qibla 1.1.0, spacy API
+- **API Integration**: Adhan 4.4.3, Qibla 1.1.0, Aladhan, alquran.cloud, jsDelivr tafsir editions
 
 **Performance & Capabilities**
 - **Performance**: Canvas Confetti, Framer Motion, Embla Carousel
@@ -217,7 +218,7 @@ Performance:
 
 ### Backend Services
 - **Prayer Calculation**: Adhan 4.4.3 + offline fallback
-- **Quran API**: spacy API for tafsir (no database)
+- **Quran API**: alquran.cloud for Arabic text/translation; jsDelivr-hosted tafsir editions with bundled offline copies
 - **Hadith API**: Local storage (87K entries)
 - **Real-time**: window CustomEvent bridges for in-app dashboard cards
 
@@ -228,7 +229,7 @@ Performance:
 - **Notifications**: LocalNotifications API
 
 ### API Integrations
-1. **spacy API** - Tafsir and Quran commentary
+1. **alquran.cloud / jsDelivr** - Quran text and tafsir editions
 2. **HLS.js** - Live streaming (Makkah/Madinah)
 3. **Aladhan API** - Prayer times (with cache)
 4. **Metal API** - Zakat gold/silver prices
@@ -243,7 +244,7 @@ Performance:
 
 ### 2. Privacy & Security
 - **Zero Analytics**: No tracking or telemetry
-- **Encrypted Storage**: Local storage only
+- **On-device Storage**: localStorage, IndexedDB and native Preferences; OS cloud backup is disabled on Android
 - **Offline-First**: All core features work offline
 - **F-Droid First**: Strict FOSS compliance
 
@@ -252,7 +253,7 @@ Performance:
 The native home-screen widget suite was removed. In-app dashboard cards remain.
 
 ### 4. Internationalization
-- **5 Languages**: English, Arabic, Urdu, Bengali, Russian
+- **9 Languages**: English, Arabic, Urdu, Bengali, Russian, French, Korean, Turkish, Simplified Chinese
 - **RTL Support**: Full right-to-left layout
 - **Unicode Support**: Arabic script rendering
 
@@ -293,7 +294,7 @@ The native home-screen widget suite was removed. In-app dashboard cards remain.
 - **TypeScript**: Full type coverage with strict mode
 - **ESLint**: Comprehensive linting rules
 - **Prettier**: Consistent code formatting
-- **Testing**: Component and integration tests
+- **Testing**: Vitest unit tests for Hijri math, prayer calculation, non-repeating pickers and the Hadith MinHash core; 4 Rust unit tests for the desktop adhan scheduler; CI enforces lint, typecheck, tests and audit
 
 ### User Experience
 - **Progressive Enhancement**: Core features work everywhere
