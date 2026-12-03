@@ -481,9 +481,17 @@ export default function HadithVerify() {
                       transition={{ delay: 0.05 * idx }}
                     >
                       <Card className="rounded-xl border-border/50 overflow-hidden hover:border-primary/30 transition-colors">
-                        <button
-                          className="w-full text-start"
+                        <div
+                          className="w-full text-start cursor-pointer"
+                          role="button"
+                          tabIndex={0}
                           onClick={() => navigate(`/hadith/collections/${m.collection}/${m.bookNumber}/${m.hadithNumber}`)}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter" || e.key === " ") {
+                              e.preventDefault();
+                              navigate(`/hadith/collections/${m.collection}/${m.bookNumber}/${m.hadithNumber}`);
+                            }
+                          }}
                         >
                           <div className="p-3 flex items-center gap-3">
                             <span className={`text-sm font-black shrink-0 w-10 ${strengthColor(m.similarity)}`}>
@@ -507,7 +515,7 @@ export default function HadithVerify() {
                             {renderMatchActions(m)}
                             <ChevronRight className="w-4 h-4 text-muted-foreground shrink-0 rtl:rotate-180" />
                           </div>
-                        </button>
+                        </div>
                       </Card>
                     </motion.div>
                   ))}
