@@ -1,0 +1,189 @@
+{
+  "name": "daraqutni",
+  "title": "Sunan ad-Daraqutni",
+  "arabicTitle": "سنن الدارقطني",
+  "author": "Imam Ali ibn Umar ad-Daraqutni",
+  "death": "385 AH / 995 CE",
+  "description": "Legal hadith collection with narrator criticism and defect notes.",
+  "authenticity": "Mixed grades",
+  "compilerPeriod": "d. 385 AH",
+  "totalHadith": 4859,
+  "totalBooks": 29,
+  "books": [
+    {
+      "number": "1",
+      "name": "Discussion on Purification",
+      "arabicName": "كِتَابُ الطَّهَارَةِ",
+      "hadithCount": 792
+    },
+    {
+      "number": "2",
+      "name": "Discussion on Menstruation",
+      "arabicName": " كِتَابُ الْحَيْضِ",
+      "hadithCount": 96
+    },
+    {
+      "number": "3",
+      "name": "Discussion on Prayer",
+      "arabicName": " كِتَابُ الصَّلَاةِ",
+      "hadithCount": 694
+    },
+    {
+      "number": "4",
+      "name": "Discussion on Friday Prayer",
+      "arabicName": " كِتَابِ الْجُمُعَةِ",
+      "hadithCount": 55
+    },
+    {
+      "number": "5",
+      "name": "Discussion on Witr Prayer",
+      "arabicName": " كِتَابُ الْوِتْرِ",
+      "hadithCount": 78
+    },
+    {
+      "number": "6",
+      "name": "Discussion on the Two Eids",
+      "arabicName": " كِتَابُ الْعِيدَيْنِ",
+      "hadithCount": 88
+    },
+    {
+      "number": "7",
+      "name": "Discussion on Prayer for Rain (Istisqa)",
+      "arabicName": " كِتَابُ الِاسْتِسْقَاءِ",
+      "hadithCount": 12
+    },
+    {
+      "number": "8",
+      "name": "Discussion on Funerals",
+      "arabicName": " كِتَابُ الْجَنَائِزِ",
+      "hadithCount": 75
+    },
+    {
+      "number": "9",
+      "name": "Discussion on Zakat",
+      "arabicName": " كِتَابُ زَكَاةِ",
+      "hadithCount": 185
+    },
+    {
+      "number": "10",
+      "name": "Discussion on Sadaqat al-Fitr",
+      "arabicName": " كِتَابُ زَكَاةِ الْفِطْرِ",
+      "hadithCount": 79
+    },
+    {
+      "number": "11",
+      "name": "Discussion on Fasting",
+      "arabicName": " كِتَابُ الصِّيَامِ",
+      "hadithCount": 267
+    },
+    {
+      "number": "12",
+      "name": "Discussion on Hajj",
+      "arabicName": " كِتَابُ الْحَجِّ",
+      "hadithCount": 386
+    },
+    {
+      "number": "13",
+      "name": "Issues and Rulings of Buying and Selling",
+      "arabicName": " كِتَابُ الْبُيُوعِ",
+      "hadithCount": 298
+    },
+    {
+      "number": "14",
+      "name": "Discussion on Hudud (Prescribed Punishments)",
+      "arabicName": " كِتَابُ الْحُدُودِ وَالدِّيَاتِ وَغَيْرُهُ",
+      "hadithCount": 425
+    },
+    {
+      "number": "15",
+      "name": "Discussion on Marriage",
+      "arabicName": " كِتَابُ النِّكَاحِ",
+      "hadithCount": 378
+    },
+    {
+      "number": "16",
+      "name": "Discussion on Divorce and Li'an (Mutual Cursing)",
+      "arabicName": " كِتَابُ الطَّلَاقِ وَالْخُلْعِ وَالْإِيلَاءِ وَغَيْرِهِِِ",
+      "hadithCount": 171
+    },
+    {
+      "number": "17",
+      "name": "Discussion on Inheritance",
+      "arabicName": " كِتَابُ الْفَرَائِضِِ",
+      "hadithCount": 104
+    },
+    {
+      "number": "18",
+      "name": "Discussion on Biography (Seerah)",
+      "arabicName": "كِتَابُ السِّيَرِِِِِ",
+      "hadithCount": 51
+    },
+    {
+      "number": "19",
+      "name": "Discussion on Mukatib (Contracted Slave)",
+      "arabicName": " كِتَابُ الْمُكَاتَبِ",
+      "hadithCount": 55
+    },
+    {
+      "number": "20",
+      "name": "Rare and Uncommon Issues",
+      "arabicName": " كِتَابُ النَّوَادِرِ",
+      "hadithCount": 19
+    },
+    {
+      "number": "21",
+      "name": "Discussion on Bequests",
+      "arabicName": " كِتَابُ الْوَصَايَا",
+      "hadithCount": 17
+    },
+    {
+      "number": "22",
+      "name": "Discussion on Agency (Wakalah)",
+      "arabicName": " كِتَابُ الْوَكَالَةِ",
+      "hadithCount": 14
+    },
+    {
+      "number": "23",
+      "name": "Discussion on Vows",
+      "arabicName": " النُّذُورُ",
+      "hadithCount": 37
+    },
+    {
+      "number": "24",
+      "name": "Discussion on Breastfeeding",
+      "arabicName": " كِتَابُ الرَّضَاعِ",
+      "hadithCount": 43
+    },
+    {
+      "number": "25",
+      "name": "Discussion on Endowments (Waqf)",
+      "arabicName": " كِتَابُ الْأَحْبَاسِ",
+      "hadithCount": 60
+    },
+    {
+      "number": "26",
+      "name": "Discussion on Judgments",
+      "arabicName": " كِتَابٌ فِي الْأَقْضِيَةِ وَالْأَحْكَامِ وَغَيْرِ ذَلِكَ",
+      "hadithCount": 153
+    },
+    {
+      "number": "27",
+      "name": "Discussion on Drinks",
+      "arabicName": " كِتَابُ الْأَشْرِبَةِ وَغَيْرِهَا",
+      "hadithCount": 98
+    },
+    {
+      "number": "28",
+      "name": "Related to Hunting and Sacrificial Animals",
+      "arabicName": " الصَّيْدِ وَالذَّبَائِحِ وَالْأَطْعِمَةِ وَغَيْرِ ذَلِكَ",
+      "hadithCount": 107
+    },
+    {
+      "number": "29",
+      "name": "Hadiths Related to Horses",
+      "arabicName": " كِتَابُ السَّبَقِ بَيْنَ الْخَيْلِ وَمَا رُوِيَ فِيهِ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ زِيَادَةٌ فِي الْكِتَابِ",
+      "hadithCount": 22
+    }
+  ],
+  "source": "Hadith text, translations and gradings: Tohed (https://en.tohed.com). Grading attributions preserved."
+}

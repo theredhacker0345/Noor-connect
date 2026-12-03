@@ -1,0 +1,51 @@
+{
+  "name": "sunansaeed",
+  "title": "Sunan Sa'id ibn Mansur",
+  "arabicTitle": "سنن سعيد بن منصور",
+  "author": "Imam Sa'id ibn Mansur",
+  "death": "227 AH / 842 CE",
+  "description": "Early Sunan arranged by legal topics, valued for its 2nd/3rd-century transmissions.",
+  "authenticity": "Mixed grades",
+  "compilerPeriod": "d. 227 AH",
+  "totalHadith": 4173,
+  "totalBooks": 6,
+  "books": [
+    {
+      "number": "1",
+      "name": "Book of Tafsir (Quranic Exegesis)",
+      "arabicName": "كِتَابُ التَّفْسِيرِ",
+      "hadithCount": 1177
+    },
+    {
+      "number": "2",
+      "name": "Book of Obligatory Duties (Fara'id)",
+      "arabicName": "كِتَابُ الْفَرَائِضِ",
+      "hadithCount": 10
+    },
+    {
+      "number": "3",
+      "name": "Book of Agnatic Guardianship ('Asabah)",
+      "arabicName": "كِتَابُ وِلَايَةِ الْعَصَبَةِ",
+      "hadithCount": 493
+    },
+    {
+      "number": "4",
+      "name": "Book of Marriage",
+      "arabicName": "كِتَابُ النِّكَاحِ",
+      "hadithCount": 569
+    },
+    {
+      "number": "5",
+      "name": "Book of Divorce",
+      "arabicName": "كِتَابُ الطَّلَاقِ",
+      "hadithCount": 1245
+    },
+    {
+      "number": "7",
+      "name": "Book of Jihad",
+      "arabicName": "كِتَابُ الْجِهَادِ",
+      "hadithCount": 679
+    }
+  ],
+  "source": "Hadith text, translations and gradings: Tohed (https://en.tohed.com). Grading attributions preserved."
+}

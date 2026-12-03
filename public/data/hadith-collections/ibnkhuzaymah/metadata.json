@@ -1,0 +1,495 @@
+{
+  "name": "ibnkhuzaymah",
+  "title": "Sahih Ibn Khuzaymah",
+  "arabicTitle": "صحيح ابن خزيمة",
+  "author": "Imam Muhammad bin Ishaq Ibn Khuzaymah",
+  "death": "311 AH / 924 CE",
+  "description": "Early collection in which Ibn Khuzaymah aimed to include only authentic narrations.",
+  "authenticity": "Sahih (Authentic)",
+  "compilerPeriod": "d. 311 AH",
+  "totalHadith": 3599,
+  "totalBooks": 80,
+  "books": [
+    {
+      "number": "1",
+      "name": "Book of Wudu (Ablution)",
+      "arabicName": "كِتَابُ: الْوُضُوءِ",
+      "hadithCount": 18
+    },
+    {
+      "number": "2",
+      "name": "Chapters on Acts Requiring Wudu",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْأَحْدَاثِ الْمُوجِبَةِ لِلْوُضُوءِ",
+      "hadithCount": 25
+    },
+    {
+      "number": "3",
+      "name": "Chapters on Acts Not Requiring Wudu",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْأَفْعَالِ اللَّوَاتِي لَا تُوجِبُ الْوُضُوءَُ",
+      "hadithCount": 15
+    },
+    {
+      "number": "4",
+      "name": "Chapters on Etiquette of Relieving Oneself",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْآدَابِ الْمُحْتَاجِ إِلَيْهَا فِي إِتْيَانِ الْغَائِطِ وَالْبَوْلِ إِلَى الْفَرَاغِ مِنْهَا",
+      "hadithCount": 26
+    },
+    {
+      "number": "5",
+      "name": "Chapters on Cleaning with Stones",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الِاسْتِنْجَاءِ بِالْأَحْجَارِ",
+      "hadithCount": 13
+    },
+    {
+      "number": "6",
+      "name": "Chapters on Cleaning with Water",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الِاسْتِنْجَاءِ بِالْمَاءِ‏.‏",
+      "hadithCount": 8
+    },
+    {
+      "number": "7",
+      "name": "Chapters on Water that is Pure and Impure",
+      "arabicName": "جُمَّاعُ أَبْوَابِ ذِكْرِ الْمَاءِ الَّذِي لَا يَنْجُسُ، وَالَّذِي يَنْجُسُ إِذَا خَالَطَتْهُ نَجَاسَةٌ",
+      "hadithCount": 46
+    },
+    {
+      "number": "8",
+      "name": "Chapters on Vessels Used for Wudu or Ghusl",
+      "arabicName": "جماع أَبْوَابِ الْأَوَانِي اللَّوَاتِي يُتَوَضَّأُ فِيهِنَّ أَوْ يُغْتَسَلُ",
+      "hadithCount": 13
+    },
+    {
+      "number": "9",
+      "name": "Chapters on Siwak and its Virtues",
+      "arabicName": "جماع أَبْوَابِ سُنَنِ السِّوَاكِ وَفَضَائِلِهِ",
+      "hadithCount": 10
+    },
+    {
+      "number": "10",
+      "name": "Chapters on Wudu and its Sunnahs",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْوُضُوءِ وَسُنَنِهِ",
+      "hadithCount": 51
+    },
+    {
+      "number": "11",
+      "name": "Chapters on Wiping over Leather Socks",
+      "arabicName": "جماع أَبْوَابِ الْمَسْحِ عَلَى الْخُفَّيْنِ",
+      "hadithCount": 29
+    },
+    {
+      "number": "12",
+      "name": "Chapters on Recommended Purifications",
+      "arabicName": "جُمَّاعُ أَبْوَابِ فُضُولِ التَطْهِيرِ وَالِاسْتِحْبَابِ مِنْ غَيْرِ إِيجَابٍ",
+      "hadithCount": 22
+    },
+    {
+      "number": "13",
+      "name": "Chapters on Ghusl for Janabah",
+      "arabicName": "جماع أَبْوَابِ غُسْلِ الْجَنَابَةِ",
+      "hadithCount": 35
+    },
+    {
+      "number": "14",
+      "name": "Chapters on Ghusl for Purification (Non-Obligatory)",
+      "arabicName": "جُمَّاعُ أَبْوَابِ غُسْلِ التَطْهِيرِ وَالِاسْتِحْبَابِ مِنْ غَيْرِ فَرْضٍ وَلَا إِيجَابٍ",
+      "hadithCount": 6
+    },
+    {
+      "number": "15",
+      "name": "Chapters on Tayammum when Water is Unavailable",
+      "arabicName": "جِمَاعُ أَبْوَابِ التَّيَمُّمِ عِنْدَ الْإِعْوَازِ مِنَ الْمَاءِ فِي السَّفَرِ،",
+      "hadithCount": 18
+    },
+    {
+      "number": "16",
+      "name": "Chapters on Purifying Clothes from Impurities",
+      "arabicName": "جُمَّاعُ أَبْوَابِ تَطْهِيرِ الثِّيَابِ بِالْغَسْلِ مِنَ الْأَنْجَاسِ",
+      "hadithCount": 31
+    },
+    {
+      "number": "17",
+      "name": "Book of Prayer",
+      "arabicName": "كِتَابُ‏:‏ الصَّلَاةِ",
+      "hadithCount": 73
+    },
+    {
+      "number": "18",
+      "name": "Chapters on Adhan and Iqamah",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْأَذَانِ وَالْإِقَامَةِ",
+      "hadithCount": 451
+    },
+    {
+      "number": "19",
+      "name": "Chapters on Clothing in Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ اللِّبَاسِ فِي الصَّلَاةِ",
+      "hadithCount": 33
+    },
+    {
+      "number": "20",
+      "name": "Chapters on Places Permitted and Forbidden for Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْمَوَاضِعِ الَّتِي تَجُوزُ الصَّلَاةُ عَلَيْهَا، وَالْمَوَاضِعِ الَّتِي زُجِرَ عَنِ الصَّلَاةِ عَلَيْهَا",
+      "hadithCount": 12
+    },
+    {
+      "number": "21",
+      "name": "Chapters on the Sutrah for the Praying Person",
+      "arabicName": "جُمَّاعُ أَبْوَابِ سُتْرَةِ الْمُصَلِّي",
+      "hadithCount": 57
+    },
+    {
+      "number": "22",
+      "name": "Chapters on Permissible Speech, Supplication, and Remembrance…",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْكَلَامِ الْمُبَاحِ فِي الصَّلَاةِ وَالدُّعَاءِ وَالذِّكْرِ، وَمَسْأَلَةِ الرَّبِّ عَزَّ وَجَلَّ وَمَا يُضَاهِي هَذَا وَيُقَارِبُهُ",
+      "hadithCount": 27
+    },
+    {
+      "number": "23",
+      "name": "Chapters on Permissible Acts in Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْأَفْعَالِ الْمُبَاحَةِ فِي الصَّلَاةِ",
+      "hadithCount": 52
+    },
+    {
+      "number": "24",
+      "name": "Chapters on Disliked Acts in Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْأَفْعَالِ الْمَكْرُوهَةِ فِي الصَّلَاةِ الَّتِي قَدْ نُهِيَ عَنْهَا الْمُصَلِّي",
+      "hadithCount": 42
+    },
+    {
+      "number": "25",
+      "name": "Chapters on Prayers while Traveling",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الْفَرِيضَةِ فِي السَّفَرِ",
+      "hadithCount": 43
+    },
+    {
+      "number": "26",
+      "name": "Book 26",
+      "arabicName": "",
+      "hadithCount": 32
+    },
+    {
+      "number": "27",
+      "name": "Chapters on Praying on Mats",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الصَّلَاةِ عَلَى الْبُسُطِ",
+      "hadithCount": 22
+    },
+    {
+      "number": "28",
+      "name": "Chapters on Forgetfulness in Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ السَّهْوِ فِي الصَّلَاةِ",
+      "hadithCount": 61
+    },
+    {
+      "number": "29",
+      "name": "Chapters on Witr and its Sunnahs",
+      "arabicName": "جُمَّاعُ أَبْوَابِ ذِكْرِ الْوِتْرِ وَمَا فِيهِ مِنَ السُّنَنِ",
+      "hadithCount": 49
+    },
+    {
+      "number": "30",
+      "name": "Chapters on Two Rak‘ahs before Fajr and their Sunnahs",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ وَمَا فِيهَا مِنَ السُّنَنِ",
+      "hadithCount": 25
+    },
+    {
+      "number": "31",
+      "name": "Chapters on Night Voluntary Prayers",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ التَّطَوُّعِ بِاللَّيْلِ",
+      "hadithCount": 68
+    },
+    {
+      "number": "32",
+      "name": "Chapters on Voluntary Prayers before and after Obligatory…",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ التَّطَوُّعِ قَبْلَ الصَّلَوَاتِ الْمَكْتُوبَاتِ وَبَعْدَهُنَّ",
+      "hadithCount": 25
+    },
+    {
+      "number": "33",
+      "name": "Chapters on Other Voluntary Prayers",
+      "arabicName": "جماع أَبْوَابِ التَّطَوُّعِ غَيْرَ مَا تَقَدَّمَ ذِكْرُنَا لَهَا",
+      "hadithCount": 19
+    },
+    {
+      "number": "34",
+      "name": "Chapters on Duha Prayer",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ الضُّحَى",
+      "hadithCount": 20
+    },
+    {
+      "number": "35",
+      "name": "Chapters on Voluntary Prayers while Sitting",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ التَّطَوُّعِ قَاعِدًا",
+      "hadithCount": 16
+    },
+    {
+      "number": "36",
+      "name": "Chapters on Voluntary Prayers while Traveling",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ التَّطَوُّعِ فِي السَّفَرِ",
+      "hadithCount": 11
+    },
+    {
+      "number": "37",
+      "name": "Chapters on Voluntary Prayers on Mounts while Traveling",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ التَّطَوُّعِ فِي السَّفَرِ عَلَى الدَّوَابِّ",
+      "hadithCount": 11
+    },
+    {
+      "number": "38",
+      "name": "Chapters on Times when Voluntary Prayers are Prohibited",
+      "arabicName": "جماع أَبْوَابِ الْأَوْقَاتِ الَّتِي يُنْهَى عَنْ صَلَاةِ التَّطَوُّعِ فِيهِنَّ",
+      "hadithCount": 24
+    },
+    {
+      "number": "39",
+      "name": "Chapters on Virtues and Construction of Mosques",
+      "arabicName": "جماع أَبْوَابِ فَضَائِلِ الْمَسَاجِدِ وَبِنَائِهَا وَتَعْظِيمِهَا",
+      "hadithCount": 43
+    },
+    {
+      "number": "40",
+      "name": "Chapters on Permissible Acts in the Mosque Other than Prayer…",
+      "arabicName": "جماع أَبْوَابِ الْأَفْعَالِ الْمُبَاحَةِ فِي الْمَسْجِدِ غَيْرِ الصَّلَاةِ وَذِكْرِ اللَّهِ",
+      "hadithCount": 17
+    },
+    {
+      "number": "41",
+      "name": "Chapters on Fear Prayer",
+      "arabicName": "جُمَّاعُ أَبْوَابِ صَلَاةِ الْخَوْفِ",
+      "hadithCount": 39
+    },
+    {
+      "number": "42",
+      "name": "Chapters on Eclipse Prayer",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ الْكُسُوفِ",
+      "hadithCount": 40
+    },
+    {
+      "number": "43",
+      "name": "Chapters on Rain Prayer and its Sunnahs",
+      "arabicName": "جُمَّاعُ أَبْوَابِ صَلَاةِ الِاسْتِسْقَاءِ وَمَا فِيهَا مِنَ السُّنَنِ",
+      "hadithCount": 25
+    },
+    {
+      "number": "44",
+      "name": "Chapters on Eid Prayers and their Sunnahs",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ الْعِيدَيْنِ، الْفِطْرِ وَالْأَضْحَى، وَمَا يُحْتَاجُ فِيهِمَا مِنَ السُّنَنِ",
+      "hadithCount": 58
+    },
+    {
+      "number": "45",
+      "name": "Book of Imamate in Prayer (Abridged from Musnad)",
+      "arabicName": "كِتَابُ الْإِمَامَةِ فِي الصَّلَاةِ وَمَا فِيهَا مِنَ السُّنَنِ مُخْتَصَرٌ مِنْ كِتَابِ الْمُسْنَدِ",
+      "hadithCount": 75
+    },
+    {
+      "number": "46",
+      "name": "Chapters on Followers Standing Behind the Imam",
+      "arabicName": "جُمَّاعُ أَبْوَابِ قِيَامِ الْمَأْمُومِينَ خَلْفَ الْإِمَامِ وَمَا فِيهِ مِنَ السُّنَنِ",
+      "hadithCount": 136
+    },
+    {
+      "number": "47",
+      "name": "Chapters on Excuses Permitting Missing Congregation",
+      "arabicName": "جِمَاعُ أَبْوَابِ الْعُذْرِ الَّذِي يَجُوزُ فِيهِ تَرْكُ إِتْيَانِ الْجَمَاعَةِ",
+      "hadithCount": 32
+    },
+    {
+      "number": "48",
+      "name": "Chapters on Women’s Prayer in Congregation",
+      "arabicName": "جماع أَبْوَابِ صَلَاةِ النِّسَاءِ فِي الْجَمَاعَةِ",
+      "hadithCount": 52
+    },
+    {
+      "number": "49",
+      "name": "Book of Jumu‘ah (Friday Prayer)",
+      "arabicName": "كِتَابُ: الْجُمُعَةِ",
+      "hadithCount": 11
+    },
+    {
+      "number": "50",
+      "name": "Book 50",
+      "arabicName": "",
+      "hadithCount": 16
+    },
+    {
+      "number": "51",
+      "name": "Book 51",
+      "arabicName": "",
+      "hadithCount": 20
+    },
+    {
+      "number": "52",
+      "name": "Book 52",
+      "arabicName": "",
+      "hadithCount": 6
+    },
+    {
+      "number": "53",
+      "name": "Book 53",
+      "arabicName": "",
+      "hadithCount": 7
+    },
+    {
+      "number": "54",
+      "name": "Book 54",
+      "arabicName": "",
+      "hadithCount": 52
+    },
+    {
+      "number": "55",
+      "name": "Book 55",
+      "arabicName": "",
+      "hadithCount": 59
+    },
+    {
+      "number": "56",
+      "name": "Book 56",
+      "arabicName": "",
+      "hadithCount": 3
+    },
+    {
+      "number": "57",
+      "name": "Book 57",
+      "arabicName": "",
+      "hadithCount": 23
+    },
+    {
+      "number": "58",
+      "name": "Book 58",
+      "arabicName": "",
+      "hadithCount": 38
+    },
+    {
+      "number": "59",
+      "name": "Book 59",
+      "arabicName": "",
+      "hadithCount": 50
+    },
+    {
+      "number": "60",
+      "name": "Book 60",
+      "arabicName": "",
+      "hadithCount": 6
+    },
+    {
+      "number": "61",
+      "name": "Book 61",
+      "arabicName": "",
+      "hadithCount": 18
+    },
+    {
+      "number": "62",
+      "name": "Book 62",
+      "arabicName": "",
+      "hadithCount": 42
+    },
+    {
+      "number": "63",
+      "name": "Book 63",
+      "arabicName": "",
+      "hadithCount": 18
+    },
+    {
+      "number": "64",
+      "name": "Book 64",
+      "arabicName": "",
+      "hadithCount": 108
+    },
+    {
+      "number": "65",
+      "name": "Book 65",
+      "arabicName": "",
+      "hadithCount": 17
+    },
+    {
+      "number": "66",
+      "name": "Book 66",
+      "arabicName": "",
+      "hadithCount": 16
+    },
+    {
+      "number": "67",
+      "name": "Book 67",
+      "arabicName": "",
+      "hadithCount": 27
+    },
+    {
+      "number": "68",
+      "name": "Rulings and Issues of Zakat",
+      "arabicName": "زکوٰۃ کے احکام و مسائل",
+      "hadithCount": 3
+    },
+    {
+      "number": "69",
+      "name": "Chapters on Severity of Withholding Zakat",
+      "arabicName": "جُمَّاعُ أَبْوَابِ التَّغْلِيظِ فِي مَنْعِ الزَّكَاةِ",
+      "hadithCount": 19
+    },
+    {
+      "number": "70",
+      "name": "Chapters on Zakat of Livestock",
+      "arabicName": "جماع أَبْوَابِ صَدَقَةِ الْمَوَاشِي مِنَ الْإِبِلِ وَالْبَقَرِ وَالْغَنَمِ",
+      "hadithCount": 40
+    },
+    {
+      "number": "71",
+      "name": "Chapters on Zakat of Silver",
+      "arabicName": "جماع أَبْوَابِ صَدَقَةِ الْوَرِقِ",
+      "hadithCount": 8
+    },
+    {
+      "number": "72",
+      "name": "Chapters on Zakat of Grains and Fruits",
+      "arabicName": "جماع أَبْوَابِ صَدَقَةِ الْحُبُوبِ وَالثِّمَارِ",
+      "hadithCount": 41
+    },
+    {
+      "number": "73",
+      "name": "Chapters on Collectors of Zakat",
+      "arabicName": "جماع أَبْوَابِ ذِكْرِ السِّعَايَةِ عَلَى الصَّدَقَةِ",
+      "hadithCount": 17
+    },
+    {
+      "number": "74",
+      "name": "Chapters on Distribution of Zakat and its Recipients",
+      "arabicName": "جماع أَبْوَابِ قَسْمِ الْصَّدَقَاتِ وَذِكْرِ أَهْلِ سُهْمَانِهَا",
+      "hadithCount": 53
+    },
+    {
+      "number": "75",
+      "name": "Chapters on Zakat al-Fitr in Ramadan",
+      "arabicName": "جماع أَبْوَابِ صَدَقَةِ الْفِطْرِ فِي رَمَضَانَ",
+      "hadithCount": 39
+    },
+    {
+      "number": "76",
+      "name": "Chapters on Voluntary Charity",
+      "arabicName": "جُمَّاعُ أَبْوَابِ صَدَقَةِ التَّطَوُّعِ",
+      "hadithCount": 70
+    },
+    {
+      "number": "77",
+      "name": "Chapters on Charitable Endowments",
+      "arabicName": "جُمَّاعُ أَبْوَابِ الصَّدَقَاتِ وَالْمُحْبَسَاتِ",
+      "hadithCount": 23
+    },
+    {
+      "number": "78",
+      "name": "Book of Rituals (Hajj/Umrah)",
+      "arabicName": "كِتَابُ: الْمَنَاسِكِ",
+      "hadithCount": 166
+    },
+    {
+      "number": "79",
+      "name": "Chapters on Acts Permitted for the Pilgrim by Sunnah",
+      "arabicName": "جماع أَبْوَابِ ذِكْرِ أَفْعَالٍ اخْتَلَفَ النَّاسُ فِي إِبَاحَتِهِ لِلْمُحْرِمِ، نَصَّتْ سُنَّةُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَوْ دَلَّتْ عَلَى إِبَاحَتِهَا",
+      "hadithCount": 511
+    },
+    {
+      "number": "80",
+      "name": "Chapters on Umrah, its Rulings, Sunnahs, and Virtues",
+      "arabicName": "جماع أَبْوَابُ ذِكْرِ الْعُمْرَةِ وَشَرَائِعِهَا وَسُنَنِهَا وَفَضَائِلِهَا",
+      "hadithCount": 16
+    }
+  ],
+  "source": "Hadith text, translations and gradings: Tohed (https://en.tohed.com). Grading attributions preserved."
+}

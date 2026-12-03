@@ -1,0 +1,195 @@
+{
+  "name": "silsilahsahihah",
+  "title": "Silsilah Sahihah",
+  "arabicTitle": "سلسلة الأحاديث الصحيحة",
+  "author": "Muhammad Nasiruddin al-Albani",
+  "death": "1420 AH / 1999 CE",
+  "description": "Al-Albani's work identifying authentic narrations outside the canonical collections.",
+  "authenticity": "Sahih (Authentic)",
+  "compilerPeriod": "20th century",
+  "totalHadith": 4518,
+  "totalBooks": 30,
+  "books": [
+    {
+      "number": "1",
+      "name": "Book of Faith, Monotheism, Religion, and Divine Decree",
+      "arabicName": "الايمان والتوحيد والدين والقدر",
+      "hadithCount": 311
+    },
+    {
+      "number": "2",
+      "name": "Book of Knowledge, Sunnah, and Prophetic Hadith",
+      "arabicName": "العلم والسنة والحديث النبوي",
+      "hadithCount": 84
+    },
+    {
+      "number": "3",
+      "name": "Book of Purification and Ablution",
+      "arabicName": "الطهارة والوضوء",
+      "hadithCount": 83
+    },
+    {
+      "number": "4",
+      "name": "Book of Adhan and Prayer",
+      "arabicName": "الاذان و الصلاة",
+      "hadithCount": 356
+    },
+    {
+      "number": "5",
+      "name": "Book of Fasting and Night Prayer",
+      "arabicName": "الصيام والقيام",
+      "hadithCount": 81
+    },
+    {
+      "number": "6",
+      "name": "Book of Zakat, Generosity, Charity, and Gifts",
+      "arabicName": "الزكاة والسخاء والصدقة والهبة",
+      "hadithCount": 86
+    },
+    {
+      "number": "7",
+      "name": "Book of Hajj and Umrah",
+      "arabicName": "الحج والعمرة",
+      "hadithCount": 58
+    },
+    {
+      "number": "8",
+      "name": "Book of Trade, Earning, and Asceticism",
+      "arabicName": "البيوع والكسب والزهد",
+      "hadithCount": 135
+    },
+    {
+      "number": "9",
+      "name": "Book of Hudud, Transactions, and Rulings",
+      "arabicName": "الحدود والمعاملات والاحكام",
+      "hadithCount": 147
+    },
+    {
+      "number": "10",
+      "name": "Book of Caliphate, Allegiance, Obedience, and Leadership",
+      "arabicName": "الخلافة والبيعة والطاعة والامارة",
+      "hadithCount": 79
+    },
+    {
+      "number": "11",
+      "name": "Book of Faith, Vows, and Expiations",
+      "arabicName": "الايمان والنذور والكفارات",
+      "hadithCount": 17
+    },
+    {
+      "number": "12",
+      "name": "Book of Marriage, Justice Between Wives, Upbringing of…",
+      "arabicName": "الزواج ، والعدل بين الزوجات وتربية الاولاد والعدل بينهم وتحسين اسمائهم",
+      "hadithCount": 153
+    },
+    {
+      "number": "13",
+      "name": "Book of Medicine and Visiting the Sick",
+      "arabicName": "الطب والعيادة",
+      "hadithCount": 82
+    },
+    {
+      "number": "14",
+      "name": "Book of Illness, Funerals, and Graves",
+      "arabicName": "المرض والجنائز والقبور",
+      "hadithCount": 129
+    },
+    {
+      "number": "15",
+      "name": "Book of Sacrifice, Slaughter, Food, Drink, Aqiqah, and…",
+      "arabicName": "الاضاحي والزبائح والاطعمة والاشربة والعقيقة والرفق بالحيوان",
+      "hadithCount": 147
+    },
+    {
+      "number": "16",
+      "name": "Book of Clothing, Adornment, Amusement, and Images",
+      "arabicName": "اللباس والزينة واللهو والصور",
+      "hadithCount": 92
+    },
+    {
+      "number": "17",
+      "name": "Book of Travel, Jihad, Expeditions, and Kindness to Animals",
+      "arabicName": "السفر والجهاد والغزو والرفق بالحيوان",
+      "hadithCount": 161
+    },
+    {
+      "number": "18",
+      "name": "Book of Repentance, Admonitions, and Softening of Hearts",
+      "arabicName": "التوبة والمواعظ والرقائق",
+      "hadithCount": 120
+    },
+    {
+      "number": "19",
+      "name": "Book of Admonitions and Softening of Hearts",
+      "arabicName": "المواعظ والرقائق",
+      "hadithCount": 43
+    },
+    {
+      "number": "20",
+      "name": "Book of Morals, Righteousness, and Maintaining Ties",
+      "arabicName": "الاخلاق والبروالصلة",
+      "hadithCount": 238
+    },
+    {
+      "number": "21",
+      "name": "Book of Etiquette and Seeking Permission",
+      "arabicName": "الاداب والاستئذان",
+      "hadithCount": 304
+    },
+    {
+      "number": "22",
+      "name": "Book of Virtues of the Qur'an, Supplications, Remembrances,…",
+      "arabicName": "فضائل القرآن والادعية والاذكار والرقي",
+      "hadithCount": 283
+    },
+    {
+      "number": "23",
+      "name": "Book of Merits and Faults",
+      "arabicName": "المناقب والمثالب",
+      "hadithCount": 373
+    },
+    {
+      "number": "24",
+      "name": "Book of Trials, Signs of the Hour, and Resurrection",
+      "arabicName": "الفتن و اشراط الساعة والبعث",
+      "hadithCount": 245
+    },
+    {
+      "number": "25",
+      "name": "Book of The Beginning, Prophets, and Wonders of Creation",
+      "arabicName": "المبتدا والانبياء وعجائب المخلوقات",
+      "hadithCount": 138
+    },
+    {
+      "number": "26",
+      "name": "Book of Paradise and Hell",
+      "arabicName": "الجنة والنار",
+      "hadithCount": 103
+    },
+    {
+      "number": "27",
+      "name": "Book of the Prophetic Biography, including the Shamail",
+      "arabicName": "السيرة النبوية وفيها الشمائل",
+      "hadithCount": 44
+    },
+    {
+      "number": "28",
+      "name": "Book of Miscellaneous",
+      "arabicName": "المنوعات",
+      "hadithCount": 21
+    },
+    {
+      "number": "29",
+      "name": "Book of the Advices of the Messenger of Allah (ﷺ)",
+      "arabicName": "وصايا رسول الله صلى الله عليه وسلم",
+      "hadithCount": 16
+    },
+    {
+      "number": "30",
+      "name": "Book of Miscellaneous",
+      "arabicName": "المنوعات",
+      "hadithCount": 389
+    }
+  ],
+  "source": "Hadith text, translations and gradings: Tohed (https://en.tohed.com). Grading attributions preserved."
+}

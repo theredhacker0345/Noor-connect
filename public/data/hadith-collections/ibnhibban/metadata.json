@@ -1,0 +1,375 @@
+{
+  "name": "ibnhibban",
+  "title": "Sahih Ibn Hibban",
+  "arabicTitle": "صحيح ابن حبان",
+  "author": "Imam Muhammad bin Hibban al-Busti",
+  "death": "354 AH / 965 CE",
+  "description": "Narrations judged authentic by Ibn Hibban, arranged by topic (al-Ihsan edition).",
+  "authenticity": "Sahih (Authentic)",
+  "compilerPeriod": "d. 354 AH",
+  "totalHadith": 7491,
+  "totalBooks": 60,
+  "books": [
+    {
+      "number": "1",
+      "name": "Introduction",
+      "arabicName": "المُقَدِّمَةُ",
+      "hadithCount": 32
+    },
+    {
+      "number": "2",
+      "name": "Book of Revelation",
+      "arabicName": "كِتَابُ الوَحْيِ",
+      "hadithCount": 12
+    },
+    {
+      "number": "3",
+      "name": "Book of Isra’ (Night Journey)",
+      "arabicName": "كِتَابُ الإِسْرَاءِ",
+      "hadithCount": 16
+    },
+    {
+      "number": "4",
+      "name": "Book of Knowledge",
+      "arabicName": "كِتَابُ العِلْمِ",
+      "hadithCount": 67
+    },
+    {
+      "number": "5",
+      "name": "Book of Faith",
+      "arabicName": "كِتَابُ الإِيمَانِ",
+      "hadithCount": 143
+    },
+    {
+      "number": "6",
+      "name": "Book of Righteousness and Goodness",
+      "arabicName": "كِتَابُ البِرِّ وَالإِحْسَانِ",
+      "hadithCount": 336
+    },
+    {
+      "number": "7",
+      "name": "Book of Heart-Softeners",
+      "arabicName": "كِتَابُ الرَّقَائِقِ",
+      "hadithCount": 430
+    },
+    {
+      "number": "8",
+      "name": "Book of Purification",
+      "arabicName": "كِتَابُ الطَّهَارَةِ",
+      "hadithCount": 409
+    },
+    {
+      "number": "9",
+      "name": "Book of Prayer",
+      "arabicName": "كِتَابُ الصَّلَاةِ",
+      "hadithCount": 1446
+    },
+    {
+      "number": "10",
+      "name": "Book of Funerals and Related Matters",
+      "arabicName": "كِتَابُ الجَنَائِزِ وَمَا يَتَعَلَّقُ بِهَا مُقَدَّمًا أَوْ مُؤَخَّرًا",
+      "hadithCount": 308
+    },
+    {
+      "number": "11",
+      "name": "Continuation of the Book of Prayer",
+      "arabicName": "تَتِمَّةُ كِتَابِ الصَّلَاةِ",
+      "hadithCount": 9
+    },
+    {
+      "number": "12",
+      "name": "Book of Zakat",
+      "arabicName": "كِتَابُ الزَّكَاةِ",
+      "hadithCount": 207
+    },
+    {
+      "number": "13",
+      "name": "Book of Fasting",
+      "arabicName": "كِتَابُ الصَّوْمِ",
+      "hadithCount": 276
+    },
+    {
+      "number": "14",
+      "name": "Book of Hajj",
+      "arabicName": "كِتَابُ الحَجِّ",
+      "hadithCount": 334
+    },
+    {
+      "number": "15",
+      "name": "Book of Marriage",
+      "arabicName": "كِتَابُ النِّكَاحِ",
+      "hadithCount": 187
+    },
+    {
+      "number": "16",
+      "name": "Book of Breastfeeding",
+      "arabicName": "كِتَابُ الرَّضَاعِ",
+      "hadithCount": 50
+    },
+    {
+      "number": "17",
+      "name": "Book of Divorce",
+      "arabicName": "كِتَابُ الطَّلَاقِ",
+      "hadithCount": 44
+    },
+    {
+      "number": "18",
+      "name": "Book of Emancipation",
+      "arabicName": "كِتَابُ العِتْقِ",
+      "hadithCount": 21
+    },
+    {
+      "number": "19",
+      "name": "Book of Oaths",
+      "arabicName": "كِتَابُ الأَيْمَانِ",
+      "hadithCount": 47
+    },
+    {
+      "number": "20",
+      "name": "Book of Vows",
+      "arabicName": "كِتَابُ النُّذُورِ",
+      "hadithCount": 22
+    },
+    {
+      "number": "21",
+      "name": "Book of Hudud (Legal Punishments)",
+      "arabicName": "كِتَابُ الحُدُودِ",
+      "hadithCount": 81
+    },
+    {
+      "number": "22",
+      "name": "Book of Expeditions",
+      "arabicName": "كِتَابُ السِّيَرِ",
+      "hadithCount": 409
+    },
+    {
+      "number": "23",
+      "name": "Book of Lost Property",
+      "arabicName": "كِتَابُ اللُّقَطَةِ",
+      "hadithCount": 12
+    },
+    {
+      "number": "24",
+      "name": "Book of Endowments",
+      "arabicName": "كِتَابُ الوَقْفِ",
+      "hadithCount": 4
+    },
+    {
+      "number": "25",
+      "name": "Book of Sales",
+      "arabicName": "كِتَابُ البُيُوعِ",
+      "hadithCount": 146
+    },
+    {
+      "number": "26",
+      "name": "Book of Legal Disabilities",
+      "arabicName": "كِتَابُ الحَجْرِ",
+      "hadithCount": 5
+    },
+    {
+      "number": "27",
+      "name": "Book of Guarantee",
+      "arabicName": "كِتَابُ الكَفَالَةِ",
+      "hadithCount": 1
+    },
+    {
+      "number": "28",
+      "name": "Book of Judgement",
+      "arabicName": "كِتَابُ القَضَاءِ",
+      "hadithCount": 24
+    },
+    {
+      "number": "29",
+      "name": "Book of Testimonies",
+      "arabicName": "كِتَابُ الشَّهَادَاتِ",
+      "hadithCount": 1
+    },
+    {
+      "number": "30",
+      "name": "Book of Claims",
+      "arabicName": "كِتَابُ الدَّعْوَى",
+      "hadithCount": 11
+    },
+    {
+      "number": "31",
+      "name": "Book of Reconciliation",
+      "arabicName": "كِتَابُ الصُّلْحِ",
+      "hadithCount": 3
+    },
+    {
+      "number": "32",
+      "name": "Book of Lending",
+      "arabicName": "كِتَابُ العَارِيَةِ",
+      "hadithCount": 3
+    },
+    {
+      "number": "33",
+      "name": "Book of Gifts",
+      "arabicName": "كِتَابُ الهِبَةِ",
+      "hadithCount": 29
+    },
+    {
+      "number": "34",
+      "name": "Book of Raqba and ‘Umra (Conditional Gifts)",
+      "arabicName": "كِتَابُ الرُّقْبَى وَالعُمْرَى",
+      "hadithCount": 16
+    },
+    {
+      "number": "35",
+      "name": "Book of Hiring",
+      "arabicName": "كِتَابُ الإِجَارَةِ",
+      "hadithCount": 18
+    },
+    {
+      "number": "36",
+      "name": "Book of Usurpation",
+      "arabicName": "كِتَابُ الغَصْبِ",
+      "hadithCount": 18
+    },
+    {
+      "number": "37",
+      "name": "Book of Preemption",
+      "arabicName": "كِتَابُ الشُّفْعَةِ",
+      "hadithCount": 10
+    },
+    {
+      "number": "38",
+      "name": "Book of Sharecropping",
+      "arabicName": "كِتَابُ المُزَارَعَةِ",
+      "hadithCount": 14
+    },
+    {
+      "number": "39",
+      "name": "Book of Reviving Dead Land",
+      "arabicName": "كِتَابُ إِحْيَاءِ المَوَاتِ",
+      "hadithCount": 4
+    },
+    {
+      "number": "40",
+      "name": "Book of Foods",
+      "arabicName": "كِتَابُ الأَطْعِمَةِ",
+      "hadithCount": 108
+    },
+    {
+      "number": "41",
+      "name": "Book of Drinks",
+      "arabicName": "كِتَابُ الأَشْرِبَةِ",
+      "hadithCount": 102
+    },
+    {
+      "number": "42",
+      "name": "Book of Clothing and its Etiquette",
+      "arabicName": "كِتَابُ اللِّبَاسِ وَآدَابِهِ",
+      "hadithCount": 46
+    },
+    {
+      "number": "43",
+      "name": "Book of Adornment and Perfuming",
+      "arabicName": "كِتَابُ الزِّينَةِ وَالتَّطْيِيبِ",
+      "hadithCount": 93
+    },
+    {
+      "number": "44",
+      "name": "Book of Prohibitions and Permissions",
+      "arabicName": "كِتَابُ الحَظْرِ وَالإِبَاحَةِ",
+      "hadithCount": 324
+    },
+    {
+      "number": "45",
+      "name": "Book of Hunting",
+      "arabicName": "كِتَابُ الصَّيْدِ",
+      "hadithCount": 4
+    },
+    {
+      "number": "46",
+      "name": "Book of Slaughtered Animals",
+      "arabicName": "كِتَابُ الذَّبَائِحِ",
+      "hadithCount": 14
+    },
+    {
+      "number": "47",
+      "name": "Book of Sacrifice",
+      "arabicName": "كِتَابُ الأُضْحِيَةِ",
+      "hadithCount": 37
+    },
+    {
+      "number": "48",
+      "name": "Book of Pledges",
+      "arabicName": "كِتَابُ الرَّهْنِ",
+      "hadithCount": 37
+    },
+    {
+      "number": "49",
+      "name": "Book of Offenses",
+      "arabicName": "كِتَابُ الجِنَايَاتِ",
+      "hadithCount": 39
+    },
+    {
+      "number": "50",
+      "name": "Book of Blood Money",
+      "arabicName": "كِتَابُ الدِّيَاتِ",
+      "hadithCount": 13
+    },
+    {
+      "number": "51",
+      "name": "Book of Wills",
+      "arabicName": "كِتَابُ الوَصِيَّةِ",
+      "hadithCount": 5
+    },
+    {
+      "number": "52",
+      "name": "Book of Inheritance",
+      "arabicName": "كِتَابُ الفَرَائِضِ",
+      "hadithCount": 12
+    },
+    {
+      "number": "53",
+      "name": "Book of Dreams",
+      "arabicName": "كِتَابُ الرُّؤْيَا",
+      "hadithCount": 21
+    },
+    {
+      "number": "54",
+      "name": "Book of Medicine",
+      "arabicName": "كِتَابُ الطِّبِّ",
+      "hadithCount": 23
+    },
+    {
+      "number": "55",
+      "name": "Book of Ruqyah and Amulets",
+      "arabicName": "كِتَابُ الرُّقَى وَالتَّمَائِمِ",
+      "hadithCount": 30
+    },
+    {
+      "number": "56",
+      "name": "Book of Contagion, Omens, and Good Signs",
+      "arabicName": "كِتَابُ العَدْوَى وَالطِّيَرَةِ وَالفَأْلِ",
+      "hadithCount": 15
+    },
+    {
+      "number": "57",
+      "name": "Book of Stars and Weather",
+      "arabicName": "كِتَابُ النُّجُومِ وَالأَنْوَاءِ",
+      "hadithCount": 7
+    },
+    {
+      "number": "58",
+      "name": "Book of Divination and Magic",
+      "arabicName": "كِتَابُ الكِهَانَةِ وَالسِّحْرِ",
+      "hadithCount": 2
+    },
+    {
+      "number": "59",
+      "name": "Book of History",
+      "arabicName": "كِتَابُ التَّارِيخِ",
+      "hadithCount": 716
+    },
+    {
+      "number": "60",
+      "name": "Book of the Prophet’s ﷺ Reports on the Virtues of the…",
+      "arabicName": "كِتَابُ إِخْبَارِهِ ﷺ عَنْ مَنَاقِبِ الصَّحَابَةِ رِجَالِهِمْ وَنِسَائِهِمْ بِذِكْرِ أَسْمَائِهِمْ رِضْوَانُ اللَّهِ عَلَيْهِمْ أَجْمَعِينَ",
+      "hadithCount": 638
+    }
+  ],
+  "source": "Hadith text, translations and gradings: Tohed (https://en.tohed.com). Grading attributions preserved."
+}
