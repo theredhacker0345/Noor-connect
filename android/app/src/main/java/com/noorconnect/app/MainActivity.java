@@ -28,6 +28,7 @@ import com.getcapacitor.WebViewListener;
 public class MainActivity extends BridgeActivity {
     private static final int EXACT_ALARM_PERMISSION_REQUEST = 9001;
     private static final int BATTERY_OPTIMIZATION_REQUEST = 9002;
+    private boolean lastExactAlarmPermission;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -43,6 +44,7 @@ public class MainActivity extends BridgeActivity {
         // Create default notification channel for Capacitor LocalNotifications
         createDefaultNotificationChannel();
 
+        lastExactAlarmPermission = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && canScheduleExactAlarms();
         // Request SCHEDULE_EXACT_ALARM permission on Android 12+ (API 31+)
         requestExactAlarmPermission();
 
@@ -196,6 +198,13 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onResume() {
         super.onResume();
+        // Returning from the OS settings screen is the reliable way to notice
+        // that exact-alarm permission was granted; upgrade inexact alarms then.
+        boolean hasPermission = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && canScheduleExactAlarms();
+        if (hasPermission && !lastExactAlarmPermission) {
+            NativeAdhanScheduler.rescheduleAlarms(this);
+        }
+        lastExactAlarmPermission = hasPermission;
     }
 
     /**

@@ -71,16 +71,6 @@
             android:enabled="true"
             android:exported="false" />
 
-        <!-- Upgrades inexact adhan alarms as soon as exact-alarm permission is granted -->
-        <receiver
-            android:name=".ExactAlarmPermissionReceiver"
-            android:enabled="true"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="android.provider.Settings.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
-            </intent-filter>
-        </receiver>
-
         <!-- Restores adhan alarms after reboot / time / timezone change -->
         <receiver
             android:name=".BootReceiver"

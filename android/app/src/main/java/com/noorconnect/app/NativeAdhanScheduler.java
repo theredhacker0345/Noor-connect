@@ -21,7 +21,7 @@ import java.util.Set;
  * - Immune to battery optimisation
  * - Shows ⏰ alarm icon in status bar (users expect this)
  * - Requires SCHEDULE_EXACT_ALARM on API 31+; when denied we fall back to
- *   an inexact alarm and upgrade it via ExactAlarmPermissionReceiver
+ *   an inexact alarm and upgrade it when MainActivity notices the grant
  * - No persistent foreground service needed
  *
  * Alarms are persisted in SharedPreferences so they can be restored
