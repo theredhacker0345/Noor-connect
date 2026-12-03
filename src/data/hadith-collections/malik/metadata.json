@@ -13,9 +13,9 @@
     {
       "number": "1",
       "name": "All Hadith",
-      "arabicName": "جميع الأحاديث",
+      "arabicName": "",
       "hadithCount": 3715,
-      "description": "Complete collection of Muwatta Malik hadiths."
+      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     }
   ]
 }

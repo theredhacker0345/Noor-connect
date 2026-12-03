@@ -13,359 +13,308 @@
     {
       "number": "1",
       "name": "The Book of Purification",
-      "arabicName": "",
-      "hadithCount": 6039,
-      "description": "Comprehensive rulings on Taharah, including all forms of ritual purity required for acts of worship."
+      "arabicName": "باب تَأْوِيلِ قَوْلِهِ عَزَّ وَجَلَّ ‏{‏ إِذَا قُمْتُمْ إِلَى الصَّلاَةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ ‏}‏ ‏‏",
+      "hadithCount": 325
     },
     {
       "number": "2",
       "name": "The Book of Water",
-      "arabicName": "",
-      "hadithCount": 23,
-      "description": "Rights and responsibilities regarding water sources and irrigation distribution."
+      "arabicName": "باب  قَالَ اللَّهُ عَزَّ وَجَلَّ ‏{‏ وَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً طَهُورًا ‏}‏ وَقَالَ تَعَالَى ‏{‏ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا ‏}‏",
+      "hadithCount": 23
     },
     {
       "number": "3",
       "name": "The Book of Menstruation and Istihadah",
-      "arabicName": "",
-      "hadithCount": 48,
-      "description": "Islamic jurisprudence regarding menstruation (Hayd) and postnatal bleeding, detailing their effect on worship."
+      "arabicName": "باب بَدْءُ الْحِيضِ وَهَلْ يُسَمَّى الْحِيضُ نِفَاسًا",
+      "hadithCount": 48
     },
     {
       "number": "4",
       "name": "The Book of Ghusl and Tayammum",
-      "arabicName": "",
-      "hadithCount": 53,
-      "description": "Guidelines concerning the major ritual bath (Ghusl) and the circumstances requiring it."
+      "arabicName": "باب ذِكْرِ نَهْىِ الْجُنُبِ عَنْ الاِغْتِسَالِ، فِي الْمَاءِ الدَّائِمِ",
+      "hadithCount": 53
     },
     {
       "number": "5",
       "name": "The Book of Salah",
-      "arabicName": "",
-      "hadithCount": 46,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فَرْضِ الصَّلاَةِ وَذِكْرِ اخْتِلاَفِ النَّاقِلِينَ فِي إِسْنَادِ حَدِيثِ أَنَسِ بْنِ مَالِكٍ - رضى الله عنه - وَاخْتِلاَفِ أَلْفَاظِهِمْ فِيهِ ‏.‏",
+      "hadithCount": 46
     },
     {
       "number": "6",
       "name": "The Book of the Times (of Prayer)",
-      "arabicName": "",
-      "hadithCount": 132,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب ‏.‏",
+      "hadithCount": 132
     },
     {
       "number": "7",
       "name": "The Book of the Adhan (The Call to Prayer)",
-      "arabicName": "",
-      "hadithCount": 62,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب بَدْءِ الأَذَانِ",
+      "hadithCount": 62
     },
     {
       "number": "8",
       "name": "The Book of the Masjids",
-      "arabicName": "",
-      "hadithCount": 54,
-      "description": "The virtues of mosques, the acts of worship performed within them, and guidelines for attendees."
+      "arabicName": "باب الْفَضْلِ فِي بِنَاءِ الْمَسَاجِدِ",
+      "hadithCount": 54
     },
     {
       "number": "9",
       "name": "The Book of the Qiblah",
-      "arabicName": "",
-      "hadithCount": 35,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب اسْتِقْبَالِ الْقِبْلَةِ",
+      "hadithCount": 35
     },
     {
       "number": "10",
       "name": "The Book of Leading the Prayer (Al-Imamah)",
-      "arabicName": "",
-      "hadithCount": 99,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب ذِكْرِ الإِمَامَةِ وَالْجَمَاعَةِ إِمَامَةِ أَهْلِ الْعِلْمِ وَالْفَضْلِ",
+      "hadithCount": 99
     },
     {
       "number": "11",
       "name": "The Book of the Commencement of the Prayer",
-      "arabicName": "",
-      "hadithCount": 153,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب الْعَمَلِ فِي افْتِتَاحِ الصَّلاَةِ",
+      "hadithCount": 153
     },
     {
       "number": "12",
       "name": "The Book of The At-Tatbiq (Clasping One's Hands Together)",
-      "arabicName": "",
-      "hadithCount": 150,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب التطبيق",
+      "hadithCount": 150
     },
     {
       "number": "13",
       "name": "The Book of Forgetfulness (In Prayer)",
-      "arabicName": "",
-      "hadithCount": 188,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب التَّكْبِيرِ إِذَا قَامَ مِنَ الرَّكْعَتَيْنِ",
+      "hadithCount": 188
     },
     {
       "number": "14",
       "name": "The Book of Jumu'ah (Friday Prayer)",
-      "arabicName": "",
-      "hadithCount": 69,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "إِيجَابُ الْجُمُعَةِ",
+      "hadithCount": 69
     },
     {
       "number": "15",
       "name": "The Book of Shortening the Prayer When Traveling",
-      "arabicName": "",
-      "hadithCount": 26,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب",
+      "hadithCount": 26
     },
     {
       "number": "16",
       "name": "The Book of Eclipses",
-      "arabicName": "",
-      "hadithCount": 45,
-      "description": "Sunnah of the eclipse prayers (Salat al-Kusuf and Khusuf), recognizing natural phenomena as signs of Allah's power."
+      "arabicName": "باب كُسُوفِ الشَّمْسِ وَالْقَمَرِ",
+      "hadithCount": 45
     },
     {
       "number": "17",
       "name": "The Book of Praying for Rain (Al-Istisqa')",
-      "arabicName": "",
-      "hadithCount": 25,
-      "description": "The prayer for seeking rain (Salat al-Istisqa) performed during times of drought."
+      "arabicName": "باب مَتَى يَسْتَسْقِي الإِمَامُ‏",
+      "hadithCount": 25
     },
     {
       "number": "18",
       "name": "The Book of the Fear Prayer",
-      "arabicName": "",
-      "hadithCount": 27,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب",
+      "hadithCount": 27
     },
     {
       "number": "19",
       "name": "The Book of the Prayer for the Two 'Eids",
-      "arabicName": "",
-      "hadithCount": 42,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب",
+      "hadithCount": 42
     },
     {
       "number": "20",
-      "name": "The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day",
-      "arabicName": "",
-      "hadithCount": 220,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "name": "Encouragement to pray in houses and the virtue of doing so",
+      "arabicName": "باب الْحَثِّ عَلَى الصَّلاَةِ فِي الْبُيُوتِ وَالْفَضْلِ فِي ذَلِكَ",
+      "hadithCount": 220
     },
     {
       "number": "21",
       "name": "The Book of Funerals",
-      "arabicName": "",
-      "hadithCount": 272,
-      "description": "Instructions on washing, shrouding, praying over, and burying the deceased, as well as mourning etiquette."
+      "arabicName": "باب تَمَنِّي الْمَوْتِ ‏",
+      "hadithCount": 272
     },
     {
       "number": "22",
       "name": "The Book of Fasting",
-      "arabicName": "",
-      "hadithCount": 345,
-      "description": "Regulations regarding obligatory fasting during Ramadan and voluntary fasts throughout the year."
+      "arabicName": "باب وُجُوبِ الصِّيَامِ ‏‏",
+      "hadithCount": 345
     },
     {
       "number": "23",
       "name": "The Book of Zakah",
-      "arabicName": "",
-      "hadithCount": 184,
-      "description": "Comprehensive guide to the obligatory almsgiving (Zakat), detailing who must pay, allowable recipients, and calculable wealth types."
+      "arabicName": "باب وُجُوبِ الزَّكَاةِ ‏‏",
+      "hadithCount": 184
     },
     {
       "number": "24",
       "name": "The Book of Hajj",
-      "arabicName": "",
-      "hadithCount": 467,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "باب وُجُوبِ الْحَجِّ ‏‏",
+      "hadithCount": 467
     },
     {
       "number": "25",
       "name": "The Book of Jihad",
-      "arabicName": "",
-      "hadithCount": 111,
-      "description": "The principles of struggle, rules of military engagement, treaties, and the high status of martyrs."
+      "arabicName": "باب وُجُوبِ الْجِهَادِ ‏.‏",
+      "hadithCount": 111
     },
     {
       "number": "26",
       "name": "The Book of Marriage",
-      "arabicName": "",
-      "hadithCount": 193,
-      "description": "Extensive teachings on the marital contract, domestic harmony, choosing a spouse, and spousal rights."
+      "arabicName": "باب ذِكْرِ أَمْرِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي النِّكَاحِ وَأَزْوَاجِهِ وَمَا أَبَاحَ اللَّهُ عَزَّ وَجَلَّ لِنَبِيِّهِ صلى الله عليه وسلم وَحَظَرَهُ عَلَى خَلْقِهِ زِيَادَةً فِي كَرَامَتِهِ وَتَنْبِيهًا لِفَضِيلَتِهِ ‏.‏",
+      "hadithCount": 193
     },
     {
       "number": "27",
       "name": "The Book of Divorce",
-      "arabicName": "",
-      "hadithCount": 174,
-      "description": "The procedures, cooling-off periods (Iddah), and regulations surrounding marital dissolution (Talaq)."
+      "arabicName": "باب وَقْتِ الطَّلاَقِ لِلْعِدَّةِ الَّتِي أَمَرَ اللَّهُ عَزَّ وَجَلَّ أَنْ تُطَلَّقَ لَهَا النِّسَاءُ ‏‏",
+      "hadithCount": 174
     },
     {
       "number": "28",
       "name": "The Book of Horses, Races and Shooting",
-      "arabicName": "",
-      "hadithCount": 33,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 33
     },
     {
       "number": "29",
       "name": "The Book of Endowments",
-      "arabicName": "",
-      "hadithCount": 17,
-      "description": "Principles of establishing continuous charities or trusts (Waqf) for public or specialized benefit."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 17
     },
     {
       "number": "30",
       "name": "The Book of Wills",
-      "arabicName": "",
-      "hadithCount": 61,
-      "description": "Instructions on bequeathing property through a final testament (Wasiyyah) within permitted Islamic limits."
+      "arabicName": "باب الْكَرَاهِيَةِ فِي تَأْخِيرِ الْوَصِيَّةِ",
+      "hadithCount": 61
     },
     {
       "number": "31",
       "name": "The Book of Presents",
-      "arabicName": "",
-      "hadithCount": 16,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ذِكْرِ اخْتِلاَفِ أَلْفَاظِ النَّاقِلِينَ لِخَبَرِ النُّعْمَانِ بْنِ بَشِيرٍ فِي النُّحْلِ",
+      "hadithCount": 16
     },
     {
       "number": "32",
       "name": "The Book of Gifts",
-      "arabicName": "",
-      "hadithCount": 18,
-      "description": "The etiquette and legal parameters of giving gifts, transferring wealth, and fostering goodwill."
+      "arabicName": "باب هِبَةِ الْمَشَاعِ ‏‏",
+      "hadithCount": 18
     },
     {
       "number": "33",
       "name": "The Book of ar-Ruqba",
-      "arabicName": "",
-      "hadithCount": 14,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ذِكْرِ الاِخْتِلاَفِ عَلَى ابْنِ أَبِي نَجِيحٍ فِي خَبَرِ زَيْدِ بْنِ ثَابِتٍ فِيهِ ‏‏",
+      "hadithCount": 14
     },
     {
       "number": "34",
       "name": "The Book of 'Umra",
-      "arabicName": "",
-      "hadithCount": 42,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏{‏ ‏.‏..}‏",
+      "hadithCount": 42
     },
     {
       "number": "35",
       "name": "The Book of Oaths and Vows",
-      "arabicName": "",
-      "hadithCount": 96,
-      "description": "Rulings on swearing oaths, fulfilling vows, and the expiation required when breaking them."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 96
     },
     {
       "number": "36",
       "name": "The Book of the Kind Treatment of Women",
-      "arabicName": "",
-      "hadithCount": 27,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب حُبِّ النِّسَاءِ ‏‏",
+      "hadithCount": 27
     },
     {
       "number": "37",
       "name": "The Book of Fighting [The Prohibition of Bloodshed]",
-      "arabicName": "",
-      "hadithCount": 167,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 167
     },
     {
       "number": "38",
       "name": "The Book of Distribution of Al-Fay'",
-      "arabicName": "",
-      "hadithCount": 16,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 16
     },
     {
       "number": "39",
       "name": "The Book of al-Bay'ah",
-      "arabicName": "",
-      "hadithCount": 63,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الْبَيْعَةِ عَلَى السَّمْعِ وَالطَّاعَةِ ‏‏",
+      "hadithCount": 63
     },
     {
       "number": "40",
       "name": "The Book of al-'Aqiqah",
-      "arabicName": "",
-      "hadithCount": 10,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 10
     },
     {
       "number": "41",
       "name": "The Book of al-Fara' and al-'Atirah",
-      "arabicName": "",
-      "hadithCount": 41,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 41
     },
     {
       "number": "42",
       "name": "The Book of Hunting and Slaughtering",
-      "arabicName": "",
-      "hadithCount": 98,
-      "description": "Rules regarding lawful hunting practices, use of hunting animals, and slaughtering conditions."
+      "arabicName": "باب الأَمْرِ بِالتَّسْمِيَةِ عِنْدَ الصَّيْدِ ‏‏",
+      "hadithCount": 98
     },
     {
       "number": "43",
       "name": "The Book of ad-Dahaya (Sacrifices)",
-      "arabicName": "",
-      "hadithCount": 88,
-      "description": "The Sunnah of ritual animal sacrifice during Eid al-Adha (Udhiyah) and child birth (Aqiqah)."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 88
     },
     {
       "number": "44",
       "name": "The Book of Financial Transactions",
-      "arabicName": "",
-      "hadithCount": 257,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الْحَثِّ عَلَى الْكَسْبِ ‏‏",
+      "hadithCount": 257
     },
     {
       "number": "45",
       "name": "The Book of Oaths (qasamah), Retaliation and Blood Money",
-      "arabicName": "",
-      "hadithCount": 164,
-      "description": "Rulings on swearing oaths, fulfilling vows, and the expiation required when breaking them."
+      "arabicName": "باب ذِكْرِ الْقَسَامَةِ الَّتِي كَانَتْ فِي الْجَاهِلِيَّةِ ‏‏",
+      "hadithCount": 164
     },
     {
       "number": "46",
       "name": "The Book of Cutting off the Hand of the Thief",
-      "arabicName": "",
-      "hadithCount": 114,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب تَعْظِيمِ السَّرِقَةِ ‏‏",
+      "hadithCount": 114
     },
     {
       "number": "47",
       "name": "The Book Of Faith and its Signs",
-      "arabicName": "",
-      "hadithCount": 55,
-      "description": "Fundamental teachings on faith (Iman), its branches, and matters of belief in Allah, His Angels, Books, Messengers, and the Last Day."
+      "arabicName": "باب ذِكْرِ أَفْضَلِ الأَعْمَالِ ‏‏",
+      "hadithCount": 55
     },
     {
       "number": "48",
       "name": "The Book of Adornment",
-      "arabicName": "",
-      "hadithCount": 339,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الْفِطْرَةِ ‏‏",
+      "hadithCount": 339
     },
     {
       "number": "49",
       "name": "The Book of the Etiquette of Judges",
-      "arabicName": "",
-      "hadithCount": 49,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فَضْلِ الْحَاكِمِ الْعَادِلِ فِي حُكْمِهِ",
+      "hadithCount": 49
     },
     {
       "number": "50",
       "name": "The Book of Seeking Refuge with Allah",
-      "arabicName": "",
-      "hadithCount": 112,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب ‏‏",
+      "hadithCount": 112
     },
     {
       "number": "51",
       "name": "The Book of Drinks",
-      "arabicName": "",
-      "hadithCount": 220,
-      "description": "Permitted beverages, prohibitions on intoxicants, and the Prophetic manners for drinking."
+      "arabicName": "باب تَحْرِيمِ الْخَمْرِ",
+      "hadithCount": 220
     }
   ]
 }

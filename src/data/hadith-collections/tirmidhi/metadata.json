@@ -13,345 +13,296 @@
     {
       "number": "1",
       "name": "The Book on Purification",
-      "arabicName": "",
-      "hadithCount": 4097,
-      "description": "Comprehensive rulings on Taharah, including all forms of ritual purity required for acts of worship."
+      "arabicName": "باب مَا جَاءَ لاَ تُقْبَلُ صَلاَةٌ بِغَيْرِ طُهُورٍ  ‏",
+      "hadithCount": 148
     },
     {
       "number": "2",
       "name": "The Book on Salat (Prayer)",
-      "arabicName": "",
-      "hadithCount": 304,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب مَا جَاءَ فِي مَوَاقِيتِ الصَّلاَةِ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏ ‏",
+      "hadithCount": 304
     },
     {
       "number": "3",
       "name": "The Book on Al-Witr",
-      "arabicName": "",
-      "hadithCount": 35,
-      "description": "The rulings and virtues of the odd-numbered night prayer (Witr) as a highly recommended Sunnah."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ الْوِتْرِ",
+      "hadithCount": 35
     },
     {
       "number": "4",
       "name": "The Book on the Day of Friday",
-      "arabicName": "",
-      "hadithCount": 42,
-      "description": "Special rulings and virtues corresponding to Jumu'ah (Friday) prayer and the Friday sermon (Khutbah)."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ يَوْمِ الْجُمُعَةِ",
+      "hadithCount": 42
     },
     {
       "number": "5",
       "name": "The Book on the Two Eids",
-      "arabicName": "",
-      "hadithCount": 14,
-      "description": "Guidance on the celebrations, prayers, and rulings of the two Islamic holidays: Eid al-Fitr and Eid al-Adha."
+      "arabicName": "باب مَا جَاءَ فِي الْمَشْىِ يَوْمَ الْعِيدِ",
+      "hadithCount": 14
     },
     {
       "number": "6",
       "name": "The Book on Traveling",
-      "arabicName": "",
-      "hadithCount": 73,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي التَّقْصِيرِ فِي السَّفَرِ",
+      "hadithCount": 73
     },
     {
       "number": "7",
       "name": "The Book on Zakat",
-      "arabicName": "",
-      "hadithCount": 65,
-      "description": "Comprehensive guide to the obligatory almsgiving (Zakat), detailing who must pay, allowable recipients, and calculable wealth types."
+      "arabicName": "باب مَا جَاءَ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي مَنْعِ الزَّكَاةِ مِنَ التَّشْدِيدِ ‏.‏",
+      "hadithCount": 65
     },
     {
       "number": "8",
       "name": "The Book on Fasting",
-      "arabicName": "",
-      "hadithCount": 127,
-      "description": "Regulations regarding obligatory fasting during Ramadan and voluntary fasts throughout the year."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ شَهْرِ رَمَضَانَ ‏‏",
+      "hadithCount": 127
     },
     {
       "number": "9",
       "name": "The Book on Hajj",
-      "arabicName": "",
-      "hadithCount": 158,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "باب مَا جَاءَ فِي حُرْمَةِ مَكَّةَ",
+      "hadithCount": 158
     },
     {
       "number": "10",
       "name": "The Book on Jana''iz (Funerals)",
-      "arabicName": "",
-      "hadithCount": 115,
-      "description": "Instructions on washing, shrouding, praying over, and burying the deceased, as well as mourning etiquette."
+      "arabicName": "باب مَا جَاءَ فِي ثَوَابِ الْمَرِيضِ ‏",
+      "hadithCount": 115
     },
     {
       "number": "11",
       "name": "The Book on Marriage",
-      "arabicName": "",
-      "hadithCount": 67,
-      "description": "Extensive teachings on the marital contract, domestic harmony, choosing a spouse, and spousal rights."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ التَّزْوِيجِ وَالْحَثِّ عَلَيْهِ",
+      "hadithCount": 67
     },
     {
       "number": "12",
       "name": "The Book on Suckling",
-      "arabicName": "",
-      "hadithCount": 29,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ يُحَرَّمُ مِنَ الرَّضَاعِ مَا يُحَرَّمُ مِنَ النَّسَبِ ‏",
+      "hadithCount": 29
     },
     {
       "number": "13",
       "name": "The Book on Divorce and Li'an",
-      "arabicName": "",
-      "hadithCount": 31,
-      "description": "The procedures, cooling-off periods (Iddah), and regulations surrounding marital dissolution (Talaq)."
+      "arabicName": "باب مَا جَاءَ فِي طَلاَقِ السُّنَّةِ ‏",
+      "hadithCount": 31
     },
     {
       "number": "14",
       "name": "The Book on Business",
-      "arabicName": "",
-      "hadithCount": 125,
-      "description": "Islamic commercial law, including permissible trade, prohibited transactions, and business ethics."
+      "arabicName": "باب مَا جَاءَ فِي تَرْكِ الشُّبُهَاتِ ‏‏",
+      "hadithCount": 125
     },
     {
       "number": "15",
       "name": "The Chapters On Judgements From The Messenger of Allah",
-      "arabicName": "",
-      "hadithCount": 66,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي الْقَاضِي ‏",
+      "hadithCount": 66
     },
     {
       "number": "16",
       "name": "The Book on Blood Money",
-      "arabicName": "",
-      "hadithCount": 39,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي الدِّيَةِ كَمْ هِيَ مِنَ الإِبِلِ",
+      "hadithCount": 39
     },
     {
       "number": "17",
       "name": "The Book on Legal Punishments (Al-Hudud)",
-      "arabicName": "",
-      "hadithCount": 47,
-      "description": "The prescribed penalties (Hudud) for major transgressions to preserve societal justice and security."
+      "arabicName": "باب مَا جَاءَ فِيمَنْ لاَ يَجِبُ عَلَيْهِ الْحَدُّ ‏.‏",
+      "hadithCount": 47
     },
     {
       "number": "18",
       "name": "The Book on Hunting",
-      "arabicName": "",
-      "hadithCount": 36,
-      "description": "Rules regarding lawful hunting practices, use of hunting animals, and slaughtering conditions."
+      "arabicName": "باب مَا جَاءَ مَا يُؤْكَلُ مِنْ صَيْدِ الْكَلْبِ وَمَا لاَ يُؤْكَلُ ‏.‏",
+      "hadithCount": 36
     },
     {
       "number": "19",
       "name": "The Book on Sacrifices",
-      "arabicName": "",
-      "hadithCount": 36,
-      "description": "The Sunnah of ritual animal sacrifice during Eid al-Adha (Udhiyah) and child birth (Aqiqah)."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ الأُضْحِيَةِ ‏‏",
+      "hadithCount": 36
     },
     {
       "number": "20",
       "name": "The Book on Vows and Oaths",
-      "arabicName": "",
-      "hadithCount": 26,
-      "description": "Rulings on swearing oaths, fulfilling vows, and the expiation required when breaking them."
+      "arabicName": "باب مَا جَاءَ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنْ لاَ نَذْرَ فِي مَعْصِيَةٍ",
+      "hadithCount": 26
     },
     {
       "number": "21",
       "name": "The Book on Military Expeditions",
-      "arabicName": "",
-      "hadithCount": 83,
-      "description": "Historical accounts of military expeditions and battles led by the Prophet (ﷺ)."
+      "arabicName": "باب مَا جَاءَ فِي الدَّعْوَةِ قَبْلَ الْقِتَالِ",
+      "hadithCount": 83
     },
     {
       "number": "22",
       "name": "The Book on Virtues of Jihad",
-      "arabicName": "",
-      "hadithCount": 52,
-      "description": "The principles of struggle, rules of military engagement, treaties, and the high status of martyrs."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ الْجِهَادِ ‏‏",
+      "hadithCount": 52
     },
     {
       "number": "23",
       "name": "The Book on Jihad",
-      "arabicName": "",
-      "hadithCount": 53,
-      "description": "The principles of struggle, rules of military engagement, treaties, and the high status of martyrs."
+      "arabicName": "باب مَا جَاءَ فِي الرُّخْصَةِ لأَهْلِ الْعُذْرِ فِي الْقُعُودِ",
+      "hadithCount": 53
     },
     {
       "number": "24",
       "name": "The Book on Clothing",
-      "arabicName": "",
-      "hadithCount": 76,
-      "description": "Islamic guidelines regarding modesty in dress, adornment, prohibitions on certain fabrics, and personal grooming."
+      "arabicName": "باب مَا جَاءَ فِي الْحَرِيرِ وَالذَّهَبِ‏",
+      "hadithCount": 76
     },
     {
       "number": "25",
       "name": "The Book on Food",
-      "arabicName": "",
-      "hadithCount": 78,
-      "description": "Dietary laws distinguishing lawful (Halal) provisions from unlawful (Haram) foods, and etiquette of eating."
+      "arabicName": "باب مَا جَاءَ عَلَى مَا كَانَ يَأْكُلُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏‏",
+      "hadithCount": 78
     },
     {
       "number": "26",
       "name": "The Book on Drinks",
-      "arabicName": "",
-      "hadithCount": 37,
-      "description": "Permitted beverages, prohibitions on intoxicants, and the Prophetic manners for drinking."
+      "arabicName": "باب مَا جَاءَ فِي شَارِبِ الْخَمْرِ ‏",
+      "hadithCount": 37
     },
     {
       "number": "27",
-      "name": "Chapters on Righteousness And Maintaining Good Relations With Relatives",
-      "arabicName": "",
-      "hadithCount": 141,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "name": "What Has Been Related About Being Dutiful To Parents.",
+      "arabicName": "باب مَا جَاءَ فِي بِرِّ الْوَالِدَيْنِ ‏",
+      "hadithCount": 141
     },
     {
       "number": "28",
       "name": "Chapters on Medicine",
-      "arabicName": "",
-      "hadithCount": 53,
-      "description": "The Prophetic approach to health, remedies, diseases, and the balance between relying on Allah and seeking treatment."
+      "arabicName": "باب مَا جَاءَ فِي الْحِمْيَةِ ‏‏",
+      "hadithCount": 53
     },
     {
       "number": "29",
       "name": "Chapters On Inheritance",
-      "arabicName": "",
-      "hadithCount": 26,
-      "description": "The complex and precise distribution of inherited wealth among surviving relatives as ordained in Islam."
+      "arabicName": "باب مَا جَاءَ مَنْ تَرَكَ مَالاً فَلِوَرَثَتِهِ ‏",
+      "hadithCount": 26
     },
     {
       "number": "30",
       "name": "Chapters On Wasaya (Wills and Testament)",
-      "arabicName": "",
-      "hadithCount": 9,
-      "description": "Instructions on bequeathing property through a final testament (Wasiyyah) within permitted Islamic limits."
+      "arabicName": "باب مَا جَاءَ فِي الْوَصِيَّةِ بِالثُّلُثِ ‏",
+      "hadithCount": 9
     },
     {
       "number": "31",
       "name": "Chapters On Wala' And Gifts",
-      "arabicName": "",
-      "hadithCount": 9,
-      "description": "The etiquette and legal parameters of giving gifts, transferring wealth, and fostering goodwill."
+      "arabicName": "باب مَا جَاءَ أَنَّ الْوَلاَءَ لِمَنْ أَعْتَقَ ‏",
+      "hadithCount": 9
     },
     {
       "number": "32",
       "name": "Chapters On Al-Qadar",
-      "arabicName": "",
-      "hadithCount": 25,
-      "description": "Understanding the divine preordainment (Qadar) and trusting in Allah's ultimate plan."
+      "arabicName": "باب مَا جَاءَ فِي التَّشْدِيدِ فِي الْخَوْضِ فِي الْقَدَرِ ‏",
+      "hadithCount": 25
     },
     {
       "number": "33",
       "name": "Chapters On Al-Fitan",
-      "arabicName": "",
-      "hadithCount": 112,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ لاَ يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلاَّ بِإِحْدَى ثَلاَثٍ ‏‏",
+      "hadithCount": 112
     },
     {
       "number": "34",
       "name": "Chapters On Dreams",
-      "arabicName": "",
-      "hadithCount": 25,
-      "description": "The significance of dreams, visions, and their interpretations in Islamic tradition."
+      "arabicName": "باب أَنَّ رُؤْيَا الْمُؤْمِنِ جُزْءٌ مِنْ سِتَّةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ ‏",
+      "hadithCount": 25
     },
     {
       "number": "35",
       "name": "Chapters On Witnesses",
-      "arabicName": "",
-      "hadithCount": 10,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي الشُّهَدَاءِ أَيُّهُمْ خَيْرٌ ‏",
+      "hadithCount": 10
     },
     {
       "number": "36",
       "name": "Chapters On Zuhd",
-      "arabicName": "",
-      "hadithCount": 112,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي أَنَّ الصِّحَّةَ وَالْفَرَاغَ نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ ‏",
+      "hadithCount": 112
     },
     {
       "number": "37",
-      "name": "Chapters on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara'",
-      "arabicName": "",
-      "hadithCount": 108,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "name": "On the Day of Judgement",
+      "arabicName": "باب فِي الْقِيَامَةِ",
+      "hadithCount": 108
     },
     {
       "number": "38",
       "name": "Chapters on the description of Paradise",
-      "arabicName": "",
-      "hadithCount": 50,
-      "description": "Vivid depictions of Jannah, its bounties, and the characteristics of its eternal inhabitants."
+      "arabicName": "باب مَا جَاءَ فِي صِفَةِ شَجَرِ الْجَنَّةِ",
+      "hadithCount": 50
     },
     {
       "number": "39",
       "name": "The Book on the Description of Hellfire",
-      "arabicName": "",
-      "hadithCount": 33,
-      "description": "Warnings regarding Jahannam, its severities, and the causes that lead one toward it."
+      "arabicName": "باب مَا جَاءَ فِي صِفَةِ النَّارِ ‏",
+      "hadithCount": 33
     },
     {
       "number": "40",
       "name": "The Book on Faith",
-      "arabicName": "",
-      "hadithCount": 39,
-      "description": "Fundamental teachings on faith (Iman), its branches, and matters of belief in Allah, His Angels, Books, Messengers, and the Last Day."
+      "arabicName": "باب مَا جَاءَ أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لاَ إِلَهَ إِلاَّ اللَّهُ ‏",
+      "hadithCount": 39
     },
     {
       "number": "41",
       "name": "Chapters on Knowledge",
-      "arabicName": "",
-      "hadithCount": 43,
-      "description": "The virtues of seeking Islamic knowledge, the etiquette of a student, and the responsibility of scholars to convey the truth."
+      "arabicName": "باب مَا جَاءَ إِذَا أَرَادَ اللَّهُ بِعَبْدٍ خَيْرًا فَقَّهَهُ فِي الدِّينِ ‏",
+      "hadithCount": 43
     },
     {
       "number": "42",
       "name": "Chapters on Seeking Permission",
-      "arabicName": "",
-      "hadithCount": 48,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي إِفْشَاءِ السَّلاَمِ ‏‏",
+      "hadithCount": 48
     },
     {
       "number": "43",
       "name": "Chapters on Manners",
-      "arabicName": "",
-      "hadithCount": 135,
-      "description": "The essence of excellent character (Adab), emphasizing respect, kindness, and societal morals."
+      "arabicName": "باب مَا جَاءَ فِي تَشْمِيتِ الْعَاطِسِ",
+      "hadithCount": 135
     },
     {
       "number": "44",
       "name": "Chapters on Parables",
-      "arabicName": "",
-      "hadithCount": 17,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي مَثَلِ اللَّهِ لِعِبَادِهِ ‏",
+      "hadithCount": 17
     },
     {
       "number": "45",
       "name": "Chapters on The Virtues of the Qur'an",
-      "arabicName": "",
-      "hadithCount": 52,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ فَاتِحَةِ الْكِتَابِ ‏‏",
+      "hadithCount": 52
     },
     {
       "number": "46",
       "name": "Chapters on Recitation",
-      "arabicName": "",
-      "hadithCount": 23,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فِي فَاتِحَةِ الْكِتَابِ ‏",
+      "hadithCount": 23
     },
     {
       "number": "47",
       "name": "Chapters on Tafsir",
-      "arabicName": "",
-      "hadithCount": 421,
-      "description": "The Prophetic exegesis and linguistic explanations illuminating the meanings of Quranic verses."
+      "arabicName": "باب مَا جَاءَ فِي الَّذِي يُفَسِّرُ الْقُرْآنَ بِرَأْيِهِ ‏‏",
+      "hadithCount": 421
     },
     {
       "number": "48",
       "name": "Chapters on Supplication",
-      "arabicName": "",
-      "hadithCount": 244,
-      "description": "The texts and virtues of calling upon Allah (Du'a) in various situations."
+      "arabicName": "بَاب مَا جَاءَ فِي فَضْلِ الدُّعَاءِ",
+      "hadithCount": 244
     },
     {
       "number": "49",
       "name": "Chapters on Virtues",
-      "arabicName": "",
-      "hadithCount": 356,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب فِي فَضْلِ النَّبِيِّ صلى الله عليه وسلم",
+      "hadithCount": 356
     }
   ]
 }

@@ -10,55 +10,55 @@
   "books": [
     {
       "number": "1",
-      "name": "The quantity of water required for ablution and bathing from a state of sexual impurity",
+      "name": "Purification and its Sunnah",
       "arabicName": "باب مَا جَاءَ فِي مِقْدَارِ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ مِنَ الْجَنَابَةِ",
       "hadithCount": 400
     },
     {
       "number": "2",
-      "name": "The Chapters On The Time Of Prayer",
+      "name": "The Prayer",
       "arabicName": "باب أَبْوَابِ مَوَاقِيتِ الصَّلاَةِ",
       "hadithCount": 39
     },
     {
       "number": "3",
-      "name": "How The Adhan Began",
+      "name": "The Adhan and its Sunnah",
       "arabicName": "باب بَدْءِ الأَذَانِ",
       "hadithCount": 29
     },
     {
       "number": "4",
-      "name": "One Who Builds A Mosque For The Sake Of Allah",
+      "name": "Mosques and Congregations",
       "arabicName": "باب مَنْ بَنَى لِلَّهِ مَسْجِدًا",
       "hadithCount": 68
     },
     {
       "number": "5",
-      "name": "The opening of the Prayer",
+      "name": "Establishing the Prayer",
       "arabicName": "باب افْتِتَاحِ الصَّلاَةِ",
       "hadithCount": 630
     },
     {
       "number": "6",
-      "name": "What was narrated concerning visiting the sick",
+      "name": "Funerals",
       "arabicName": "باب مَا جَاءَ فِي عِيَادَةِ الْمَرِيضِ",
       "hadithCount": 205
     },
     {
       "number": "7",
-      "name": "What was narrated concerning the virtues of fasting",
+      "name": "Fasting",
       "arabicName": "باب مَا جَاءَ فِي فَضْلِ الصِّيَامِ",
       "hadithCount": 145
     },
     {
       "number": "8",
-      "name": "The obligation of Zakat",
+      "name": "Zakat",
       "arabicName": "باب فَرْضِ الزَّكَاةِ",
       "hadithCount": 62
     },
     {
       "number": "9",
-      "name": "What was narrated concerning the virtue of marriage",
+      "name": "Marriage",
       "arabicName": "باب مَا جَاءَ فِي فَضْلِ النِّكَاحِ",
       "hadithCount": 171
     },
@@ -70,163 +70,163 @@
     },
     {
       "number": "11",
-      "name": "The swearing of the Messenger of Allah (saws) by which he would take an oath",
+      "name": "Expiation",
       "arabicName": "باب يَمِينِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الَّتِي كَانَ يَحْلِفُ بِهَا",
       "hadithCount": 47
     },
     {
       "number": "12",
-      "name": "Encouragement To Earn A Living",
+      "name": "Business Transactions",
       "arabicName": "باب الْحَثِّ عَلَى الْمَكَاسِبِ",
       "hadithCount": 171
     },
     {
       "number": "13",
-      "name": "Mention Of Judges",
+      "name": "Rulings",
       "arabicName": "باب ذِكْرِ الْقُضَاةِ",
       "hadithCount": 67
     },
     {
       "number": "14",
-      "name": "A Man Giving A Gift To His Son",
+      "name": "Gifts",
       "arabicName": "باب الرَّجُلِ يَنْحَلُ وَلَدَهُ",
       "hadithCount": 15
     },
     {
       "number": "15",
-      "name": "Taking Back One's Charity",
+      "name": "Charity",
       "arabicName": "باب الرُّجُوعِ فِي الصَّدَقَةِ",
       "hadithCount": 46
     },
     {
       "number": "16",
-      "name": "[Abu Bakr Bin Abi Shaibah Narrated To Us]",
+      "name": "Pawning",
       "arabicName": "باب الرَّهْنِ",
       "hadithCount": 57
     },
     {
       "number": "17",
-      "name": "One Who Sells A Property Should Notify His Partner (Of His Intention)",
+      "name": "Pre-emption",
       "arabicName": "باب مَنْ بَاعَ رِبَاعًا فَلْيُؤْذِنْ شَرِيكَهُ",
       "hadithCount": 11
     },
     {
       "number": "18",
-      "name": "Lost, Camels, Cattle And Sheep",
+      "name": "Lost Property",
       "arabicName": "باب ضَالَّةِ الإِبِلِ وَالْبَقَرِ وَالْغَنَمِ",
       "hadithCount": 10
     },
     {
       "number": "19",
-      "name": "The Mudabbar",
+      "name": "Manumission of Slaves",
       "arabicName": "باب الْمُدَبَّرِ",
       "hadithCount": 21
     },
     {
       "number": "20",
-      "name": "It Is Not Lawful To Shed The Blood Of A Muslim Except In Three Cases",
+      "name": "Legal Punishments",
       "arabicName": "باب لاَ يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلاَّ فِي ثَلاَثٍ",
       "hadithCount": 82
     },
     {
       "number": "21",
-      "name": "The Severity Of Killing A Muslim",
+      "name": "Blood Money",
       "arabicName": "باب التَّغْلِيظِ فِي قَتْلِ مُسْلِمٍ ظُلْمًا",
       "hadithCount": 80
     },
     {
       "number": "22",
-      "name": "Did The Messenger of Allah (SAW) Make A Will?",
+      "name": "Wills",
       "arabicName": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم",
       "hadithCount": 24
     },
     {
       "number": "23",
-      "name": "Encouragement to learn about inheritance",
+      "name": "Shares of Inheritance",
       "arabicName": "باب الْحَثِّ عَلَى تَعْلِيمِ الْفَرَائِضِ",
       "hadithCount": 34
     },
     {
       "number": "24",
-      "name": "The virtue of Jihad in the cause of Allah",
+      "name": "Jihad",
       "arabicName": "باب فَضْلِ الْجِهَادِ فِي سَبِيلِ اللَّهِ",
       "hadithCount": 129
     },
     {
       "number": "25",
-      "name": "Going out for Hajj",
+      "name": "Hajj Rituals",
       "arabicName": "باب الْخُرُوجِ إِلَى الْحَجِّ",
       "hadithCount": 238
     },
     {
       "number": "26",
-      "name": "The sacrifices of the Messenger of Allah (saws)",
+      "name": "Sacrifices",
       "arabicName": "باب أَضَاحِيِّ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ",
       "hadithCount": 42
     },
     {
       "number": "27",
-      "name": "`Aqiqah",
+      "name": "Slaughtering",
       "arabicName": "باب الْعَقِيقَةِ",
       "hadithCount": 38
     },
     {
       "number": "28",
-      "name": "Killing dogs except dogs used for hunting or farming",
+      "name": "Hunting",
       "arabicName": "باب قَتْلِ الْكِلاَبِ إِلاَّ كَلْبَ صَيْدٍ أَوْ زَرْعٍ",
       "hadithCount": 51
     },
     {
       "number": "29",
-      "name": "Feeding others",
+      "name": "Food",
       "arabicName": "باب إِطْعَامِ الطَّعَامِ",
       "hadithCount": 120
     },
     {
       "number": "30",
-      "name": "Wine is the key to all evils",
+      "name": "Drinks",
       "arabicName": "باب الْخَمْرُ مِفْتَاحُ كُلِّ شَرٍّ",
       "hadithCount": 65
     },
     {
       "number": "31",
-      "name": "Allah has not sent down any disease except that He has also sent down the cure for it",
+      "name": "Medicine",
       "arabicName": "باب مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً",
       "hadithCount": 114
     },
     {
       "number": "32",
-      "name": "The clothing of the Messenger of Allah (saws)",
+      "name": "Dress",
       "arabicName": "باب لِبَاسِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ",
       "hadithCount": 107
     },
     {
       "number": "33",
-      "name": "Honoring One's Parents",
+      "name": "Etiquette",
       "arabicName": "باب بِرِّ الْوَالِدَيْنِ",
       "hadithCount": 170
     },
     {
       "number": "34",
-      "name": "The Virtue of Supplication",
+      "name": "Supplication",
       "arabicName": "باب فَضْلِ الدُّعَاءِ",
       "hadithCount": 66
     },
     {
       "number": "35",
-      "name": "A Good Dream That Is Seen By The Muslim, Or Is Seen About Him",
+      "name": "Interpretation of Dreams",
       "arabicName": "باب الرُّؤْيَا الصَّالِحَةِ يَرَاهَا الْمُسْلِمُ أَوْ تُرَى لَهُ",
       "hadithCount": 34
     },
     {
       "number": "36",
-      "name": "Refraining from harming one who says: La Ilaha Illallah",
+      "name": "Tribulations",
       "arabicName": "باب الْكَفِّ عَمَّنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ",
       "hadithCount": 175
     },
     {
       "number": "37",
-      "name": "Indifference towards this world",
+      "name": "Zuhd (Asceticism)",
       "arabicName": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏",
       "hadithCount": 242
     }

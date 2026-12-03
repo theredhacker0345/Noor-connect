@@ -8,14 +8,229 @@
   "authenticity": "Hasan (Good)",
   "compilerPeriod": "209-273 AH",
   "totalHadith": 8685,
-  "totalBooks": 1,
+  "totalBooks": 37,
   "books": [
     {
       "number": "1",
-      "name": "All Hadith",
-      "arabicName": "جميع الأحاديث",
-      "hadithCount": 8685,
-      "description": "Complete collection of Sunan Ibn Majah hadiths."
+      "name": "Purification and its Sunnah",
+      "arabicName": "باب مَا جَاءَ فِي مِقْدَارِ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ مِنَ الْجَنَابَةِ",
+      "hadithCount": 400
+    },
+    {
+      "number": "2",
+      "name": "The Prayer",
+      "arabicName": "باب أَبْوَابِ مَوَاقِيتِ الصَّلاَةِ",
+      "hadithCount": 39
+    },
+    {
+      "number": "3",
+      "name": "The Adhan and its Sunnah",
+      "arabicName": "باب بَدْءِ الأَذَانِ",
+      "hadithCount": 29
+    },
+    {
+      "number": "4",
+      "name": "Mosques and Congregations",
+      "arabicName": "باب مَنْ بَنَى لِلَّهِ مَسْجِدًا",
+      "hadithCount": 68
+    },
+    {
+      "number": "5",
+      "name": "Establishing the Prayer",
+      "arabicName": "باب افْتِتَاحِ الصَّلاَةِ",
+      "hadithCount": 630
+    },
+    {
+      "number": "6",
+      "name": "Funerals",
+      "arabicName": "باب مَا جَاءَ فِي عِيَادَةِ الْمَرِيضِ",
+      "hadithCount": 205
+    },
+    {
+      "number": "7",
+      "name": "Fasting",
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ الصِّيَامِ",
+      "hadithCount": 145
+    },
+    {
+      "number": "8",
+      "name": "Zakat",
+      "arabicName": "باب فَرْضِ الزَّكَاةِ",
+      "hadithCount": 62
+    },
+    {
+      "number": "9",
+      "name": "Marriage",
+      "arabicName": "باب مَا جَاءَ فِي فَضْلِ النِّكَاحِ",
+      "hadithCount": 171
+    },
+    {
+      "number": "10",
+      "name": "Divorce",
+      "arabicName": "باب الطَّلاَقِ",
+      "hadithCount": 74
+    },
+    {
+      "number": "11",
+      "name": "Expiation",
+      "arabicName": "باب يَمِينِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الَّتِي كَانَ يَحْلِفُ بِهَا",
+      "hadithCount": 47
+    },
+    {
+      "number": "12",
+      "name": "Business Transactions",
+      "arabicName": "باب الْحَثِّ عَلَى الْمَكَاسِبِ",
+      "hadithCount": 171
+    },
+    {
+      "number": "13",
+      "name": "Rulings",
+      "arabicName": "باب ذِكْرِ الْقُضَاةِ",
+      "hadithCount": 67
+    },
+    {
+      "number": "14",
+      "name": "Gifts",
+      "arabicName": "باب الرَّجُلِ يَنْحَلُ وَلَدَهُ",
+      "hadithCount": 15
+    },
+    {
+      "number": "15",
+      "name": "Charity",
+      "arabicName": "باب الرُّجُوعِ فِي الصَّدَقَةِ",
+      "hadithCount": 46
+    },
+    {
+      "number": "16",
+      "name": "Pawning",
+      "arabicName": "باب الرَّهْنِ",
+      "hadithCount": 57
+    },
+    {
+      "number": "17",
+      "name": "Pre-emption",
+      "arabicName": "باب مَنْ بَاعَ رِبَاعًا فَلْيُؤْذِنْ شَرِيكَهُ",
+      "hadithCount": 11
+    },
+    {
+      "number": "18",
+      "name": "Lost Property",
+      "arabicName": "باب ضَالَّةِ الإِبِلِ وَالْبَقَرِ وَالْغَنَمِ",
+      "hadithCount": 10
+    },
+    {
+      "number": "19",
+      "name": "Manumission of Slaves",
+      "arabicName": "باب الْمُدَبَّرِ",
+      "hadithCount": 21
+    },
+    {
+      "number": "20",
+      "name": "Legal Punishments",
+      "arabicName": "باب لاَ يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلاَّ فِي ثَلاَثٍ",
+      "hadithCount": 82
+    },
+    {
+      "number": "21",
+      "name": "Blood Money",
+      "arabicName": "باب التَّغْلِيظِ فِي قَتْلِ مُسْلِمٍ ظُلْمًا",
+      "hadithCount": 80
+    },
+    {
+      "number": "22",
+      "name": "Wills",
+      "arabicName": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم",
+      "hadithCount": 24
+    },
+    {
+      "number": "23",
+      "name": "Shares of Inheritance",
+      "arabicName": "باب الْحَثِّ عَلَى تَعْلِيمِ الْفَرَائِضِ",
+      "hadithCount": 34
+    },
+    {
+      "number": "24",
+      "name": "Jihad",
+      "arabicName": "باب فَضْلِ الْجِهَادِ فِي سَبِيلِ اللَّهِ",
+      "hadithCount": 129
+    },
+    {
+      "number": "25",
+      "name": "Hajj Rituals",
+      "arabicName": "باب الْخُرُوجِ إِلَى الْحَجِّ",
+      "hadithCount": 238
+    },
+    {
+      "number": "26",
+      "name": "Sacrifices",
+      "arabicName": "باب أَضَاحِيِّ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ",
+      "hadithCount": 42
+    },
+    {
+      "number": "27",
+      "name": "Slaughtering",
+      "arabicName": "باب الْعَقِيقَةِ",
+      "hadithCount": 38
+    },
+    {
+      "number": "28",
+      "name": "Hunting",
+      "arabicName": "باب قَتْلِ الْكِلاَبِ إِلاَّ كَلْبَ صَيْدٍ أَوْ زَرْعٍ",
+      "hadithCount": 51
+    },
+    {
+      "number": "29",
+      "name": "Food",
+      "arabicName": "باب إِطْعَامِ الطَّعَامِ",
+      "hadithCount": 120
+    },
+    {
+      "number": "30",
+      "name": "Drinks",
+      "arabicName": "باب الْخَمْرُ مِفْتَاحُ كُلِّ شَرٍّ",
+      "hadithCount": 65
+    },
+    {
+      "number": "31",
+      "name": "Medicine",
+      "arabicName": "باب مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً",
+      "hadithCount": 114
+    },
+    {
+      "number": "32",
+      "name": "Dress",
+      "arabicName": "باب لِبَاسِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ",
+      "hadithCount": 107
+    },
+    {
+      "number": "33",
+      "name": "Etiquette",
+      "arabicName": "باب بِرِّ الْوَالِدَيْنِ",
+      "hadithCount": 170
+    },
+    {
+      "number": "34",
+      "name": "Supplication",
+      "arabicName": "باب فَضْلِ الدُّعَاءِ",
+      "hadithCount": 66
+    },
+    {
+      "number": "35",
+      "name": "Interpretation of Dreams",
+      "arabicName": "باب الرُّؤْيَا الصَّالِحَةِ يَرَاهَا الْمُسْلِمُ أَوْ تُرَى لَهُ",
+      "hadithCount": 34
+    },
+    {
+      "number": "36",
+      "name": "Tribulations",
+      "arabicName": "باب الْكَفِّ عَمَّنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "hadithCount": 175
+    },
+    {
+      "number": "37",
+      "name": "Zuhd (Asceticism)",
+      "arabicName": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏",
+      "hadithCount": 242
     }
   ]
 }

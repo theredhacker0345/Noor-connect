@@ -13,681 +13,584 @@
     {
       "number": "1",
       "name": "Revelation",
-      "arabicName": "",
-      "hadithCount": 7499,
-      "description": "Hadiths detailing the initial encounters of Prophet Muhammad (ﷺ) with the Angel Jibril and the beginning of divine revelation."
+      "arabicName": "باب كَيْفَ كَانَ بَدْءُ الْوَحْىِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم",
+      "hadithCount": 7
     },
     {
       "number": "2",
       "name": "Belief",
-      "arabicName": "",
-      "hadithCount": 51,
-      "description": "Fundamental teachings on faith (Iman), its branches, and matters of belief in Allah, His Angels, Books, Messengers, and the Last Day."
+      "arabicName": "بَابُ الإِيمَانِ وَقَوْلِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ»",
+      "hadithCount": 51
     },
     {
       "number": "3",
       "name": "Knowledge",
-      "arabicName": "",
-      "hadithCount": 76,
-      "description": "The virtues of seeking Islamic knowledge, the etiquette of a student, and the responsibility of scholars to convey the truth."
+      "arabicName": "بَابُ فَضْلِ الْعِلْمِ",
+      "hadithCount": 76
     },
     {
       "number": "4",
       "name": "Ablutions (Wudu')",
-      "arabicName": "",
-      "hadithCount": 113,
-      "description": "Rulings and methods of physical purification (Wudu), illustrating the spiritual and physical cleanliness required for prayer."
+      "arabicName": "بَابُ مَا جَاءَ فِي الْوُضُوءِ",
+      "hadithCount": 113
     },
     {
       "number": "5",
       "name": "Bathing (Ghusl)",
-      "arabicName": "",
-      "hadithCount": 45,
-      "description": "Guidelines concerning the major ritual bath (Ghusl) and the circumstances requiring it."
+      "arabicName": "باب الْوُضُوءِ قَبْلَ الْغُسْلِ",
+      "hadithCount": 45
     },
     {
       "number": "6",
       "name": "Menstrual Periods",
-      "arabicName": "",
-      "hadithCount": 37,
-      "description": "Islamic jurisprudence regarding menstruation (Hayd) and postnatal bleeding, detailing their effect on worship."
+      "arabicName": "باب كَيْفَ كَانَ بَدْءُ الْحَيْضِ",
+      "hadithCount": 37
     },
     {
       "number": "7",
       "name": "Rubbing hands and feet with dust (Tayammum)",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "The rules for dry ablution using clean earth or dust when water is unavailable or using it is harmful."
+      "arabicName": "باب",
+      "hadithCount": 15
     },
     {
       "number": "8",
       "name": "Prayers (Salat)",
-      "arabicName": "",
-      "hadithCount": 167,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب كَيْفَ فُرِضَتِ الصَّلاَةُ فِي الإِسْرَاءِ",
+      "hadithCount": 167
     },
     {
       "number": "9",
       "name": "Times of the Prayers",
-      "arabicName": "",
-      "hadithCount": 77,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب مَوَاقِيتِ الصَّلاَةِ وَفَضْلِهَا",
+      "hadithCount": 77
     },
     {
       "number": "10",
       "name": "Call to Prayers (Adhaan)",
-      "arabicName": "",
-      "hadithCount": 266,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب بَدْءُ الأَذَانِ",
+      "hadithCount": 266
     },
     {
       "number": "11",
       "name": "Friday Prayer",
-      "arabicName": "",
-      "hadithCount": 65,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب فَرْضِ الْجُمُعَةِ لِقَوْلِ اللَّهِ تَعَالَى: {إِذَا نُودِيَ لِلصَّلاَةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ذَلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ}.",
+      "hadithCount": 65
     },
     {
       "number": "12",
       "name": "Fear Prayer",
-      "arabicName": "",
-      "hadithCount": 6,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب صَلاَةِ الْخَوْفِ",
+      "hadithCount": 6
     },
     {
       "number": "13",
       "name": "The Two Festivals (Eids)",
-      "arabicName": "",
-      "hadithCount": 37,
-      "description": "Guidance on the celebrations, prayers, and rulings of the two Islamic holidays: Eid al-Fitr and Eid al-Adha."
+      "arabicName": "باب فِي الْعِيدَيْنِ وَالتَّجَمُّلِ فِيهِ",
+      "hadithCount": 37
     },
     {
       "number": "14",
       "name": "Witr Prayer",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب مَا جَاءَ فِي الْوِتْرِ",
+      "hadithCount": 15
     },
     {
       "number": "15",
       "name": "Invoking Allah for Rain (Istisqaa)",
-      "arabicName": "",
-      "hadithCount": 34,
-      "description": "The prayer for seeking rain (Salat al-Istisqa) performed during times of drought."
+      "arabicName": "باب الاِسْتِسْقَاءِ وَخُرُوجِ النَّبِيِّ صلى الله عليه وسلم فِي الاِسْتِسْقَاءِ",
+      "hadithCount": 34
     },
     {
       "number": "16",
       "name": "Eclipses",
-      "arabicName": "",
-      "hadithCount": 24,
-      "description": "Sunnah of the eclipse prayers (Salat al-Kusuf and Khusuf), recognizing natural phenomena as signs of Allah's power."
+      "arabicName": "باب الصَّلاَةِ فِي كُسُوفِ الشَّمْسِ",
+      "hadithCount": 24
     },
     {
       "number": "17",
       "name": "Prostration During Recital of Qur'an",
-      "arabicName": "",
-      "hadithCount": 13,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي سُجُودِ الْقُرْآنِ وَسُنَّتِهَا",
+      "hadithCount": 13
     },
     {
       "number": "18",
       "name": "Shortening the Prayers (At-Taqseer)",
-      "arabicName": "",
-      "hadithCount": 39,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب مَا جَاءَ فِي التَّقْصِيرِ وَكَمْ يُقِيمُ حَتَّى يَقْصُرَ",
+      "hadithCount": 39
     },
     {
       "number": "19",
       "name": "Prayer at Night (Tahajjud)",
-      "arabicName": "",
-      "hadithCount": 63,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب التَّهَجُّدِ بِاللَّيْلِ",
+      "hadithCount": 63
     },
     {
       "number": "20",
       "name": "Virtues of Prayer at Masjid Makkah and Madinah",
-      "arabicName": "",
-      "hadithCount": 9,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب فَضْلِ الصَّلاَةِ فِي مَسْجِدِ مَكَّةَ وَالْمَدِينَةِ",
+      "hadithCount": 9
     },
     {
       "number": "21",
       "name": "Actions while Praying",
-      "arabicName": "",
-      "hadithCount": 27,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب اسْتِعَانَةِ الْيَدِ فِي الصَّلاَةِ إِذَا كَانَ مِنْ أَمْرِ الصَّلاَةِ",
+      "hadithCount": 27
     },
     {
       "number": "22",
       "name": "Forgetfulness in Prayer",
-      "arabicName": "",
-      "hadithCount": 14,
-      "description": "Detailed instructions on the times, methods, and spiritual dimensions of the five daily prayers (Salat)."
+      "arabicName": "باب مَا جَاءَ فِي السَّهْوِ إِذَا قَامَ مِنْ رَكْعَتَىِ الْفَرِيضَةِ",
+      "hadithCount": 14
     },
     {
       "number": "23",
       "name": "Funerals (Al-Janaa'iz)",
-      "arabicName": "",
-      "hadithCount": 148,
-      "description": "Instructions on washing, shrouding, praying over, and burying the deceased, as well as mourning etiquette."
+      "arabicName": "باب فِي الْجَنَائِزِ وَمَنْ كَانَ آخِرُ كَلاَمِهِ لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "hadithCount": 148
     },
     {
       "number": "24",
       "name": "Obligatory Charity Tax (Zakat)",
-      "arabicName": "",
-      "hadithCount": 112,
-      "description": "Comprehensive guide to the obligatory almsgiving (Zakat), detailing who must pay, allowable recipients, and calculable wealth types."
+      "arabicName": "باب وُجُوبِ الزَّكَاةِ",
+      "hadithCount": 112
     },
     {
       "number": "25",
       "name": "Hajj (Pilgrimage)",
-      "arabicName": "",
-      "hadithCount": 247,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "باب وُجُوبِ الْحَجِّ وَفَضْلِهِ",
+      "hadithCount": 247
     },
     {
       "number": "26",
       "name": "`Umrah (Minor pilgrimage)",
-      "arabicName": "",
-      "hadithCount": 30,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "باب وُجُوبِ الْعُمْرَةِ وَفَضْلِهَا",
+      "hadithCount": 30
     },
     {
       "number": "27",
       "name": "Pilgrims Prevented from Completing the Pilgrimage",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "باب إِذَا أُحْصِرَ الْمُعْتَمِرُ",
+      "hadithCount": 15
     },
     {
       "number": "28",
       "name": "Penalty of Hunting while on Pilgrimage",
-      "arabicName": "",
-      "hadithCount": 46,
-      "description": "Complete rites and spiritual significance of the major pilgrimage to Mecca (Hajj)."
+      "arabicName": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {لاَ تَقْتُلُوا الصَّيْدَ وَأَنْتُمْ حُرُمٌ وَمَنْ قَتَلَهُ مِنْكُمْ مُتَعَمِّدًا فَجَزَاءٌ مِثْلُ مَا قَتَلَ مِنَ النَّعَمِ يَحْكُمُ بِهِ ذَوَا عَدْلٍ مِنْكُمْ هَدْيًا بَالِغَ الْكَعْبَةِ أَوْ كَفَّارَةٌ طَعَامُ مَسَاكِينَ أَوْ عَدْلُ ذَلِكَ صِيَامًا لِيَذُوقَ وَبَالَ أَمْرِهِ عَفَا اللَّهُ عَمَّا سَلَفَ وَمَنْ عَادَ فَيَنْتَقِمُ اللَّهُ مِنْهُ وَاللَّهُ عَزِيزٌ ذُو انْتِقَامٍ أُحِلَّ لَكُمْ صَيْدُ الْبَحْرِ وَطَعَامُهُ مَتَاعًا لَكُمْ وَلِلسَّيَّارَةِ وَحُرِّمَ عَلَيْكُمْ صَيْدُ الْبَرِّ مَا دُمْتُمْ حُرُمًا وَاتَّقُوا اللَّهَ الَّذِي إِلَيْهِ تُحْشَرُونَ}",
+      "hadithCount": 46
     },
     {
       "number": "29",
       "name": "Virtues of Madinah",
-      "arabicName": "",
-      "hadithCount": 24,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب حَرَمِ الْمَدِينَةِ",
+      "hadithCount": 24
     },
     {
       "number": "30",
       "name": "Fasting",
-      "arabicName": "",
-      "hadithCount": 112,
-      "description": "Regulations regarding obligatory fasting during Ramadan and voluntary fasts throughout the year."
+      "arabicName": "باب وُجُوبِ صَوْمِ رَمَضَانَ",
+      "hadithCount": 112
     },
     {
       "number": "31",
       "name": "Praying at Night in Ramadaan (Taraweeh)",
-      "arabicName": "",
-      "hadithCount": 6,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فَضْلِ مَنْ قَامَ رَمَضَانَ",
+      "hadithCount": 6
     },
     {
       "number": "32",
       "name": "Virtues of the Night of Qadr",
-      "arabicName": "",
-      "hadithCount": 11,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب فَضْلِ لَيْلَةِ الْقَدْرِ",
+      "hadithCount": 11
     },
     {
       "number": "33",
       "name": "Retiring to a Mosque for Remembrance of Allah (I'tikaf)",
-      "arabicName": "",
-      "hadithCount": 21,
-      "description": "The virtues of mosques, the acts of worship performed within them, and guidelines for attendees."
+      "arabicName": "باب الاِعْتِكَافِ فِي الْعَشْرِ الأَوَاخِرِ",
+      "hadithCount": 21
     },
     {
       "number": "34",
       "name": "Sales and Trade",
-      "arabicName": "",
-      "hadithCount": 184,
-      "description": "Islamic commercial law, including permissible trade, prohibited transactions, and business ethics."
+      "arabicName": "بَابُ مَا جَاءَ فِي قَوْلِ اللَّهِ تَعَالَى: {فَإِذَا قُضِيَتِ الصَّلاَةُ فَانْتَشِرُوا فِي الأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ وَاذْكُرُوا اللَّهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ وَإِذَا رَأَوْا تِجَارَةً أَوْ لَهْوًا انْفَضُّوا إِلَيْهَا وَتَرَكُوكَ قَائِمًا قُلْ مَا عِنْدَ اللَّهِ خَيْرٌ مِنَ اللَّهْوِ وَمِنَ التِّجَارَةِ وَاللَّهُ خَيْرُ الرَّازِقِينَ}",
+      "hadithCount": 184
     },
     {
       "number": "35",
-      "name": "Sales in which a Price is paid for Goods to be Delivered Later (As-Salam)",
-      "arabicName": "",
-      "hadithCount": 16,
-      "description": "Islamic commercial law, including permissible transactions, honoring contracts, and prohibitions against usury (Riba) and fraud."
+      "name": "As-Salam by a definite known specified measure",
+      "arabicName": "باب السَّلَمِ فِي كَيْلٍ مَعْلُومٍ",
+      "hadithCount": 16
     },
     {
       "number": "36",
       "name": "Shuf'a",
-      "arabicName": "",
-      "hadithCount": 3,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الشُّفْعَةُ مَا لَمْ يُقْسَمْ، فَإِذَا وَقَعَتِ الْحُدُودُ فَلاَ شُفْعَةَ",
+      "hadithCount": 3
     },
     {
       "number": "37",
       "name": "Hiring",
-      "arabicName": "",
-      "hadithCount": 25,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب اسْتِئْجَارِ الرَّجُلِ الصَّالِحِ",
+      "hadithCount": 25
     },
     {
       "number": "38",
       "name": "Transferance of a Debt from One Person to Another (Al-Hawaala)",
-      "arabicName": "",
-      "hadithCount": 3,
-      "description": "Rulings on borrowing, lending, transferring debts, and resolving bankruptcies."
+      "arabicName": "باب فِي الْحَوَالَةِ، وَهَلْ يَرْجِعُ فِي الْحَوَالَةِ",
+      "hadithCount": 3
     },
     {
       "number": "39",
       "name": "Kafalah",
-      "arabicName": "",
-      "hadithCount": 9,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الْكَفَالَةِ فِي الْقَرْضِ وَالدُّيُونِ بِالأَبْدَانِ وَغَيْرِهَا",
+      "hadithCount": 9
     },
     {
       "number": "40",
       "name": "Representation, Authorization, Business by Proxy",
-      "arabicName": "",
-      "hadithCount": 18,
-      "description": "Islamic commercial law, including permissible trade, prohibited transactions, and business ethics."
+      "arabicName": "باب وَكَالَةُ الشَّرِيكِ الشَّرِيكَ فِي الْقِسْمَةِ وَغَيْرِهَا",
+      "hadithCount": 18
     },
     {
       "number": "41",
       "name": "Agriculture",
-      "arabicName": "",
-      "hadithCount": 28,
-      "description": "Guidelines for farming, crop sharing, irrigation, and utilizing land."
+      "arabicName": "باب فَضْلِ الزَّرْعِ وَالْغَرْسِ إِذَا أُكِلَ مِنْهُ",
+      "hadithCount": 28
     },
     {
       "number": "42",
       "name": "Distribution of Water",
-      "arabicName": "",
-      "hadithCount": 31,
-      "description": "Rights and responsibilities regarding water sources and irrigation distribution."
+      "arabicName": "بَابٌ في الشُّرْبِ وَقَوْلِ اللَّهِ تَعَالَى: {وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ أَفَلاَ يُؤْمِنُونَ}",
+      "hadithCount": 31
     },
     {
       "number": "43",
       "name": "Loans, Payment of Loans, Freezing of Property, Bankruptcy",
-      "arabicName": "",
-      "hadithCount": 24,
-      "description": "Rulings on borrowing, lending, transferring debts, and resolving bankruptcies."
+      "arabicName": "باب مَنِ اشْتَرَى بِالدَّيْنِ وَلَيْسَ عِنْدَهُ ثَمَنُهُ، أَوْ لَيْسَ بِحَضْرَتِهِ",
+      "hadithCount": 24
     },
     {
       "number": "44",
       "name": "Khusoomaat",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا يُذْكَرُ فِي الإِشْخَاصِ وَالْخُصُومَةِ بَيْنَ الْمُسْلِمِ وَالْيَهُودِ",
+      "hadithCount": 15
     },
     {
       "number": "45",
       "name": "Lost Things Picked up by Someone (Luqatah)",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب إِذَا أَخْبَرَهُ رَبُّ اللُّقَطَةِ، بِالْعَلاَمَةِ دَفَعَ إِلَيْهِ",
+      "hadithCount": 15
     },
     {
       "number": "46",
       "name": "Oppressions",
-      "arabicName": "",
-      "hadithCount": 43,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب قِصَاصِ الْمَظَالِمِ",
+      "hadithCount": 43
     },
     {
       "number": "47",
       "name": "Partnership",
-      "arabicName": "",
-      "hadithCount": 22,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الشَّرِكَةِ فِي الطَّعَامِ وَالنَّهْدِ وَالْعُرُوضِ",
+      "hadithCount": 22
     },
     {
       "number": "48",
       "name": "Mortgaging",
-      "arabicName": "",
-      "hadithCount": 8,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فِي الرَّهْنِ فِي الْحَضَرِ وَقَوْلِهِ تَعَالَى: {وَإِنْ كُنْتُمْ عَلَى سَفَرٍ وَلَمْ تَجِدُوا كَاتِبًا فَرِهَانٌ مَقْبُوضَةٌ}",
+      "hadithCount": 8
     },
     {
       "number": "49",
       "name": "Manumission of Slaves",
-      "arabicName": "",
-      "hadithCount": 41,
-      "description": "Methods and immense rewards associated with freeing slaves and promoting human liberation."
+      "arabicName": "باب مَا جَاءَ فِي الْعِتْقِ وَفَضْلِهِ",
+      "hadithCount": 41
     },
     {
       "number": "50",
       "name": "Makaatib",
-      "arabicName": "",
-      "hadithCount": 6,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب إِثْمِ مَنْ قَذَفَ مَمْلُوكَهُ الْمُكَاتَبِ",
+      "hadithCount": 6
     },
     {
       "number": "51",
       "name": "Gifts",
-      "arabicName": "",
-      "hadithCount": 68,
-      "description": "The etiquette and legal parameters of giving gifts, transferring wealth, and fostering goodwill."
+      "arabicName": "باب",
+      "hadithCount": 68
     },
     {
       "number": "52",
       "name": "Witnesses",
-      "arabicName": "",
-      "hadithCount": 50,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "بَابُ مَا جَاءَ فِي الْبَيِّنَةِ عَلَى الْمُدَّعِي",
+      "hadithCount": 50
     },
     {
       "number": "53",
       "name": "Peacemaking",
-      "arabicName": "",
-      "hadithCount": 20,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي الإِصْلاَحِ بَيْنَ النَّاسِ",
+      "hadithCount": 20
     },
     {
       "number": "54",
       "name": "Conditions",
-      "arabicName": "",
-      "hadithCount": 24,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا يَجُوزُ مِنَ الشُّرُوطِ فِي الإِسْلاَمِ وَالأَحْكَامِ وَالْمُبَايَعَةِ",
+      "hadithCount": 24
     },
     {
       "number": "55",
       "name": "Wills and Testaments (Wasaayaa)",
-      "arabicName": "",
-      "hadithCount": 44,
-      "description": "Instructions on bequeathing property through a final testament (Wasiyyah) within permitted Islamic limits."
+      "arabicName": "باب الْوَصَايَا",
+      "hadithCount": 44
     },
     {
       "number": "56",
       "name": "Fighting for the Cause of Allah (Jihaad)",
-      "arabicName": "",
-      "hadithCount": 294,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فَضْلُ الْجِهَادِ وَالسِّيَرِ",
+      "hadithCount": 294
     },
     {
       "number": "57",
       "name": "One-fifth of Booty to the Cause of Allah (Khumus)",
-      "arabicName": "",
-      "hadithCount": 63,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فَرْضِ الْخُمُسِ",
+      "hadithCount": 63
     },
     {
       "number": "58",
       "name": "Jizyah and Mawaada'ah",
-      "arabicName": "",
-      "hadithCount": 30,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب الْجِزْيَةِ وَالْمُوَادَعَةِ مَعَ أَهْلِ الْحَرْبِ",
+      "hadithCount": 30
     },
     {
       "number": "59",
       "name": "Beginning of Creation",
-      "arabicName": "",
-      "hadithCount": 131,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "بَابُ مَا جَاءَ فِي قَوْلِ اللَّهِ تَعَالَى: {وَهُوَ الَّذِي يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ}",
+      "hadithCount": 131
     },
     {
       "number": "60",
       "name": "Prophets",
-      "arabicName": "",
-      "hadithCount": 154,
-      "description": "Details covering the noble lineage, physical characteristics, and extraordinary signs (Mu'jizat) of Prophet Muhammad (ﷺ)."
+      "arabicName": "بَابُ خَلْقِ آدَمَ صَلَوَاتُ اللَّهِ عَلَيْهِ وَذُرِّيَّتِهِ",
+      "hadithCount": 154
     },
     {
       "number": "61",
       "name": "Virtues and Merits of the Prophet (pbuh) and his Companions",
-      "arabicName": "",
-      "hadithCount": 151,
-      "description": "Details covering the noble lineage, physical characteristics, and extraordinary signs (Mu'jizat) of Prophet Muhammad (ﷺ)."
+      "arabicName": "بَابُ قَوْلُ اللَّهِ تَعَالَى: {يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ}",
+      "hadithCount": 151
     },
     {
       "number": "62",
       "name": "Companions of the Prophet",
-      "arabicName": "",
-      "hadithCount": 120,
-      "description": "Details covering the noble lineage, physical characteristics, and extraordinary signs (Mu'jizat) of Prophet Muhammad (ﷺ)."
+      "arabicName": "باب فَضَائِلِ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم",
+      "hadithCount": 120
     },
     {
       "number": "63",
       "name": "Merits of the Helpers in Madinah (Ansaar)",
-      "arabicName": "",
-      "hadithCount": 172,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب مَنَاقِبُ الأَنْصَارِ",
+      "hadithCount": 172
     },
     {
       "number": "64",
       "name": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
-      "arabicName": "",
-      "hadithCount": 488,
-      "description": "Historical accounts of military expeditions and battles led by the Prophet (ﷺ)."
+      "arabicName": "باب غَزْوَةِ الْعُشَيْرَةِ أَوِ الْعُسَيْرَةِ",
+      "hadithCount": 488
     },
     {
       "number": "65",
       "name": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
-      "arabicName": "",
-      "hadithCount": 499,
-      "description": "Details covering the noble lineage, physical characteristics, and extraordinary signs (Mu'jizat) of Prophet Muhammad (ﷺ)."
+      "arabicName": "باب مَا جَاءَ فِي فَاتِحَةِ الْكِتَابِ",
+      "hadithCount": 499
     },
     {
       "number": "66",
       "name": "Virtues of the Qur'an",
-      "arabicName": "",
-      "hadithCount": 87,
-      "description": "Accounts of the exceptional qualities and achievements of various Muslims and tribes."
+      "arabicName": "باب كَيْفَ نُزُولُ الْوَحْىِ وَأَوَّلُ مَا نَزَلَ",
+      "hadithCount": 87
     },
     {
       "number": "67",
       "name": "Wedlock, Marriage (Nikaah)",
-      "arabicName": "",
-      "hadithCount": 183,
-      "description": "Extensive teachings on the marital contract, domestic harmony, choosing a spouse, and spousal rights."
+      "arabicName": "باب التَّرْغِيبُ فِي النِّكَاحِ",
+      "hadithCount": 183
     },
     {
       "number": "68",
       "name": "Divorce",
-      "arabicName": "",
-      "hadithCount": 95,
-      "description": "The procedures, cooling-off periods (Iddah), and regulations surrounding marital dissolution (Talaq)."
+      "arabicName": "بَابُ قَوْلُ اللَّهِ تَعَالَى: {يَا أَيُّهَا النَّبِيُّ إِذَا طَلَّقْتُمُ النِّسَاءَ فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ وَأَحْصُوا الْعِدَّةَ}",
+      "hadithCount": 95
     },
     {
       "number": "69",
       "name": "Supporting the Family",
-      "arabicName": "",
-      "hadithCount": 22,
-      "description": "Obligations regarding financial maintenance (Nafaqah) and provisions for family members."
+      "arabicName": "باب فَضْلِ النَّفَقَةِ عَلَى الأَهْلِ",
+      "hadithCount": 22
     },
     {
       "number": "70",
       "name": "Food, Meals",
-      "arabicName": "",
-      "hadithCount": 95,
-      "description": "Dietary laws distinguishing lawful (Halal) provisions from unlawful (Haram) foods, and etiquette of eating."
+      "arabicName": "بَابُ وَقَوْلِ اللَّهِ تَعَالَى: {كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ}",
+      "hadithCount": 95
     },
     {
       "number": "71",
       "name": "Sacrifice on Occasion of Birth (`Aqiqa)",
-      "arabicName": "",
-      "hadithCount": 9,
-      "description": "The Sunnah of ritual animal sacrifice during Eid al-Adha (Udhiyah) and child birth (Aqiqah)."
+      "arabicName": "باب تَسْمِيَةِ الْمَوْلُودِ غَدَاةَ يُولَدُ، لِمَنْ لَمْ يَعُقَّ عَنْهُ، وَتَحْنِيكِهِ",
+      "hadithCount": 9
     },
     {
       "number": "72",
       "name": "Hunting, Slaughtering",
-      "arabicName": "",
-      "hadithCount": 69,
-      "description": "Rules regarding lawful hunting practices, use of hunting animals, and slaughtering conditions."
+      "arabicName": "باب التَّسْمِيَةِ عَلَى الصَّيْدِ",
+      "hadithCount": 69
     },
     {
       "number": "73",
       "name": "Al-Adha Festival Sacrifice (Adaahi)",
-      "arabicName": "",
-      "hadithCount": 30,
-      "description": "Guidance on the celebrations, prayers, and rulings of the two Islamic holidays: Eid al-Fitr and Eid al-Adha."
+      "arabicName": "باب سُنَّةِ الأُضْحِيَّةِ",
+      "hadithCount": 30
     },
     {
       "number": "74",
       "name": "Drinks",
-      "arabicName": "",
-      "hadithCount": 65,
-      "description": "Permitted beverages, prohibitions on intoxicants, and the Prophetic manners for drinking."
+      "arabicName": "بَابُ وَقَوْلُ اللَّهِ تَعَالَى: {إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالأَنْصَابُ وَالأَزْلاَمُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ}",
+      "hadithCount": 65
     },
     {
       "number": "75",
       "name": "Patients",
-      "arabicName": "",
-      "hadithCount": 37,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "بَابُ مَا جَاءَ فِي كَفَّارَةِ الْمَرَضِ",
+      "hadithCount": 37
     },
     {
       "number": "76",
       "name": "Medicine",
-      "arabicName": "",
-      "hadithCount": 93,
-      "description": "The Prophetic approach to health, remedies, diseases, and the balance between relying on Allah and seeking treatment."
+      "arabicName": "باب مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً",
+      "hadithCount": 93
     },
     {
       "number": "77",
       "name": "Dress",
-      "arabicName": "",
-      "hadithCount": 185,
-      "description": "Islamic guidelines regarding modesty in dress, adornment, prohibitions on certain fabrics, and personal grooming."
+      "arabicName": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {قُلْ مَنْ حَرَّمَ زِينَةَ اللَّهِ الَّتِي أَخْرَجَ لِعِبَادِهِ}",
+      "hadithCount": 185
     },
     {
       "number": "78",
       "name": "Good Manners and Form (Al-Adab)",
-      "arabicName": "",
-      "hadithCount": 250,
-      "description": "The essence of excellent character (Adab), emphasizing respect, kindness, and societal morals."
+      "arabicName": "باب قَوْلِ اللَّهِ تَعَالَى ‏{‏وَوَصَّيْنَا الإِنْسَانَ بِوَالِدَيْهِ‏}",
+      "hadithCount": 250
     },
     {
       "number": "79",
       "name": "Asking Permission",
-      "arabicName": "",
-      "hadithCount": 75,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب بَدْءِ السَّلاَمِ",
+      "hadithCount": 75
     },
     {
       "number": "80",
       "name": "Invocations",
-      "arabicName": "",
-      "hadithCount": 106,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب وَلِكُلِّ نَبِيٍّ دَعْوَةٌ مُسْتَجَابَةٌ",
+      "hadithCount": 106
     },
     {
       "number": "81",
       "name": "To make the Heart Tender (Ar-Riqaq)",
-      "arabicName": "",
-      "hadithCount": 181,
-      "description": "Teachings aimed at spiritually softening the heart (Riqaq), practicing asceticism, and warning against worldly attachments."
+      "arabicName": "باب مَا جَاءَ فِي الرِّقَاقِ وَأَنْ لاَ عَيْشَ إِلاَّ عَيْشُ الآخِرَةِ",
+      "hadithCount": 181
     },
     {
       "number": "82",
       "name": "Divine Will (Al-Qadar)",
-      "arabicName": "",
-      "hadithCount": 26,
-      "description": "Understanding the divine preordainment (Qadar) and trusting in Allah's ultimate plan."
+      "arabicName": "باب فِي الْقَدَرِ",
+      "hadithCount": 26
     },
     {
       "number": "83",
       "name": "Oaths and Vows",
-      "arabicName": "",
-      "hadithCount": 84,
-      "description": "Rulings on swearing oaths, fulfilling vows, and the expiation required when breaking them."
+      "arabicName": "بَابُ قَوْلُ اللَّهِ تَعَالَى: {لاَ يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَكِنْ يُؤَاخِذُكُمْ بِمَا عَقَّدْتُمُ الأَيْمَانَ فَكَفَّارَتُهُ إِطْعَامُ عَشَرَةِ مَسَاكِينَ مِنْ أَوْسَطِ مَا تُطْعِمُونَ أَهْلِيكُمْ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ فَمَنْ لَمْ يَجِدْ فَصِيَامُ ثَلاَثَةِ أَيَّامٍ ذَلِكَ كَفَّارَةُ أَيْمَانِكُمْ إِذَا حَلَفْتُمْ وَاحْفَظُوا أَيْمَانَكُمْ كَذَلِكَ يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَشْكُرُونَ}",
+      "hadithCount": 84
     },
     {
       "number": "84",
       "name": "Expiation for Unfulfilled Oaths",
-      "arabicName": "",
-      "hadithCount": 15,
-      "description": "Rulings on swearing oaths, fulfilling vows, and the expiation required when breaking them."
+      "arabicName": "بَابُ كَفَّارَاتِ الأَيْمَانِ",
+      "hadithCount": 15
     },
     {
       "number": "85",
       "name": "Laws of Inheritance (Al-Faraa'id)",
-      "arabicName": "",
-      "hadithCount": 47,
-      "description": "The complex and precise distribution of inherited wealth among surviving relatives as ordained in Islam."
+      "arabicName": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {يُوصِيكُمُ اللَّهُ فِي أَوْلاَدِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ فَإِنْ كُنَّ نِسَاءً فَوْقَ اثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ وَإِنْ كَانَتْ وَاحِدَةً فَلَهَا النِّصْفُ وَلأَبَوَيْهِ لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ إِنْ كَانَ لَهُ وَلَدٌ فَإِنْ لَمْ يَكُنْ لَهُ وَلَدٌ وَوَرِثَهُ أَبَوَاهُ فَلأُمِّهِ الثُّلُثُ فَإِنْ كَانَ لَهُ إِخْوَةٌ فَلأُمِّهِ السُّدُسُ مِنْ بَعْدِ وَصِيَّةٍ يُوصِي بِهَا أَوْ دَيْنٍ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ لاَ تَدْرُونَ أَيُّهُمْ أَقْرَبُ لَكُمْ نَفْعًا فَرِيضَةً مِنَ اللَّهِ إِنَّ اللَّهَ كَانَ عَلِيمًا حَكِيمًا وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَاجُكُمْ إِنْ لَمْ يَكُنْ لَهُنَّ وَلَدٌ فَإِنْ كَانَ لَهُنَّ وَلَدٌ فَلَكُمُ الرُّبُعُ مِمَّا تَرَكْنَ مِنْ بَعْدِ وَصِيَّةٍ يُوصِينَ بِهَا أَوْ دَيْنٍ وَلَهُنَّ الرُّبُعُ مِمَّا تَرَكْتُمْ إِنْ لَمْ يَكُنْ لَكُمْ وَلَدٌ فَإِنْ كَانَ لَكُمْ وَلَدٌ فَلَهُنَّ الثُّمُنُ مِمَّا تَرَكْتُمْ مِنْ بَعْدِ وَصِيَّةٍ تُوصُونَ بِهَا أَوْ دَيْنٍ وَإِنْ كَانَ رَجُلٌ يُورَثُ كَلاَلَةً أَوِ امْرَأَةٌ وَلَهُ أَخٌ أَوْ أُخْتٌ فَلِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ فَإِنْ كَانُوا أَكْثَرَ مِنْ ذَلِكَ فَهُمْ شُرَكَاءُ فِي الثُّلُثِ مِنْ بَعْدِ وَصِيَّةٍ يُوصَى بِهَا أَوْ دَيْنٍ غَيْرَ مُضَارٍّ وَصِيَّةً مِنَ اللَّهِ وَاللَّهُ عَلِيمٌ حَلِيمٌ}",
+      "hadithCount": 47
     },
     {
       "number": "86",
       "name": "Limits and Punishments set by Allah (Hudood)",
-      "arabicName": "",
-      "hadithCount": 81,
-      "description": "The prescribed penalties (Hudud) for major transgressions to preserve societal justice and security."
+      "arabicName": "بَابُ مَا يُحْذَرُ مِنَ الْحُدُودِ",
+      "hadithCount": 81
     },
     {
       "number": "87",
       "name": "Blood Money (Ad-Diyat)",
-      "arabicName": "",
-      "hadithCount": 55,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب قَوْلِ اللَّهِ تَعَالَى ‏{‏وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا جَزَاؤُهُ  فَجَهَنَّمُ}",
+      "hadithCount": 55
     },
     {
       "number": "88",
       "name": "Apostates",
-      "arabicName": "",
-      "hadithCount": 21,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب إِثْمِ مَنْ أَشْرَكَ بِاللَّهِ وَعُقُوبَتِهِ فِي الدُّنْيَا وَالآخِرَةِ",
+      "hadithCount": 21
     },
     {
       "number": "89",
       "name": "(Statements made under) Coercion",
-      "arabicName": "",
-      "hadithCount": 13,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَنِ اخْتَارَ الضَّرْبَ وَالْقَتْلَ وَالْهَوَانَ عَلَى الْكُفْرِ",
+      "hadithCount": 13
     },
     {
       "number": "90",
       "name": "Tricks",
-      "arabicName": "",
-      "hadithCount": 28,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب فِي تَرْكِ الْحِيَلِ وَأَنَّ لِكُلِّ امْرِئٍ مَا نَوَى فِي الأَيْمَانِ وَغَيْرِهَا",
+      "hadithCount": 28
     },
     {
       "number": "91",
       "name": "Interpretation of Dreams",
-      "arabicName": "",
-      "hadithCount": 61,
-      "description": "The significance of dreams, visions, and their interpretations in Islamic tradition."
+      "arabicName": "باب أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+      "hadithCount": 61
     },
     {
       "number": "92",
       "name": "Afflictions and the End of the World",
-      "arabicName": "",
-      "hadithCount": 83,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "بَابُ مَا جَاءَ فِي قَوْلِ اللَّهِ تَعَالَى: {وَاتَّقُوا فِتْنَةً لاَ تُصِيبَنَّ الَّذِينَ ظَلَمُوا مِنْكُمْ خَاصَّةً}",
+      "hadithCount": 83
     },
     {
       "number": "93",
       "name": "Judgments (Ahkaam)",
-      "arabicName": "",
-      "hadithCount": 84,
-      "description": "Descriptions of the Day of Resurrection, its terrors, the Reckoning, and the ultimate scales of justice."
+      "arabicName": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الأَمْرِ مِنْكُمْ}",
+      "hadithCount": 84
     },
     {
       "number": "94",
       "name": "Wishes",
-      "arabicName": "",
-      "hadithCount": 20,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي التَّمَنِّي وَمَنْ تَمَنَّى الشَّهَادَةَ",
+      "hadithCount": 20
     },
     {
       "number": "95",
       "name": "Accepting Information Given by a Truthful Person",
-      "arabicName": "",
-      "hadithCount": 21,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "بَابُ مَا جَاءَ فِي إِجَازَةِ خَبَرِ الْوَاحِدِ الصَّدُوقِ فِي الأَذَانِ وَالصَّلاَةِ وَالصَّوْمِ وَالْفَرَائِضِ وَالأَحْكَامِ",
+      "hadithCount": 21
     },
     {
       "number": "96",
       "name": "Holding Fast to the Qur'an and Sunnah",
-      "arabicName": "",
-      "hadithCount": 97,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب",
+      "hadithCount": 97
     },
     {
       "number": "97",
       "name": "Oneness, Uniqueness of Allah (Tawheed)",
-      "arabicName": "",
-      "hadithCount": 188,
-      "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
+      "arabicName": "باب مَا جَاءَ فِي دُعَاءِ النَّبِيِّ صلى الله عليه وسلم أُمَّتَهُ إِلَى تَوْحِيدِ اللَّهِ تَبَارَكَ وَتَعَلَى",
+      "hadithCount": 188
     }
   ]
 }

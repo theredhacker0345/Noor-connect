@@ -12,168 +12,168 @@
   "books": [
     {
       "number": "1",
-      "name": "كِتَاب الطَّهَارَةِ",
+      "name": "Purification",
       "arabicName": "",
       "hadithCount": 510,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "2",
-      "name": "كِتَاب الصَّلَاةِ",
+      "name": "Prayer",
       "arabicName": "",
       "hadithCount": 419,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "3",
-      "name": "مِنْ كِتَابِ الزَّكَاةِ",
+      "name": "Zakat",
       "arabicName": "",
       "hadithCount": 59,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "4",
-      "name": "وَمِنْ كِتَابِ الصَّوْمِ",
+      "name": "Fasting",
       "arabicName": "",
       "hadithCount": 98,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "5",
-      "name": "مِنْ كِتَابِ الْمَنَاسِكِ",
+      "name": "Hajj Rituals",
       "arabicName": "",
       "hadithCount": 153,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "6",
-      "name": "مِنْ كِتَابِ الْأَضَاحِيِّ",
+      "name": "Sacrifices",
       "arabicName": "",
       "hadithCount": 55,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "7",
-      "name": "وَمِنْ كِتَابِ الصَّيْدِ",
+      "name": "Hunting",
       "arabicName": "",
       "hadithCount": 16,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "8",
-      "name": "وَمِنْ كِتَابِ الْأَطْعِمَةِ",
+      "name": "Foods",
       "arabicName": "",
       "hadithCount": 63,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "9",
-      "name": "وَمِنْ كِتَابِ الْأَشْرِبَةِ",
+      "name": "Drinks",
       "arabicName": "",
       "hadithCount": 49,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "10",
-      "name": "وَمِنْ كِتَابِ الرُّؤْيَا",
+      "name": "Dreams",
       "arabicName": "",
       "hadithCount": 27,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "11",
-      "name": "وَمِنْ كِتَابِ النِّكَاحِ",
+      "name": "Marriage",
       "arabicName": "",
       "hadithCount": 92,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "12",
-      "name": "وَمِنْ كِتَابِ الطَّلَاقِ",
+      "name": "Divorce",
       "arabicName": "",
       "hadithCount": 32,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "13",
-      "name": "وَمِنْ كِتَابِ الْحُدُودِ",
+      "name": "Legal Punishments",
       "arabicName": "",
       "hadithCount": 33,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "14",
-      "name": "وَمِنْ كِتَابِ النُّذُورِ وَالْأَيْمَانِ",
+      "name": "Vows and Oaths",
       "arabicName": "",
       "hadithCount": 18,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "15",
-      "name": "وَمِنْ كِتَابِ الدِّيَاتِ",
+      "name": "Blood Money",
       "arabicName": "",
       "hadithCount": 38,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "16",
-      "name": "كِتَاب الْجِهَادِ",
+      "name": "Jihad",
       "arabicName": "",
       "hadithCount": 48,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "17",
-      "name": "وَمِنْ كِتَابِ السِّيَرِ",
+      "name": "Biographies (Siyar)",
       "arabicName": "",
       "hadithCount": 91,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "18",
-      "name": "وَمِنْ كِتَابِ الْبُيُوعِ",
+      "name": "Business Transactions",
       "arabicName": "",
       "hadithCount": 97,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "19",
-      "name": "وَمِنْ كِتَابِ الِاسْتِئْذَانِ",
+      "name": "Asking Permission",
       "arabicName": "",
       "hadithCount": 75,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "20",
-      "name": "وَمِنْ كِتَابِ الرِّقَاقِ",
+      "name": "Heart Softeners (Riqaq)",
       "arabicName": "",
       "hadithCount": 137,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "21",
-      "name": "مِنْ كِتَابِ الْفَرَائِضِ",
+      "name": "Shares of Inheritance",
       "arabicName": "",
       "hadithCount": 325,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "22",
-      "name": "مِنْ كِتَابِ الْوَصَايَا",
+      "name": "Wills",
       "arabicName": "",
       "hadithCount": 126,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "23",
-      "name": "وَمِنْ كِتَابِ فَضَائِلِ الْقُرْآنِ",
+      "name": "Virtues of the Qur'an",
       "arabicName": "",
       "hadithCount": 196,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "سنن",
-      "name": "الدارمي",
+      "name": "Introduction",
       "arabicName": "",
       "hadithCount": 649,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."

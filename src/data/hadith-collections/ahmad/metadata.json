@@ -12,56 +12,56 @@
   "books": [
     {
       "number": "1",
-      "name": "Musnad Abu Bakr as-Siddiq (ra) مُسْنَدُ أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Musnad Abu Bakr as-Siddiq",
       "arabicName": "",
       "hadithCount": 77,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "2",
-      "name": "Musnad `Umar b. al-Khattab (ra) مُسْنَدِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Musnad 'Umar ibn al-Khattab",
       "arabicName": "",
       "hadithCount": 291,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "3",
-      "name": "The Hadeeth of Saqeefah حَدِيثُ السَّقِيفَةِ",
+      "name": "The Hadith of as-Saqeefah",
       "arabicName": "",
       "hadithCount": 8,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "4",
-      "name": "Musnad Uthman ibn Affan مُسْنَدُ عُثْمَانَ بْنِ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Musnad 'Uthman ibn 'Affan",
       "arabicName": "",
       "hadithCount": 152,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "5",
-      "name": "Musnad 'Ali Ibn Abi Talib وَمِنْ مُسْنَدِ عَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Musnad 'Ali ibn Abi Talib",
       "arabicName": "",
       "hadithCount": 778,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "6",
-      "name": "Musnad of Abu Muhammad Talhah bin 'Ubaidullah مُسْنَدُ أَبِي مُحَمَّدٍ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رَضِيَ اللَّهُ تَعَالَى عَنْهُ",
+      "name": "Musnad Talhah ibn 'Ubaidullah",
       "arabicName": "",
       "hadithCount": 22,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "7",
-      "name": "The Musnad of az-Zubair bin al-'Awwam مُسْنَدُ الزُّبَيْرِ بْنِ الْعَوَّامِ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Musnad az-Zubair ibn al-'Awwam",
       "arabicName": "",
       "hadithCount": 31,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."
     },
     {
       "number": "31",
-      "name": "حَدِيثُ أَبِي رِمْثَةَ عَنْ النَّبِيَّ رَضِيَ اللَّهُ عَنْهُ",
+      "name": "Hadith of Abu Rimtha",
       "arabicName": "",
       "hadithCount": 15,
       "description": "A section containing authenticated traditions on this unique subject, compiled by the author."

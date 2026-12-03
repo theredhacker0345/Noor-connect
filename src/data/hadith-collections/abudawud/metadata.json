@@ -8,14 +8,265 @@
   "authenticity": "Hasan (Good)",
   "compilerPeriod": "202-275 AH",
   "totalHadith": 10547,
-  "totalBooks": 1,
+  "totalBooks": 43,
   "books": [
     {
       "number": "1",
-      "name": "All Hadith",
-      "arabicName": "جميع الأحاديث",
-      "hadithCount": 10547,
-      "description": "Complete collection of Sunan Abu Dawud hadiths."
+      "name": "Purification (Kitab At-Taharah)",
+      "arabicName": "باب التَّخَلِّي عِنْدَ قَضَاءِ الْحَاجَةِ",
+      "hadithCount": 390
+    },
+    {
+      "number": "2",
+      "name": "Prayer (Kitab As-Salat)",
+      "arabicName": "باب الصَّلاَةِ مِنَ الإِسْلاَمِ",
+      "hadithCount": 771
+    },
+    {
+      "number": "3",
+      "name": "The Prayer for Rain (Kitab Al-Istisqa')",
+      "arabicName": "باب",
+      "hadithCount": 37
+    },
+    {
+      "number": "4",
+      "name": "Prayer During Journey",
+      "arabicName": "باب صَلاَةِ الْمُسَافِرِ",
+      "hadithCount": 52
+    },
+    {
+      "number": "5",
+      "name": "Voluntary Prayers",
+      "arabicName": "باب التَّطَوُّعِ وَرَكَعَاتِ السُّنَّةِ",
+      "hadithCount": 121
+    },
+    {
+      "number": "6",
+      "name": "Prayer in Ramadan",
+      "arabicName": "باب فِي قِيَامِ شَهْرِ رَمَضَانَ",
+      "hadithCount": 30
+    },
+    {
+      "number": "7",
+      "name": "Prostration while Reciting the Qur'an",
+      "arabicName": "باب تَفْرِيعِ أَبْوَابِ السُّجُودِ وَكَمْ سَجْدَةٍ فِي الْقُرْآنِ",
+      "hadithCount": 15
+    },
+    {
+      "number": "8",
+      "name": "The Witr Prayer",
+      "arabicName": "باب اسْتِحْبَابِ الْوِتْرِ",
+      "hadithCount": 140
+    },
+    {
+      "number": "9",
+      "name": "Zakat (Kitab Az-Zakat)",
+      "arabicName": "باب وُجُوبِ الزَّكَاةِ",
+      "hadithCount": 145
+    },
+    {
+      "number": "10",
+      "name": "Lost and Found Items",
+      "arabicName": "باب",
+      "hadithCount": 20
+    },
+    {
+      "number": "11",
+      "name": "The Rites of Hajj (Kitab Al-Manasik)",
+      "arabicName": "باب فَرْضِ الْحَجِّ",
+      "hadithCount": 325
+    },
+    {
+      "number": "12",
+      "name": "Marriage (Kitab An-Nikah)",
+      "arabicName": "باب التَّحْرِيضِ عَلَى النِّكَاحِ",
+      "hadithCount": 129
+    },
+    {
+      "number": "13",
+      "name": "Divorce (Kitab At-Talaq)",
+      "arabicName": "باب فِيمَنْ خَبَّبَ امْرَأَةً عَلَى زَوْجِهَا",
+      "hadithCount": 138
+    },
+    {
+      "number": "14",
+      "name": "Fasting (Kitab As-Siyam)",
+      "arabicName": "باب مَبْدَإِ فَرْضِ الصِّيَامِ",
+      "hadithCount": 164
+    },
+    {
+      "number": "15",
+      "name": "Jihad (Kitab Al-Jihad)",
+      "arabicName": "باب مَا جَاءَ فِي الْهِجْرَةِ وَسُكْنَى الْبَدْوِ",
+      "hadithCount": 311
+    },
+    {
+      "number": "16",
+      "name": "Sacrifice (Kitab Ad-Dahaya)",
+      "arabicName": "باب مَا جَاءَ فِي إِيجَابِ الأَضَاحِي",
+      "hadithCount": 56
+    },
+    {
+      "number": "17",
+      "name": "Hunting (Kitab As-Said)",
+      "arabicName": "باب فِي اتِّخَاذِ الْكَلْبِ لِلصَّيْدِ وَغَيْرِهِ",
+      "hadithCount": 18
+    },
+    {
+      "number": "18",
+      "name": "Wills (Kitab Al-Wasaya)",
+      "arabicName": "باب مَا جَاءَ فِيمَا يُؤْمَرُ بِهِ مِنَ الْوَصِيَّةِ",
+      "hadithCount": 23
+    },
+    {
+      "number": "19",
+      "name": "Shares of Inheritance (Kitab Al-Fara'id)",
+      "arabicName": "باب مَا جَاءَ فِي تَعْلِيمِ الْفَرَائِضِ",
+      "hadithCount": 43
+    },
+    {
+      "number": "20",
+      "name": "Tribute, Spoils and Rulership",
+      "arabicName": "باب مَا يَلْزَمُ الإِمَامَ مِنْ حَقِّ الرَّعِيَّةِ",
+      "hadithCount": 161
+    },
+    {
+      "number": "21",
+      "name": "Funerals (Kitab Al-Jana'iz)",
+      "arabicName": "باب الأَمْرَاضِ الْمُكَفِّرَةِ لِلذُّنُوبِ",
+      "hadithCount": 153
+    },
+    {
+      "number": "22",
+      "name": "Oaths and Vows",
+      "arabicName": "باب التَّغْلِيظِ فِي الأَيْمَانِ الْفَاجِرَةِ",
+      "hadithCount": 84
+    },
+    {
+      "number": "23",
+      "name": "Commercial Transactions (Kitab Al-Buyu')",
+      "arabicName": "باب فِي التِّجَارَةِ يُخَالِطُهَا الْحَلِفُ وَاللَّغْوُ",
+      "hadithCount": 90
+    },
+    {
+      "number": "24",
+      "name": "Wages (Kitab Al-Ijarah)",
+      "arabicName": "باب فِي كَسْبِ الْمُعَلِّمِ",
+      "hadithCount": 155
+    },
+    {
+      "number": "25",
+      "name": "The Office of the Judge",
+      "arabicName": "باب فِي طَلَبِ الْقَضَاءِ",
+      "hadithCount": 70
+    },
+    {
+      "number": "26",
+      "name": "Knowledge (Kitab Al-'Ilm)",
+      "arabicName": "باب الْحَثِّ عَلَى طَلَبِ الْعِلْمِ",
+      "hadithCount": 28
+    },
+    {
+      "number": "27",
+      "name": "Drinks (Kitab Al-Ashribah)",
+      "arabicName": "باب فِي تَحْرِيمِ الْخَمْرِ",
+      "hadithCount": 67
+    },
+    {
+      "number": "28",
+      "name": "Foods (Kitab Al-At'imah)",
+      "arabicName": "باب مَا جَاءَ فِي إِجَابَةِ الدَّعْوَةِ",
+      "hadithCount": 119
+    },
+    {
+      "number": "29",
+      "name": "Medicine (Kitab At-Tibb)",
+      "arabicName": "باب فِي الرَّجُلِ يَتَدَاوَى",
+      "hadithCount": 49
+    },
+    {
+      "number": "30",
+      "name": "Divination and Omens",
+      "arabicName": "باب فِي الْكَاهِنِ",
+      "hadithCount": 22
+    },
+    {
+      "number": "31",
+      "name": "Manumission of Slaves",
+      "arabicName": "باب فِي الْمُكَاتَبِ يُؤَدِّي بَعْضَ كِتَابَتِهِ فَيَعْجِزُ أَوْ يَمُوتُ",
+      "hadithCount": 43
+    },
+    {
+      "number": "32",
+      "name": "Dialects and Readings of the Qur'an",
+      "arabicName": "باب",
+      "hadithCount": 40
+    },
+    {
+      "number": "33",
+      "name": "Hot Baths (Kitab Al-Hammam)",
+      "arabicName": "باب الدُّخُولِ فِي الْحَمَّامِ",
+      "hadithCount": 11
+    },
+    {
+      "number": "34",
+      "name": "Clothing (Kitab Al-Libas)",
+      "arabicName": "باب مَا يَقُولُ إِذَا لَبِسَ ثَوْبًا جَدِيدًا",
+      "hadithCount": 139
+    },
+    {
+      "number": "35",
+      "name": "Combing the Hair",
+      "arabicName": "باب النَّهْىِ عَنْ كَثِيرٍ، مِنَ الإِرْفَاهِ",
+      "hadithCount": 55
+    },
+    {
+      "number": "36",
+      "name": "Signet Rings",
+      "arabicName": "باب مَا جَاءَ فِي اتِّخَاذِ الْخَاتَمِ",
+      "hadithCount": 26
+    },
+    {
+      "number": "37",
+      "name": "Trials and Fierce Battles",
+      "arabicName": "باب ذِكْرِ الْفِتَنِ وَدَلاَئِلِهَا",
+      "hadithCount": 39
+    },
+    {
+      "number": "38",
+      "name": "The Promised Deliverer (Kitab Al-Mahdi)",
+      "arabicName": "باب",
+      "hadithCount": 13
+    },
+    {
+      "number": "39",
+      "name": "Battles (Kitab Al-Malahim)",
+      "arabicName": "باب مَا يُذْكَرُ فِي قَرْنِ الْمِائَةِ",
+      "hadithCount": 60
+    },
+    {
+      "number": "40",
+      "name": "Prescribed Punishments (Kitab Al-Hudud)",
+      "arabicName": "باب الْحُكْمِ فِيمَنِ ارْتَدَّ",
+      "hadithCount": 143
+    },
+    {
+      "number": "41",
+      "name": "Types of Blood-Wit (Kitab Ad-Diyat)",
+      "arabicName": "باب النَّفْسِ بِالنَّفْسِ",
+      "hadithCount": 102
+    },
+    {
+      "number": "42",
+      "name": "Model Behavior of the Prophet",
+      "arabicName": "باب شَرْحِ السُّنَّةِ",
+      "hadithCount": 177
+    },
+    {
+      "number": "43",
+      "name": "General Behavior (Kitab Al-Adab)",
+      "arabicName": "باب فِي الْحِلْمِ وَأَخْلاَقِ النَّبِيِّ صلى الله عليه وسلم",
+      "hadithCount": 502
     }
   ]
 }
