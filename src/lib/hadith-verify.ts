@@ -2,13 +2,13 @@
  * hadith-verify.ts — runtime matcher for the Hadith Verifier.
  *
  * Loads the prebuilt MinHash index (public/data/hadith-index.bin, built by
- * scripts/build-hadith-index.mjs over all 52k hadiths) lazily — only when the
+ * scripts/build-hadith-index.mjs over all 76k hadiths) lazily — only when the
  * Verify screen is opened — and matches pasted text entirely on-device.
  * Normalization/hashing MUST stay identical to scripts/hadith-verify-core.mjs
  * (the shipped index was built with it), so the runtime imports that exact
  * module through Vite.
  *
- * Cost profile: 4.8 MB index download (once) + ~5 MB RAM + ~15-30 ms per
+ * Cost profile: 7.0 MB index download (once) + ~8 MB RAM + ~15-30 ms per
  * full-corpus scan. No network calls at match time.
  */
 

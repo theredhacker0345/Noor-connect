@@ -35,7 +35,7 @@ export const CHANGELOG_DATA: VersionChangelog[] = [
     date: '2026-11-10',
     title: 'Hadith Verification — check any hadith\u2019s grade & source on-device',
     changes: [
-      { type: 'feature', description: 'Hadith Verification: paste any hadith and instantly find its source (collection, book, number) and authenticity grade. Matches against all ~52,000 hadiths on your device — no server, your text never leaves your phone.' },
+      { type: 'feature', description: 'Hadith Verification: paste any hadith and instantly find its source (collection, book, number) and authenticity grade. Matches against all ~76,000 hadiths on your device — no server, your text never leaves your phone.' },
       { type: 'feature', description: 'Works in Arabic AND English: pastes in either language are matched (Arabic matn + English translations). Live results update automatically as you type, with similarity strength shown honestly (Strong / Likely / Possible) and every displayed match confirmed against the real text.' },
       { type: 'feature', description: 'Linux adhan scheduler: the desktop build schedules prayers as systemd user timers for the next 7 days — the adhan fires even when the app is closed and survives reboots, honouring your per-prayer toggles.' },
       { type: 'fix', description: 'Hadith library pages no longer render silently empty after a failed load — they retry automatically and show a clear error with a Retry button.' },

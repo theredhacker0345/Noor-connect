@@ -8,6 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+- Five authenticated Sunni hadith collections: Sahih Ibn Hibban (7,491), Sahih Ibn Khuzaymah (3,599), Silsilah Sahihah (4,518), Sunan ad-Daraqutni (4,859) and Sunan Sa'id ibn Mansur (4,173). **21 collections / 77,028 hadiths** total.
+- Visible Tohed attribution in the About screen and documentation; grading attributions preserved.
+
+### Changed
+- Hadith Verifier index rebuilt: **76,524 Arabic / 71,232 English** signatures. All counts in the UI, locales, store listings and docs now derive from the shipped data.
+
 ### Fixed
 - **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).
 - **Android**: bundled adhan URLs no longer get a double `public/` prefix, so the selected muezzin actually plays.

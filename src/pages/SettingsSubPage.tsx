@@ -898,6 +898,9 @@ const SettingsSubPage: React.FC = () => {
               <p className="text-xs text-slate-500 max-w-xs mx-auto pt-2">
                 {t('aboutTagline')}
               </p>
+              <p className="text-[11px] text-slate-500 max-w-xs mx-auto leading-relaxed">
+                Hadith text, translations and gradings: <a href="https://en.tohed.com" target="_blank" rel="noopener noreferrer" className="text-amber-600 underline">Tohed</a>. Grading attributions are preserved.
+              </p>
             </Card>
 
 

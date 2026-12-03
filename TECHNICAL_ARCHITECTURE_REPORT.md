@@ -78,7 +78,7 @@
 1. **Quran & Tafsir** - 604-page Mushaf with caching
 2. **Prayer Times** - 5 prayer tracking with offline calculation
 3. **Qibla Compass** - Native sensor-based direction finder
-4. **Hadith Collections** - 87,000+ hadith with grading system
+4. **Hadith Collections** - 77,028 hadith with grading system
 5. **Islamic Finance** - Zakat & Fitrana calculators
 6. **Spiritual Tools** - Tasbeeh counter, Ramadan mode, menstrual tracking
 7. **Media** - Quran radio, live streams, audio recitation
@@ -138,7 +138,7 @@
 Business Logic:
 ├── Prayer Calculation (offline + API fallback)
 ├── Quran Services (caching, search)
-├── Hadith Services (87K entries)
+├── Hadith Services (77K entries)
 ├── Storage Services (localForage, Preferences)
 ```
 
@@ -219,7 +219,7 @@ Performance:
 ### Backend Services
 - **Prayer Calculation**: Adhan 4.4.3 + offline fallback
 - **Quran API**: alquran.cloud for Arabic text/translation; jsDelivr-hosted tafsir editions with bundled offline copies
-- **Hadith API**: Local storage (87K entries)
+- **Hadith API**: Local storage (77K entries)
 - **Real-time**: window CustomEvent bridges for in-app dashboard cards
 
 ### Native Layer
@@ -258,7 +258,7 @@ The native home-screen widget suite was removed. In-app dashboard cards remain.
 - **Unicode Support**: Arabic script rendering
 
 ### 5. Data Management
-- **Offline Database**: 87K+ hadith entries
+- **Offline Database**: 77K hadith entries
 - **Smart Caching**: Prayer times, Quran pages
 - **Backup/Restore**: Full app data migration
 - **Migration Tool**: LocalStorage to Capacitor Preferences

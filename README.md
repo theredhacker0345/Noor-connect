@@ -23,9 +23,9 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 ## 🆕 What's New in v2.6.0
 
 ### 🔍 Hadith Verification (new feature)
-- **Paste a hadith → get its source and grade**: the new Hadith Verification screen matches pasted text against **all ~52,328 hadiths** of the 16 collections and returns the closest matches with collection, book, hadith number, authenticity grade and a link that opens the exact hadith in the reader
+- **Paste a hadith → get its source and grade**: the new Hadith Verification screen matches pasted text against **all ~76,524 hadiths** of the 21 collections and returns the closest matches with collection, book, hadith number, authenticity grade and a link that opens the exact hadith in the reader
 - **Runs entirely on-device**: matching uses a prebuilt MinHash fingerprint index (~15–30 ms scans) — no server, no API, the pasted text never leaves your phone. Normalization strips diacritics and unifies letter forms, so freshly typed text without diacritics still matches at 100%, and half-missing texts still rank their true source at the top
-- **Works in Arabic AND English**: a second index over the English translations (~47,000 hadiths) is matched automatically when the paste is in English — results from both corpora merge, so one paste can surface the Arabic matn and its English translation
+- **Works in Arabic AND English**: a second index over the English translations (~71,232 hadiths) is matched automatically when the paste is in English — results from both corpora merge, so one paste can surface the Arabic matn and its English translation
 - **Live verification**: results re-compute automatically as you type, with a progress bar for the one-time index download, recent-check history, and share / copy-citation on every match
 - **Honest results**: similarity strength labels (Strong / Likely / Possible) instead of false certainty, every displayed match is **exactly confirmed against the real hadith text** (never just estimated), random text is reliably rejected, and the screen states plainly that computational matches are pointers — not scholarly verdicts
 
@@ -105,7 +105,9 @@ Run `npm ci && npm test -- --run && npm run build` to verify locally.
 | 📚 E-Books | 272-book library, PDF reader, offline downloads, collections | [E-Books Library](#e-books-library) |
 | 📜 Seerah | Ar-Raheeq Al-Makhtum in 33 story chapters with progress tracking | [Seerah of the Prophet (Peace Be Upon Him)](#seerah-of-the-prophet-peace-be-upon-him) |
 | 📖 Qisas | Complete stories of all 25 prophets, from Adam to Muhammad ﷺ | [Qisas Al-Anbiya (Stories of the Prophets)](#qisas-al-anbiya-stories-of-the-prophets) |
-| 📚 Hadith | 87,000+ hadith across 16 collections with bookmarks | [Hadith Encyclopedia](#hadith-encyclopedia) |
+| 📚 Hadith | 77,028 hadith across 21 collections with bookmarks | [Hadith Encyclopedia](#hadith-encyclopedia) |
+
+Hadith text, translations and gradings are sourced from [Tohed](https://en.tohed.com); grading attributions (e.g. al-Albani, Shu'ayb al-Arna'ut) are preserved with each report.
 | 💰 Zakat | Gold & silver nisab with live prices and offline fallbacks | [Zakat Calculator](#zakat-calculator) |
 | 🧮 Fitrana | Per-family-member Zakat al-Fitr with multi-currency support | [Fitrana Calculator](#fitrana-calculator) |
 | ☑️ Eid Checklist | Preparation checklists for Eid al-Fitr and Eid al-Adha | [Eid Checklist](#eid-checklist) |
@@ -295,12 +297,12 @@ A complete, fiqh-aware cycle tracker (route: `/noor-cycle`, visible for female p
 ### Knowledge & Library
 
 #### Hadith Encyclopedia
-A serious hadith library, fully offline: **16 collections totalling 87,000+ hadith** shipped as gzip-compressed JSON and decompressed on-device via the `DecompressionStream` API (95 MB of raw JSON → under 20 MB in the APK).
+A serious hadith library, fully offline: **21 collections totalling 77,028 hadith** shipped as gzip-compressed JSON and decompressed on-device via the `DecompressionStream` API (145 MB of raw JSON, shipped compressed).
 
 - **The collections**: Sahih al-Bukhari (14,769), Sahih Muslim (14,966), Sunan an-Nasa'i (11,399), Sunan Abi Dawud (10,547), Jami' at-Tirmidhi (8,002), Sunan Ibn Majah (8,685), Muwatta Malik (3,715), Sunan ad-Darimi (3,406), Mishkat al-Masabih (5,319), Musnad Ahmad (1,374), Bulugh al-Maram (1,767), Riyad as-Salihin (1,217), Al-Adab Al-Mufrad (1,326), Ash-Shamail al-Muhammadiyya (402), the Forty Hadith (122) and Hisn al-Muslim index entries — with book/chapter structure and collection metadata (total hadith, total books).
 - **Comfortable reading**: paged lists of 300 with infinite scroll, debounced search, Arabic + English translation, source/grade display, copy-with-toast and share on every hadith.
 - **Bookmarks**: a dedicated Hadith Bookmarks page with bookmark buttons on every hadith screen, persisted locally and covered by backups.
-- **Hadith Verification**: paste any hadith text and find its source and authenticity grade — a prebuilt MinHash fingerprint index matches your text against all ~52,000 hadiths entirely on-device (~20 ms per scan, no network). Shows similarity strength (Strong / Likely / Possible), collection, book, hadith number, grade, and opens the exact hadith in the reader. Computational matches are pointers, not scholarly verdicts.
+- **Hadith Verification**: paste any hadith text and find its source and authenticity grade — a prebuilt MinHash fingerprint index matches your text against all ~76,000 hadiths entirely on-device (~20 ms per scan, no network). Shows similarity strength (Strong / Likely / Possible), collection, book, hadith number, grade, and opens the exact hadith in the reader. Computational matches are pointers, not scholarly verdicts.
 
 #### Duas and Supplications
 **140 authentic du'as across 35 categories** — every entry sourced from the Qur'an or the six canonical hadith collections, spanning Morning, Evening, Travel, Eating, Sleeping, Illness, Distress, Protection, Rizq, Wudu, Dressing, After Adhan, Anxiety & Grief, Guidance & Steadfastness, Laylatul Qadr, Istikharah and more.

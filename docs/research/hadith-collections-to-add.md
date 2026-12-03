@@ -1,19 +1,24 @@
 # Candidate Hadith Collections to Add
 
-Research for expanding the offline Hadith library beyond the 16 collections already bundled.
+Research for expanding the offline Hadith library beyond the 21 collections already bundled.
 Only **Sunni** works are listed; Shia, Ibadi, Sufi-focused and fabricated-hadith collections are excluded.
 Priority is given to works relied upon by Ahl al-Hadith / Salafi scholarship.
 
 Sources: [Wikipedia: List of hadith books](https://en.wikipedia.org/wiki/List_of_hadith_books), [Sunnah.com](https://sunnah.com/).
 
-## Already included (16)
+## Already included (21)
 
 Sahih al-Bukhari, Sahih Muslim, Sunan Abu Dawud, Sunan al-Tirmidhi, Sunan al-Nasa'i,
 Sunan Ibn Majah, Muwatta Malik, Musnad Ahmad, Sunan al-Darimi, Mishkat al-Masabih,
 Bulugh al-Maram, Riyad as-Salihin, Al-Adab al-Mufrad, Ash-Shama'il al-Muhammadiyah,
-40 Hadith Nawawi, Hisn al-Muslim.
+40 Hadith Nawawi, Hisn al-Muslim, Sahih Ibn Hibban, Sahih Ibn Khuzaymah,
+Silsilah Sahihah, Sunan ad-Daraqutni, Sunan Sa'id ibn Mansur.
 
-## Tier 1 — highest value, authentication-focused
+## Tier 1 — added (4 of 5; Mustadrak al-Hakim still outstanding)
+
+Added here: Sahih Ibn Hibban, Sahih Ibn Khuzaymah, Silsilat al-Ahadith as-Sahihah and
+Sunan ad-Daraqutni, plus Sunan Sa'id ibn Mansur as the replacement for Mustadrak.
+Mustadrak al-Hakim remains unadded: no machine-readable open source was available. Original shortlist below.
 
 | Collection | Compiler | Approx. reports | Why it fits |
 |---|---|---:|---|
