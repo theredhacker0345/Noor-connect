@@ -233,6 +233,15 @@ const Hadith = () => {
               </div>
             </Card>
 
+            <Button
+              onClick={() => navigate("/hadith/verify")}
+              variant="outline"
+              className="w-full h-12 gap-2 bg-card text-foreground hover:bg-muted/50 border border-border/40 shadow-sm font-bold text-xs rounded-xl"
+            >
+              <ScanSearch className="w-4 h-4 text-[#C9860A]" />
+              {t('verifyTitle')} — {t('verifySubtitle')}
+            </Button>
+
             {/* Action Buttons */}
             <div className="flex gap-3">
               <Button
@@ -250,15 +259,6 @@ const Hadith = () => {
               >
                 <Library className="w-4 h-4 me-2 text-[#C9860A]" />
                 {t('browse')}
-              </Button>
-              <Button
-                onClick={() => navigate("/hadith/verify")}
-                className="bg-card text-foreground hover:bg-muted/50 border border-border/40 shadow-sm rounded-xl h-12 w-12"
-                variant="outline"
-                size="icon"
-                title={t("verifyTitle")}
-              >
-                <ScanSearch className="w-4 h-4 text-[#C9860A]" />
               </Button>
               <Button
                 onClick={() => navigate("/hadith/bookmarks")}

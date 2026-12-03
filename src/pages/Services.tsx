@@ -10,7 +10,7 @@ import { CURRENT_APP_VERSION } from "@/lib/constants";
 import {
     Radio, Target, Heart, Calculator,
     Star, Trophy, Coins, Calendar, Library, Tv, Sparkles, HeartHandshake, BookOpen, BookText, Moon, Headphones,
-    CheckCircle, AlertTriangle, Users, HeartPulse, Music, ChevronRight, type LucideIcon
+    CheckCircle, AlertTriangle, Users, HeartPulse, Music, ChevronRight, ScanSearch, type LucideIcon
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -162,6 +162,7 @@ export default function Services() {
             items: [
                 { title: t('quranAudio'), path: "/quran-audio", icon: Headphones, gradient: 'from-[#C9860A] to-[#E8A020]' },
                 { title: t('hadith'), path: "/hadith/collections", icon: BookText, gradient: 'from-[#C9860A] to-[#E8A020]' },
+                { title: t('verifyTitle'), path: "/hadith/verify", icon: ScanSearch, gradient: 'from-[#C9860A] to-[#E8A020]' },
                 { title: t('tafsir'), path: "/tafsir", icon: BookOpen, gradient: 'from-[#3B82F6] to-[#1D4ED8]' },
                 { title: t('qisas'), path: "/qisas", icon: Users, gradient: 'from-[#C9860A] to-[#E8A020]' },
                 { title: t('seerah'), path: "/seerah", icon: BookOpen, gradient: 'from-[#3B82F6] to-[#1D4ED8]' },
