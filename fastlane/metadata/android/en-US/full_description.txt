@@ -15,7 +15,7 @@ Noor Connect is a comprehensive, privacy-first Islamic companion — Quran, pray
 • Precision compass with sensor calibration, manual bearing mode and distance to the Kaaba
 
 <b>Hadith &amp; Knowledge</b>
-• 21 authentic collections (~76,000 hadiths): Bukhari, Muslim, Nasai, Tirmidhi, Abu Dawud, Ibn Majah, Mishkat, Malik's Muwatta and more — fully offline, searchable
+• 21 authentic collections (77,028 hadiths): Bukhari, Muslim, Nasai, Tirmidhi, Abu Dawud, Ibn Majah, Mishkat, Malik's Muwatta and more — fully offline, searchable
 • Daily ayah and daily hadith with reflections
 
 <b>Noor Cycle</b>

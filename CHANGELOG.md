@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Visible Tohed attribution in the About screen and documentation; grading attributions preserved.
 
 ### Changed
-- Hadith Verifier index rebuilt: **76,524 Arabic / 71,232 English** signatures. All counts in the UI, locales, store listings and docs now derive from the shipped data.
+- Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.
 
 ### Fixed
 - **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).

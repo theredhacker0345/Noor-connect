@@ -41,7 +41,7 @@
     "icon": ["icons/128x128.png", "icons/512x512.png", "icons/icon.png"],
     "category": "Education",
     "shortDescription": "Privacy-first Islamic companion: Quran, prayer times, Qibla, hadith & more",
-    "longDescription": "Noor Connect — a privacy-first Islamic companion. Prayer times, Quran with tafsir, a 76,000+ hadith library with on-device verification, Qibla, duas, nasheeds and more — fully offline after install.",
+    "longDescription": "Noor Connect — a privacy-first Islamic companion. Prayer times, Quran with tafsir, a 77,028+ hadith library with on-device verification, Qibla, duas, nasheeds and more — fully offline after install.",
     "linux": {
       "deb": {
         "depends": ["mpv"]

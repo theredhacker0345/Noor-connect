@@ -2,7 +2,7 @@
  * hadith-verify.ts — runtime matcher for the Hadith Verifier.
  *
  * Loads the prebuilt MinHash index (public/data/hadith-index.bin, built by
- * scripts/build-hadith-index.mjs over all 76k hadiths) lazily — only when the
+ * scripts/build-hadith-index.mjs over all 77,028 hadiths) lazily — only when the
  * Verify screen is opened — and matches pasted text entirely on-device.
  * Normalization/hashing MUST stay identical to scripts/hadith-verify-core.mjs
  * (the shipped index was built with it), so the runtime imports that exact
