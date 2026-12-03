@@ -10,7 +10,7 @@ The repository uses **GitHub Actions** for PR quality gates and releases, plus a
 |---|---|---|
 | `pr-validation.yml` | PR to `main` | Lint, typecheck both TS projects, Vitest unit tests, production build |
 | `lint-typecheck.yml` | push/PR to `main` | ESLint, both TS project checks, unit tests |
-| `npm-audit.yml` | weekly / manual | `npm audit --audit-level=high` (blocking) |
+| `npm-audit.yml` | weekly / manual | `npm audit --audit-level=high` (informational; remaining advisories need breaking major upgrades) |
 | `codeql-analysis.yml` | push/PR/weekly | CodeQL for JavaScript/TypeScript, Java/Kotlin and Rust |
 | `apk-size-check.yml` | schedule / manual | Unsigned APK size report |
 | `build-apks-signed.yml` | manual | Signed release APK using repository secrets |
