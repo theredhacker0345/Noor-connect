@@ -4,6 +4,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
 import { useLanguage } from "@/contexts/LanguageContext-new";
+import { ENHANCED_QUESTIONS } from "@/data/enhanced-quiz-data";
+import { useLocalizedContent } from "@/hooks/useLocalizedContent";
 import { Badge } from '@/components/ui/badge';
 import { LayoutManager } from '@/components/LayoutManager';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -144,6 +146,8 @@ export default function EnhancedIslamicQuiz() {
     return () => clearTimeout(timer);
   }, [gameState.timeLeft, gameState.isTimerActive]);
 
+  const localizedQuestions = useLocalizedContent("quiz.json", ENHANCED_QUESTIONS);
+
   const startNewQuiz = useCallback((mode: GameMode = selectedGameMode, config?: any) => {
     // Get questions based on game mode
     let questionCount = 10;
@@ -153,7 +157,8 @@ export default function EnhancedIslamicQuiz() {
     const questions = quizManager.getQuestions(
       selectedCategories.length > 0 ? selectedCategories : undefined, 
       selectedDifficulty !== 'all' ? selectedDifficulty : config?.difficulty || undefined, 
-      questionCount
+      questionCount,
+      localizedQuestions
     );
     
     setGameState({
@@ -179,7 +184,7 @@ export default function EnhancedIslamicQuiz() {
     // Reset combo for new quiz
     setCombo(0);
     setComboMultiplier(1);
-  }, [selectedCategories, selectedDifficulty, selectedGameMode]);
+  }, [selectedCategories, selectedDifficulty, selectedGameMode, localizedQuestions]);
 
   const finishQuiz = useCallback(() => {
     setQuizComplete(true);

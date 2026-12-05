@@ -9,6 +9,17 @@ import type {
 } from "./types";
 
 import { isGzipSupported, loadGzippedJson } from "../../lib/gzip-loader";
+import i18n from "@/lib/i18n-new";
+
+async function localizedTitles(): Promise<Map<string, any>> {
+  const lang = i18n.language || "en";
+  if (lang === "en") return new Map();
+  try {
+    const res = await fetch(`${PUBLIC_BASE}/content/${lang}/qisas-meta.json`);
+    if (!res.ok) return new Map();
+    return new Map((await res.json()).map((x: any) => [x.id, x]));
+  } catch { return new Map(); }
+}
 
 // ─── Types ──────────────────────────────────────────────────────────
 export type { QisasBook, ProphetStory, ProphetSummary, QisasMetadata };
@@ -72,13 +83,14 @@ export async function loadProphetStory(
 export async function loadProphetList(): Promise<ProphetSummary[]> {
   const book = await loadQisasBook();
   if (!book) return [];
+  const titles = await localizedTitles();
 
   return book.prophets.map((p) => ({
     id: p.id,
     number: p.number,
     name: p.name,
     arabicName: p.arabicName,
-    title: p.title,
+    title: titles.get(p.id)?.title || p.title,
     arabicTitle: p.arabicTitle,
     era: p.era,
     quranMentions: p.quranMentions,

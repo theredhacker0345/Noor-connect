@@ -270,8 +270,8 @@ export class QuizManager {
   }
 
   // Get questions for specific categories and difficulty
-  getQuestions(categories?: string[], difficulty?: string, count: number = 10): QuizQuestion[] {
-    let filtered = ENHANCED_QUESTIONS;
+  getQuestions(categories?: string[], difficulty?: string, count: number = 10, pool: QuizQuestion[] = ENHANCED_QUESTIONS): QuizQuestion[] {
+    let filtered = pool;
     
     if (categories && categories.length > 0) {
       filtered = filtered.filter(q => categories.includes(q.category));

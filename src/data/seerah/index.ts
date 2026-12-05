@@ -9,6 +9,17 @@ import type {
 } from "./types";
 
 import { isGzipSupported, loadGzippedJson } from "../../lib/gzip-loader";
+import i18n from "@/lib/i18n-new";
+
+async function localizedTitles(): Promise<Map<string, any>> {
+  const lang = i18n.language || "en";
+  if (lang === "en") return new Map();
+  try {
+    const res = await fetch(`${PUBLIC_BASE}/content/${lang}/seerah-meta.json`);
+    if (!res.ok) return new Map();
+    return new Map((await res.json()).map((x: any) => [x.id, x]));
+  } catch { return new Map(); }
+}
 
 // ─── Types ──────────────────────────────────────────────────────────
 export type { SeerahBook, SeerahChapter, SeerahChapterSummary, SeerahMetadata };
@@ -74,11 +85,12 @@ export async function loadSeerahChapterList(): Promise<
 > {
   const book = await loadSeerahBook();
   if (!book) return [];
+  const titles = await localizedTitles();
 
   return book.chapters.map((c) => ({
     id: c.id,
     number: c.number,
-    title: c.title,
+    title: titles.get(c.id)?.title || c.title,
     arabicTitle: c.arabicTitle,
     period: c.period,
     tags: c.tags,

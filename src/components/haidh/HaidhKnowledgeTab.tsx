@@ -9,6 +9,7 @@ import {
 } from "@/data/haidh/knowledge";
 import { getKnowledgeDict, getKnowledgeCategoryLabel } from "@/data/haidh/knowledge-i18n";
 import { useLanguage } from "@/contexts/LanguageContext-new";
+import { useLocalizedContent } from "@/hooks/useLocalizedContent";
 import i18n from "@/lib/i18n-new";
 
 interface Props {
@@ -32,19 +33,24 @@ export function HaidhKnowledgeTab({ madhab }: Props) {
   const [openId, setOpenId] = useState<string | null>(null);
   const { language } = useLanguage();
 
-  // Per-language Q&A text with per-field English fallback.
+  // Per-language Q&A text with per-field English fallback, then build-time
+  // translated content for locales without a curated dictionary (e.g. Chinese).
   const dict = useMemo(() => getKnowledgeDict(language), [language]);
-  const textOf = (qa: (typeof HAIDH_KNOWLEDGE)[number]) => ({
-    question: dict?.[qa.id]?.q || qa.question,
-    answer: dict?.[qa.id]?.a || qa.answer,
-    madhabNotes: dict?.[qa.id]?.mn ?? qa.madhabNotes,
-  });
+  const localized = useLocalizedContent("knowledge.json", HAIDH_KNOWLEDGE);
+  const textOf = (qa: (typeof HAIDH_KNOWLEDGE)[number]) => {
+    const translated = localized.find((x) => x.id === qa.id);
+    return {
+      question: dict?.[qa.id]?.q || translated?.question || qa.question,
+      answer: dict?.[qa.id]?.a || translated?.answer || qa.answer,
+      madhabNotes: dict?.[qa.id]?.mn ?? qa.madhabNotes,
+    };
+  };
   const sourceLabel = i18n.t("knowledgeSourceLabel") || "Source";
   const categoryLabel = (id: string, fallback: string) => getKnowledgeCategoryLabel(language, id, fallback);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return HAIDH_KNOWLEDGE.filter((qa) => {
+    return localized.filter((qa) => {
       if (category !== "all" && qa.category !== category) return false;
       if (!q) return true;
       const txt = textOf(qa);
@@ -56,11 +62,11 @@ export function HaidhKnowledgeTab({ madhab }: Props) {
         qa.tags.some((t) => t.toLowerCase().includes(q))
       );
     });
-  }, [query, category, dict]);
+  }, [query, category, dict, localized]);
 
   const countsByCategory = useMemo(() => {
     const map = new Map<string, number>();
-    for (const qa of HAIDH_KNOWLEDGE) {
+    for (const qa of localized) {
       map.set(qa.category, (map.get(qa.category) ?? 0) + 1);
     }
     return map;
@@ -79,7 +85,7 @@ export function HaidhKnowledgeTab({ madhab }: Props) {
         </p>
         <div className="mt-3 flex items-center justify-center gap-2">
           <span className="px-3 py-1 rounded-full text-xs font-bold bg-primary/10 border border-primary/20 text-primary">
-            {HAIDH_KNOWLEDGE.length} Questions
+            {localized.length} Questions
           </span>
           <span className="px-3 py-1 rounded-full text-xs font-bold bg-muted/60 border border-border text-muted-foreground">
             {MADHAB_LABEL[madhab] ?? madhab} view
@@ -115,7 +121,7 @@ export function HaidhKnowledgeTab({ madhab }: Props) {
         <ChipButton
           active={category === "all"}
           label="All"
-          count={HAIDH_KNOWLEDGE.length}
+          count={localized.length}
           onClick={() => setCategory("all")}
         />
         {KNOWLEDGE_CATEGORIES.map((c) => (

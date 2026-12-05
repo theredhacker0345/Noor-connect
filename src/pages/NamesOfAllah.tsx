@@ -8,6 +8,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { motion, AnimatePresence } from "framer-motion";
 import { PageTransition } from "@/components/PageTransition";
 import { useI18n } from "@/hooks/useI18n";
+import { useLocalizedContent } from "@/hooks/useLocalizedContent";
 
 interface Name {
   number: number;
@@ -130,6 +131,7 @@ export default function NamesOfAllah() {
   });
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   const [selectedName, setSelectedName] = useState<Name | null>(null);
+  const localizedNames = useLocalizedContent("names.json", namesOfAllah);
 
   const toggleFavorite = (event: React.MouseEvent, number: number) => {
     event.stopPropagation();
@@ -141,7 +143,7 @@ export default function NamesOfAllah() {
   };
 
   const filteredNames = useMemo(() => {
-    return namesOfAllah.filter(name => {
+    return localizedNames.filter(name => {
       const matchesSearch =
         name.transliteration.toLowerCase().includes(searchQuery.toLowerCase()) ||
         name.meaning.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -152,7 +154,7 @@ export default function NamesOfAllah() {
       }
       return matchesSearch;
     });
-  }, [searchQuery, showFavoritesOnly, favorites]);
+  }, [searchQuery, showFavoritesOnly, favorites, localizedNames]);
 
   return (
     <PageTransition>

@@ -9,6 +9,7 @@ import { useToast } from "@/hooks/use-toast";
 import { getFavorites, toggleFavorite } from "@/lib/storage";
 import { useI18n } from "@/hooks/useI18n";
 import { duasData, duaCategories } from "@/data/duas";
+import { useLocalizedContent } from "@/hooks/useLocalizedContent";
 
 // Category values come from @/data/duas (data keys stay English); map them to i18n keys for display.
 const CATEGORY_KEYS: Record<string, string> = {
@@ -158,6 +159,7 @@ const Duas = memo(function Duas() {
   const [favorites, setFavorites] = useState<string[]>([]);
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
+  const localizedDuas = useLocalizedContent("duas.json", duasData);
 
   useEffect(() => {
     setFavorites(getFavorites());
@@ -166,11 +168,11 @@ const Duas = memo(function Duas() {
   const duaOfDay = useMemo(() => {
     const today = new Date();
     const dayOfYear = Math.floor((today.getTime() - new Date(today.getFullYear(), 0, 0).getTime()) / 86400000);
-    return duasData[dayOfYear % duasData.length];
-  }, []);
+    return localizedDuas[dayOfYear % localizedDuas.length];
+  }, [localizedDuas]);
 
   const filteredDuas = useMemo(() => {
-    return duasData.filter((dua) => {
+    return localizedDuas.filter((dua) => {
       if (selectedCategory !== "All" && dua.category !== selectedCategory) return false;
       if (searchQuery) {
         const q = searchQuery.toLowerCase();
@@ -183,7 +185,7 @@ const Duas = memo(function Duas() {
       }
       return true;
     });
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, searchQuery, localizedDuas]);
 
   const handleToggleFavorite = (duaId: string) => {
     const isFavorite = toggleFavorite(duaId);
@@ -219,7 +221,7 @@ const Duas = memo(function Duas() {
           </Button>
           <div className="flex-1">
             <h1 className="text-2xl font-bold text-foreground font-serif italic tracking-tight">{t('duasTitle')}</h1>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground mt-1">{t('supplicationsCount', { count: duasData.length })}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground mt-1">{t('supplicationsCount', { count: localizedDuas.length })}</p>
           </div>
           <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#C9860A]/20 to-[#E8A020]/5 flex items-center justify-center border border-[#C9860A]/10 shadow-sm">
             <BookHeart className="w-5 h-5 text-[#C9860A]" />
