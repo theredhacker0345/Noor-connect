@@ -387,6 +387,7 @@ A unified backup service (v2.1) consolidates three generations of legacy backup 
 
 #### Languages and Accessibility
 - **9 interface languages**: English, Arabic, Urdu, Bengali, Russian, French, Korean, Turkish and Simplified Chinese — over 1,200 translated keys each, kept in sync, including notification strings.
+- **Translated content**: Duas, 99 Names meanings, quiz questions, Noor Cycle knowledge and Seerah/Qisas titles are generated offline at build time via [Argos Translate](https://github.com/argosopentech/argos-translate) and follow the app language ([details](docs/research/content-translation.md)). Long-form story bodies, hadith translations and e-books remain in their source language for now.
 - **Full right-to-left layout** for Arabic and Urdu with a dedicated RTL stylesheet and locale-aware time/number formatting throughout.
 - **Accessibility & comfort**: `prefers-reduced-motion` is respected, a global animation toggle, an animation-tier system that benchmarks your device once per session, and honest haptics — devices without a vibration motor are detected (via the W3C Vibration API contract, which desktop browsers fail) and told plainly that vibration won't work.
 
