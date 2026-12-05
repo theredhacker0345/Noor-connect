@@ -46,3 +46,6 @@ dist/
 android/app/src/main/assets/public/
 .tmp-deb/
 src-tauri/target/
+
+# Translation cache
+scripts/content-cache.json
