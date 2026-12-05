@@ -401,7 +401,7 @@ export function EnhancedDailyHadith() {
               variant="outline"
               size="sm"
               className="gap-2 rounded-xl border-accent/30 hover:bg-accent/10"
-              onClick={() => navigate('/hadith/bookmarks')}
+              onClick={() => navigate('/hadith-bookmarks')}
             >
               <Bookmark className="w-4 h-4" />
               {t('bookmarks')}
@@ -410,7 +410,7 @@ export function EnhancedDailyHadith() {
               variant="outline"
               size="sm"
               className="gap-2 rounded-xl border-accent/30 hover:bg-accent/10"
-              onClick={() => navigate('/hadith/collections')}
+              onClick={() => navigate('/hadith-collections')}
             >
               <BookOpen className="w-4 h-4" />
               {t('moreHadith')}

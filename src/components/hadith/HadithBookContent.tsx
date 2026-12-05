@@ -34,7 +34,7 @@ const HadithCard = memo(function HadithCard({ hadith, index, collection, book, b
   return (
     <Card
       className="group cursor-pointer transition-all duration-300 hover:shadow-lg hover:scale-[1.01] border-border/50 hover:border-primary/30"
-      onClick={() => navigate(`/hadith/collections/${collection}/${book}/${hadith.hadithNumber}`)}
+      onClick={() => navigate(`/hadith-detail/${collection}/${book}/${hadith.hadithNumber}`)}
     >
       <CardContent className="p-6 space-y-4">
         <div className="flex items-start justify-between">
@@ -307,7 +307,7 @@ export function HadithBookContent() {
             The requested Hadith collection could not be found.
           </p>
           <Button
-            onClick={() => navigate("/hadith/collections")}
+            onClick={() => navigate("/hadith-collections")}
             className="mt-4"
           >
             Browse Collections
@@ -335,7 +335,7 @@ export function HadithBookContent() {
             </Button>
             <Button
               variant="outline"
-              onClick={() => navigate(`/hadith/collections/${collection}`)}
+              onClick={() => navigate(`/hadith-collection/${collection}`)}
               className="rounded-xl"
             >
               Back to Collection
@@ -357,7 +357,7 @@ export function HadithBookContent() {
             The requested Hadith book could not be found.
           </p>
           <Button
-            onClick={() => navigate(`/hadith/collections/${collection}`)}
+            onClick={() => navigate(`/hadith-collection/${collection}`)}
             className="mt-4"
           >
             Back to Collection
@@ -375,7 +375,7 @@ export function HadithBookContent() {
           <Button
             variant="ghost"
             size="icon"
-            onClick={() => navigate(`/hadith/collections/${collection}`)}
+            onClick={() => navigate(`/hadith-collection/${collection}`)}
             className="rounded-xl"
           >
             <ArrowLeft className="w-5 h-5" />

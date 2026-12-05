@@ -17,7 +17,7 @@ export function HadithBookmarksPage() {
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => navigate("/hadith/collections")}
+              onClick={() => navigate("/hadith-collections")}
               className="rounded-xl"
             >
               <ArrowLeft className="w-5 h-5" />
@@ -50,7 +50,7 @@ export function HadithBookmarksPage() {
               <p className="text-muted-foreground max-w-sm mx-auto">
                 Start browsing hadith collections and bookmark your favorites for quick access.
               </p>
-              <Button onClick={() => navigate("/hadith/collections")}>
+              <Button onClick={() => navigate("/hadith-collections")}>
                 <BookOpen className="w-4 h-4 me-2" />
                 Browse Collections
               </Button>
@@ -63,7 +63,7 @@ export function HadithBookmarksPage() {
                   className="cursor-pointer hover:bg-accent/5 transition-colors border-border/50"
                   onClick={() =>
                     navigate(
-                      `/hadith/collections/${bookmark.collection}/${bookmark.bookNumber}/${bookmark.hadithNumber}`
+                      `/hadith-detail/${bookmark.collection}/${bookmark.bookNumber}/${bookmark.hadithNumber}`
                     )
                   }
                 >
@@ -103,7 +103,7 @@ export function HadithBookmarksPage() {
                           onClick={(e) => {
                             e.stopPropagation();
                             navigate(
-                              `/hadith/collections/${bookmark.collection}/${bookmark.bookNumber}/${bookmark.hadithNumber}`
+                              `/hadith-detail/${bookmark.collection}/${bookmark.bookNumber}/${bookmark.hadithNumber}`
                             );
                           }}
                         >

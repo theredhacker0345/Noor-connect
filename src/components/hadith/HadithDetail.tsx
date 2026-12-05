@@ -56,7 +56,7 @@ export function HadithDetail() {
   const nextHadith = currentIndex >= 0 && currentIndex < allHadith.length - 1 ? allHadith[currentIndex + 1] : null;
 
   const navigateToHadith = (h: EnhancedHadith) => {
-    navigate(`/hadith/collections/${collection}/${book}/${h.hadithNumber}`, { replace: true });
+    navigate(`/hadith-detail/${collection}/${book}/${h.hadithNumber}`, { replace: true });
     setHadith(h);
     window.scrollTo(0, 0);
   };
@@ -103,7 +103,7 @@ export function HadithDetail() {
           <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
           <h2 className="text-xl font-semibold mb-2">Hadith Not Found</h2>
           <p className="text-muted-foreground mb-4">The requested hadith could not be found.</p>
-          <Button onClick={() => navigate(`/hadith/collections/${collection}/${book}`)}>Back to Book</Button>
+          <Button onClick={() => navigate(`/hadith-book/${collection}/${book}`)}>Back to Book</Button>
         </div>
       </div>
     );
@@ -116,7 +116,7 @@ export function HadithDetail() {
     <div className="min-h-screen bg-background">
       <div className="max-w-3xl mx-auto px-4 py-6 space-y-6">
         <div className="flex items-center gap-4">
-          <Button variant="ghost" size="icon" onClick={() => navigate(`/hadith/collections/${collection}/${book}`)} className="rounded-xl">
+          <Button variant="ghost" size="icon" onClick={() => navigate(`/hadith-book/${collection}/${book}`)} className="rounded-xl">
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">

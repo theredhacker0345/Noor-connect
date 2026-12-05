@@ -273,7 +273,7 @@ export default function HadithVerify() {
           <Button
             variant="ghost"
             size="icon"
-            onClick={() => goBackOrFallback(navigate, "/hadith")}
+            onClick={() => goBackOrFallback(navigate, "/hadith-collections")}
             className="rounded-full"
           >
             <ArrowLeft className="w-5 h-5" />
@@ -456,7 +456,7 @@ export default function HadithVerify() {
                           variant="ghost"
                           size="sm"
                           className="text-primary text-xs font-semibold gap-1"
-                          onClick={() => navigate(`/hadith/collections/${best.collection}/${best.bookNumber}/${best.hadithNumber}`)}
+                          onClick={() => navigate(`/hadith-detail/${best.collection}/${best.bookNumber}/${best.hadithNumber}`)}
                         >
                           {t("verifyOpenReader")}
                           <ChevronRight className="w-4 h-4 rtl:rotate-180" />
@@ -485,11 +485,11 @@ export default function HadithVerify() {
                           className="w-full text-start cursor-pointer"
                           role="button"
                           tabIndex={0}
-                          onClick={() => navigate(`/hadith/collections/${m.collection}/${m.bookNumber}/${m.hadithNumber}`)}
+                          onClick={() => navigate(`/hadith-detail/${m.collection}/${m.bookNumber}/${m.hadithNumber}`)}
                           onKeyDown={(e) => {
                             if (e.key === "Enter" || e.key === " ") {
                               e.preventDefault();
-                              navigate(`/hadith/collections/${m.collection}/${m.bookNumber}/${m.hadithNumber}`);
+                              navigate(`/hadith-detail/${m.collection}/${m.bookNumber}/${m.hadithNumber}`);
                             }
                           }}
                         >

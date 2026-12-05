@@ -427,7 +427,7 @@ const handleCheckIn = useCallback((pKey: PrayerName) => {
   // Stable callbacks for PremiumDashboard props
   const onServiceClick = useCallback((route: string) => navigate(route), [navigate]);
   const onVerseClick = useCallback(() => navigate('/quran'), [navigate]);
-  const onHadithClick = useCallback(() => navigate('/hadith/collections'), [navigate]);
+  const onHadithClick = useCallback(() => navigate('/hadith-collections'), [navigate]);
   const onNotificationClick = useCallback(() => navigate('/notification-history'), [navigate]);
   const onLocationClick = useCallback(() => setShowManualLocationDialog(true), [setShowManualLocationDialog]);
 

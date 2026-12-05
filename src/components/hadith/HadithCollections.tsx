@@ -27,7 +27,7 @@ export function HadithCollections() {
 
   const handleCollectionClick = (collection: HadithCollection) => {
     // Navigate to collection books first.
-    navigate(`/hadith/collections/${collection.name}`);
+    navigate(`/hadith-collection/${collection.name}`);
   };
 
   return (
@@ -38,7 +38,7 @@ export function HadithCollections() {
           <Button
             variant="ghost"
             size="icon"
-            onClick={() => goBackOrFallback(navigate, '/hadith')}
+            onClick={() => goBackOrFallback(navigate, '/hadith-collections')}
             className="rounded-xl"
           >
             <ArrowLeft className="w-5 h-5" />
@@ -52,7 +52,7 @@ export function HadithCollections() {
           <Button
             variant="ghost"
             size="icon"
-            onClick={() => navigate("/hadith/bookmarks")}
+            onClick={() => navigate("/hadith-bookmarks")}
             className="rounded-xl"
             title="View bookmarked hadith"
           >

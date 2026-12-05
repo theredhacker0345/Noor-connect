@@ -68,6 +68,23 @@ function DeepLinkListener() {
   return null;
 }
 
+/**
+ * Legacy /hadith/* URLs redirect to the flat routes so old bookmarks and
+ * deep links keep working after the URL cleanup.
+ */
+function HadithLegacy() {
+  const parts = useLocation().pathname.split("/").filter(Boolean);
+  if (parts[1] === "verify") return <Navigate to="/hadith-verification" replace />;
+  if (parts[1] === "bookmarks") return <Navigate to="/hadith-bookmarks" replace />;
+  const [, , collection, book, hadithNumber] = parts;
+  if (collection && book && hadithNumber) {
+    return <Navigate to={`/hadith-detail/${collection}/${book}/${hadithNumber}`} replace />;
+  }
+  if (collection && book) return <Navigate to={`/hadith-book/${collection}/${book}`} replace />;
+  if (collection) return <Navigate to={`/hadith-collection/${collection}`} replace />;
+  return <Navigate to="/hadith-collections" replace />;
+}
+
 // Create QueryClient for React Query with performance optimizations
 const isLowEndForQuery = isLowEndDevice();
 const queryClient = new QueryClient({
@@ -107,7 +124,6 @@ const QuranProgress = lazy(() => import("./pages/QuranProgress"));
 const Tasbeeh = lazy(() => import("./pages/Tasbeeh"));
 const Qibla = lazy(() => import("./pages/Qibla"));
 const Duas = lazy(() => import("./pages/Duas"));
-const Hadith = lazy(() => import("./pages/Hadith"));
 const HadithCollections = lazy(() => import("./pages/HadithCollections"));
 const HadithBook = lazy(() => import("./pages/HadithBook"));
 const HadithBookContent = lazy(() => import("./pages/HadithBookContent"));
@@ -209,13 +225,13 @@ function AppRoutes() {
         <Route path="/tasbeeh" element={<Tasbeeh />} />
         <Route path="/qibla" element={<Qibla />} />
         <Route path="/duas" element={<Duas />} />
-        <Route path="/hadith" element={<Hadith />} />
-        <Route path="/hadith/collections" element={<HadithCollections />} />
-        <Route path="/hadith/collections/:collection" element={<HadithBook />} />
-        <Route path="/hadith/collections/:collection/:book" element={<HadithBookContent />} />
-        <Route path="/hadith/collections/:collection/:book/:hadithNumber" element={<HadithDetail />} />
-        <Route path="/hadith/bookmarks" element={<HadithBookmarksPage />} />
-        <Route path="/hadith/verify" element={<HadithVerify />} />
+        <Route path="/hadith/*" element={<HadithLegacy />} />
+        <Route path="/hadith-collections" element={<HadithCollections />} />
+        <Route path="/hadith-collection/:collection" element={<HadithBook />} />
+        <Route path="/hadith-book/:collection/:book" element={<HadithBookContent />} />
+        <Route path="/hadith-detail/:collection/:book/:hadithNumber" element={<HadithDetail />} />
+        <Route path="/hadith-bookmarks" element={<HadithBookmarksPage />} />
+        <Route path="/hadith-verification" element={<HadithVerify />} />
         <Route path="/seerah" element={<SeerahHome />} />
         <Route path="/seerah/:chapterId" element={<SeerahReader />} />
         <Route path="/qisas" element={<QisasHome />} />
@@ -360,7 +376,7 @@ function AppShell() {
       const routes = [
         import('@/pages/SurahList'),
         import('@/pages/QuranReader'),
-        import('@/pages/Hadith'),
+        import('@/pages/HadithCollections'),
         import('@/pages/Tasbeeh'),
         import('@/pages/Qibla'),
       ];

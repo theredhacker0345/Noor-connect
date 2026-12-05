@@ -91,7 +91,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
   return (
     <Card
       className="group cursor-pointer transition-all duration-300 hover:shadow-lg hover:scale-[1.02] border-border/50 hover:border-primary/30"
-      onClick={() => navigate(`/hadith/collections/${collection}/${book.number}`)}
+      onClick={() => navigate(`/hadith-book/${collection}/${book.number}`)}
     >
       <CardContent className="p-4 space-y-3">
         <div className="flex items-start justify-between">
@@ -153,7 +153,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             The requested Hadith collection could not be found.
           </p>
           <Button
-            onClick={() => navigate("/hadith/collections")}
+            onClick={() => navigate("/hadith-collections")}
             className="mt-4"
           >
             Browse Collections
@@ -171,7 +171,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
           <Button
             variant="ghost"
             size="icon"
-            onClick={() => navigate("/hadith/collections")}
+            onClick={() => navigate("/hadith-collections")}
             className="rounded-xl"
           >
             <ArrowLeft className="w-5 h-5" />
