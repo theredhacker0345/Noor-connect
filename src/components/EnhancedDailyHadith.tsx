@@ -8,10 +8,11 @@ import { useNavigate } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { MessageCircle, RefreshCw, Share2, Copy, BookOpen, Bookmark } from "lucide-react";
+import { MessageCircle, RefreshCw, Share2, Copy, BookOpen, Bookmark, ExternalLink } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { getDailyHadith as getDailyHadithFromCollections } from "@/lib/hadith";
-import type { EnhancedHadith } from "@/data/hadith-collections";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { getCollectionByName, type EnhancedHadith } from "@/data/hadith-collections";
 import { getGradeBadgeClass } from "@/lib/hadith-utils";
 import { useHadithBookmarks } from "@/hooks/useHadithBookmarks";
 import { useI18n } from "@/hooks/useI18n";
@@ -37,15 +38,28 @@ function formatCollectionName(collection: string): string {
     .replace(/\b\w/g, (char) => char.toUpperCase());
 }
 
+function narratorFromTranslation(text?: string): string {
+  const match = text?.match(/^\s*(?:narrated|reported)\s+([^:.]+?)\s*(?::|\(|,)/i);
+  if (!match) return "Unknown narrator";
+  return match[1].trim().replace(/\s*\(may Allah.*$/i, "").trim();
+}
+
+function truncate(text: string, max: number): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  return cut.slice(0, cut.lastIndexOf(" ") > max / 2 ? cut.lastIndexOf(" ") : max).trimEnd() + "…";
+}
+
 function mapEnhancedHadithToWidget(entry: EnhancedHadith): Hadith {
+  const collection = getCollectionByName(entry.collection);
   return {
     id: entry.id,
     arabic: entry.arabic,
     englishTranslation: entry.englishTranslation || "Translation not available.",
-    narrator: entry.narrator || "Unknown narrator",
-    source: `${formatCollectionName(entry.collection)} ${entry.bookNumber}:${entry.hadithNumber}`,
-    grade: entry.grade || "Unspecified",
-    category: entry.category || "Hadith",
+    narrator: entry.narrator || narratorFromTranslation(entry.englishTranslation),
+    source: `${collection?.title || formatCollectionName(entry.collection)} ${entry.bookNumber}:${entry.hadithNumber}`,
+    grade: entry.grade || collection?.authenticity || "Unspecified",
+    category: collection?.title || formatCollectionName(entry.category || entry.collection),
     _collection: entry.collection,
     _bookNumber: entry.bookNumber,
     _hadithNumber: entry.hadithNumber,
@@ -125,6 +139,8 @@ export function EnhancedDailyHadith() {
   const [hadith, setHadith] = useState<Hadith | null>(null);
   const [loading, setLoading] = useState(true);
   const [isAnimating, setIsAnimating] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  const shareText = hadith ? `"${hadith.englishTranslation}"\n\n- ${hadith.source}\nNarrated by: ${hadith.narrator}\n\n#NoorConnect #Hadith` : "";
   const { toast } = useToast();
   const { t } = useI18n();
   const { isBookmarked, toggleBookmark } = useHadithBookmarks();
@@ -231,18 +247,14 @@ export function EnhancedDailyHadith() {
 
   const shareHadith = async () => {
     if (!hadith) return;
-    
-    const text = `"${hadith.englishTranslation}"\n\n- ${hadith.source}\nNarrated by: ${hadith.narrator}\n\n#NoorConnect #Hadith`;
-    
+
     try {
       if (navigator.share) {
-        await navigator.share({ text });
+        await navigator.share({ text: shareText });
       } else {
-        await navigator.clipboard.writeText(text);
-        toast({
-          title: t('copiedToast'),
-          description: t('hadithCopiedToClipboard'),
-        });
+        // Desktop browsers have no share sheet: show the text and explicit
+        // copy options instead of silently copying.
+        setShareOpen(true);
       }
     } catch (error) {
       console.error('Error sharing:', error);
@@ -279,7 +291,12 @@ export function EnhancedDailyHadith() {
 
   if (!hadith) return null;
 
+  const arabicShown = truncate(hadith?.arabic || "", 180);
+  const englishShown = truncate(hadith?.englishTranslation || "", 280);
+  const hasFullReader = Boolean(hadith?._collection && hadith?._hadithNumber);
+
   return (
+    <>
     <Card className="relative overflow-hidden border-accent/20 bg-gradient-to-br from-accent/10 via-accent/5 to-transparent transition-all duration-500 hover:shadow-lg hover:shadow-accent/10">
       {/* Decorative Elements */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-accent-foreground/50 to-transparent" />
@@ -362,15 +379,26 @@ export function EnhancedDailyHadith() {
         {/* Arabic Text */}
         <div className={`text-right space-y-2 transition-all duration-500 ${isAnimating ? 'opacity-0 transform scale-95' : 'opacity-100 transform scale-100'}`}>
           <p className="text-2xl font-arabic leading-relaxed text-foreground drop-shadow-sm">
-            {hadith.arabic}
+            {arabicShown}
           </p>
         </div>
 
         {/* Translation */}
         <div className={`space-y-2 transition-all duration-500 delay-100 ${isAnimating ? 'opacity-0 transform translate-y-2' : 'opacity-100 transform translate-y-0'}`}>
           <p className="text-base leading-relaxed text-foreground font-medium">
-            {hadith.englishTranslation}
+            {englishShown}
           </p>
+          {hasFullReader && (hadith.arabic.length > 180 || hadith.englishTranslation.length > 280) && (
+            <Button
+              variant="link"
+              size="sm"
+              className="h-auto p-0 text-xs gap-1"
+              onClick={() => navigate(`/hadith-detail/${hadith._collection}/${hadith._bookNumber}/${hadith._hadithNumber}`)}
+            >
+              {t('verifyOpenReader')}
+              <ExternalLink className="w-3 h-3" />
+            </Button>
+          )}
         </div>
 
         {/* Reflection */}
@@ -423,6 +451,49 @@ export function EnhancedDailyHadith() {
         </div>
       </CardContent>
     </Card>
+
+    <Dialog open={shareOpen} onOpenChange={setShareOpen}>
+      <DialogContent className="sm:max-w-md">
+        <DialogHeader>
+          <DialogTitle>{t('shareHadith')}</DialogTitle>
+          <DialogDescription>
+            {t('hadithShareSource', { book: hadith?.source || "", number: hadith?._hadithNumber || "" })}
+          </DialogDescription>
+        </DialogHeader>
+        <textarea
+          readOnly
+          value={shareText}
+          className="w-full h-40 resize-none rounded-xl border border-border bg-muted/30 p-3 text-sm text-foreground"
+        />
+        <div className="flex gap-2">
+          <Button
+            className="flex-1"
+            onClick={async () => {
+              await navigator.clipboard.writeText(shareText);
+              toast({ title: t('copiedToast'), description: t('hadithCopiedToClipboard') });
+            }}
+          >
+            <Copy className="w-4 h-4 me-2" />
+            {t('copyHadith')}
+          </Button>
+          {hasFullReader && (
+            <Button
+              variant="outline"
+              className="flex-1"
+              onClick={async () => {
+                const url = `${window.location.origin}/hadith-detail/${hadith._collection}/${hadith._bookNumber}/${hadith._hadithNumber}`;
+                await navigator.clipboard.writeText(url);
+                toast({ title: t('copiedToast'), description: t('hadithCopiedToClipboard') });
+              }}
+            >
+              <ExternalLink className="w-4 h-4 me-2" />
+              Copy link
+            </Button>
+          )}
+        </div>
+      </DialogContent>
+    </Dialog>
+    </>
   );
 }
 
