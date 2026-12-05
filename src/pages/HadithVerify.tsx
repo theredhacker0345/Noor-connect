@@ -268,29 +268,39 @@ export default function HadithVerify() {
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-2xl mx-auto px-4 py-6 pb-28 space-y-5">
-        {/* Header */}
-        <div className="flex items-center gap-3">
-          <Button
-            variant="ghost"
-            size="icon"
-            onClick={() => goBackOrFallback(navigate, "/hadith-collections")}
-            className="rounded-full"
-          >
-            <ArrowLeft className="w-5 h-5" />
-          </Button>
-          <div className="flex-1">
-            <h1 className="text-2xl font-black text-foreground tracking-tight flex items-center gap-2">
-              <ShieldCheck className="w-6 h-6 text-emerald-500" />
-              {t("verifyTitle")}
-            </h1>
-            <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest">
-              {t("verifySubtitle")}
-            </p>
+        {/* Hero */}
+        <div className="relative overflow-hidden rounded-3xl border border-emerald-500/20 bg-gradient-to-br from-emerald-500/15 via-emerald-500/5 to-transparent p-5">
+          <div className="absolute -top-12 -end-10 w-40 h-40 rounded-full bg-emerald-500/10 blur-3xl" />
+          <div className="relative flex items-center gap-3">
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={() => goBackOrFallback(navigate, "/hadith-collections")}
+              className="rounded-full shrink-0"
+            >
+              <ArrowLeft className="w-5 h-5" />
+            </Button>
+            <div className="flex-1 min-w-0">
+              <h1 className="text-2xl font-black text-foreground tracking-tight flex items-center gap-2">
+                <span className="p-2 rounded-xl bg-emerald-500/15">
+                  <ShieldCheck className="w-6 h-6 text-emerald-500" />
+                </span>
+                {t("verifyTitle")}
+              </h1>
+              <p className="text-xs font-semibold text-muted-foreground mt-1.5">
+                {t("verifySubtitle")}
+              </p>
+            </div>
+          </div>
+          <div className="relative mt-4 flex items-center gap-2 text-[11px] font-bold text-emerald-600 dark:text-emerald-400">
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 border border-emerald-500/20">
+              <ShieldCheck className="w-3 h-3" /> {t("privacyOfflineTagline")}
+            </span>
           </div>
         </div>
 
         {/* Input card */}
-        <Card className="rounded-2xl border-border/50 overflow-hidden">
+        <Card className="rounded-2xl border-border/50 overflow-hidden bg-gradient-to-b from-card to-muted/20 shadow-sm">
           <CardContent className="p-4 space-y-3">
             <div className="relative">
               <textarea
@@ -410,6 +420,7 @@ export default function HadithVerify() {
                 <motion.div layout>
                   <Card className="rounded-2xl border-emerald-500/25 bg-gradient-to-br from-emerald-500/5 to-transparent overflow-hidden">
                     <CardContent className="p-0">
+                      <div className="h-1 bg-gradient-to-r from-emerald-500/70 via-emerald-500/20 to-transparent" />
                       <div className="px-4 pt-4 pb-3 flex items-center justify-between gap-3">
                         <div className="flex items-center gap-2 min-w-0">
                           <BadgeCheck className={`w-5 h-5 shrink-0 ${strengthColor(best.similarity)}`} />
@@ -569,9 +580,11 @@ export default function HadithVerify() {
               { icon: ScanSearch, label: t("verifyStep2") },
               { icon: BadgeCheck, label: t("verifyStep3") },
             ].map(({ icon: Icon, label }, i) => (
-              <Card key={i} className="rounded-2xl border-border/50">
+              <Card key={i} className="rounded-2xl border-border/50 bg-gradient-to-b from-card to-muted/20">
                 <CardContent className="p-4 flex flex-col items-center gap-2 text-center">
-                  <Icon className="w-5 h-5 text-emerald-500" />
+                  <span className="p-2 rounded-xl bg-emerald-500/10">
+                    <Icon className="w-5 h-5 text-emerald-500" />
+                  </span>
                   <p className="text-xs text-muted-foreground leading-snug">{label}</p>
                 </CardContent>
               </Card>
@@ -579,7 +592,7 @@ export default function HadithVerify() {
           </div>
         )}
 
-        <div className="flex items-start gap-2 p-3 rounded-2xl bg-muted/30 border border-border/40">
+        <div className="flex items-start gap-2 p-3 rounded-2xl bg-emerald-500/5 border border-emerald-500/20">
           <ShieldCheck className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
           <div className="space-y-1">
             <p className="text-xs font-medium text-foreground">{t("verifyPrivacyNote")}</p>
