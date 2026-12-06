@@ -113,15 +113,14 @@ function LiveClock({ animationEnabled, hijriDate, timeFormat }: { animationEnabl
     return () => globalTimerManager.removeCallback(timerId);
   }, []);
 
-  const timeStr = time.toLocaleTimeString([], {
-    hour: '2-digit',
-    minute: '2-digit',
-    hour12: timeFormat === '12',
-  });
+  // Use the locale-aware formatter so RTL languages place the AM/PM marker
+  // correctly instead of rendering "PM 09:05" under bidi reordering.
+  const timeStr = formatTime(time, timeFormat as '12' | '24', { showAMPM: true });
 
   return (
     <div className="text-center pt-3 pb-4 flex flex-col justify-center items-center gap-1">
       <h1
+        dir="ltr"
         className="font-black leading-none tracking-tighter text-foreground"
         style={{ fontSize: 'clamp(52px, 18vw, 96px)' }}
       >
