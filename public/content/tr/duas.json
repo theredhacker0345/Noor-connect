@@ -1,0 +1,562 @@
+[
+  {
+    "id": "morning_1",
+    "translation": "Yeni bir gün girdik ve tüm egemenlik Allah'dir ve övgü Allah'ye aittir."
+  },
+  {
+    "id": "morning_2",
+    "translation": "O Allah, sabaha gireriz ve akşama gireriz ki, siz yaşarız ve ölürüz."
+  },
+  {
+    "id": "morning_3",
+    "translation": "İslam'ın aktığına ve samimiyet sözüne yükseldik."
+  },
+  {
+    "id": "evening_1",
+    "translation": "Akşama girdik ve tüm egemenlik Allah'nin"
+  },
+  {
+    "id": "evening_2",
+    "translation": "O Allah, akşam girdim ve Throne'nin işaretçilerini tanıklığa çağırdım"
+  },
+  {
+    "id": "evening_3",
+    "translation": "O Allah, ne lütuf bana geldi bu akşam sizden yalnız"
+  },
+  {
+    "id": "travel_1",
+    "translation": "O’na, bunu kontrolümüz altında getirene göre, bunu asla kendimiz yapamazdık."
+  },
+  {
+    "id": "travel_2",
+    "translation": "O Allah, size bu yolculukta doğruluk ve pastalık istiyoruz"
+  },
+  {
+    "id": "travel_3",
+    "translation": "O Allah, yolculukta ve ailenin Muhafızısınız."
+  },
+  {
+    "id": "eating_1",
+    "translation": "Allah adına"
+  },
+  {
+    "id": "eating_2",
+    "translation": "Âyet-i İmran'a yemin olsun Bize kim yiyecek ve içecek verdi ve bizi Müslüman yaptı"
+  },
+  {
+    "id": "sleeping_1",
+    "translation": "Adınızda O Allah, ölüyorum ve yaşıyorum"
+  },
+  {
+    "id": "sleeping_2",
+    "translation": "O Allah, beni gün cezanızdan korudun"
+  },
+  {
+    "id": "illness_1",
+    "translation": "Zorluğu ortadan kaldır, Ey insanlığın Rabbine ve iyiliğe, Sen Healer"
+  },
+  {
+    "id": "illness_2",
+    "translation": "O Allah, insanoğlunun Rabbine, acı çeken acıları ortadan kaldır."
+  },
+  {
+    "id": "distress_1",
+    "translation": "Tanrı yoktur ama Allah, Magnificent, Forbearing"
+  },
+  {
+    "id": "distress_2",
+    "translation": "O Allah, merhametiniz için umut ediyorum, bu yüzden beni bir göz kırağı için bile kendimden ayrılmam."
+  },
+  {
+    "id": "gratitude_1",
+    "translation": "Tüm övgüler Allah, bol iyi ve kutsanmış övgü nedeniyle"
+  },
+  {
+    "id": "gratitude_2",
+    "translation": "O Allah, tüm övgüler sizden kaynaklanıyor"
+  },
+  {
+    "id": "forgiveness_1",
+    "translation": "Rabbim, beni affet ve benim merhametimi kabul et, çünkü sen geri dönmezsin, çoğu merhametli"
+  },
+  {
+    "id": "forgiveness_2",
+    "translation": "Allah'den affedilmek istiyorum, ayrıca Hiç tanrı yok, Ever-Living, Sustainer ve O'na tövbe ediyorum"
+  },
+  {
+    "id": "protection_1",
+    "translation": "Allah'nin yarattığı şeyin kötülüğünden mükemmel bir şekilde sığınırım."
+  },
+  {
+    "id": "protection_2",
+    "translation": "Allah adına, yeryüzünde ya da cennette hiçbir şey zarar veremez."
+  },
+  {
+    "id": "rain_1",
+    "translation": "O Allah, (bring) faydalı yağmur"
+  },
+  {
+    "id": "after_prayer_1",
+    "translation": "Allah'nin affedilmesi (üç kez)"
+  },
+  {
+    "id": "after_prayer_2",
+    "translation": "O Allah, Siz Barışsınız ve sizden barış geliyorsunuz. Ey Majesteleri ve Şeref Sahibi"
+  },
+  {
+    "id": "home_1",
+    "translation": "Allah adına, Allah adına gidiyoruz ve Allah Rabbimize güveniyoruz"
+  },
+  {
+    "id": "leaving_home_1",
+    "translation": "Allah adına, Allah'ye olan güvenimi yerine getirebilirim, Allah D dışında hiçbir güç yoktur."
+  },
+  {
+    "id": "mosque_1",
+    "translation": "O Allah, merhametin kapıları için açık"
+  },
+  {
+    "id": "mosque_2",
+    "translation": "O Allah, sana bounty'den soruyorum"
+  },
+  {
+    "id": "bathroom_1",
+    "translation": "Allah adına. O Allah, seni erkek ve kadın kötü ruhlardan sığınırım"
+  },
+  {
+    "id": "waking_1",
+    "translation": "Âyet-i İmran'a andolsun. Kim bize ondan sonra hayat verdi ve O'na,"
+  },
+  {
+    "id": "clothes_1",
+    "translation": "Âyet-i İmran'a andolsun. Kim beni bununla besledi ve benden herhangi biri olmadan veya kendimden güç sağladı"
+  },
+  {
+    "id": "mirror_1",
+    "translation": "O Allah, dış özelliklerimi güzel yapmış olduğunuz için, karakterimi güzel hale getirin"
+  },
+  {
+    "id": "friday_1",
+    "translation": "O Allah, Muhammed ve Muhammed ailesi üzerine dualar gönder"
+  },
+  {
+    "id": "knowledge_1",
+    "translation": "Rabbim, beni bilgilendiriyor"
+  },
+  {
+    "id": "knowledge_2",
+    "translation": "O Allah, bana bana öğrettiğin şeyle fayda sağlar ve bana ne fayda sağlayacağımı öğretin"
+  },
+  {
+    "id": "patience_1",
+    "translation": "O Allah, size sığmalı ve laziness'ten sığınırım."
+  },
+  {
+    "id": "marriage_1",
+    "translation": "Allah sizi kutsayabilir ve size olan nimetlerini duş ve size iyilikle birlikte katılın"
+  },
+  {
+    "id": "children_1",
+    "translation": "Rabbim, bana iyi bir çocuktan yardım et"
+  },
+  {
+    "id": "debt_1",
+    "translation": "O Allah, benim için yeterince yasal olanı yap, ne yasa dışı olduğuna ve beni lütufunuzla kurtarın, başkalarına ihtiyaç duyanlara,"
+  },
+  {
+    "id": "anger_1",
+    "translation": "Şeytantan Allah'ye sığınırım,"
+  },
+  {
+    "id": "paradise_1",
+    "translation": "O Allah, size Cennet için soruyorum ve Fire'den sığınırım"
+  },
+  {
+    "id": "morning_4",
+    "translation": "O Allah, seni tanık olarak çağıran sabaha girdim ve Throne'un ayıcıları, melek leriniz ve tüm yaratımınız Allah'dir, Tanrı yoktur, ve Muhammed sizin hizmetkarınızdır ve"
+  },
+  {
+    "id": "morning_5",
+    "translation": "O Allah, bu sabah ne olursa olsun, hiçbir ortağın sana sahip değil, bu yüzden hepiniz övgüyüz ve hepinize teşekkürler"
+  },
+  {
+    "id": "morning_6",
+    "translation": "Ben Rabbim olarak Allah'den memnunum, dinim ve Muhammed'yle"
+  },
+  {
+    "id": "evening_4",
+    "translation": "O Allah, akşam gireriz ve sabaha gireriz ki, siz yaşarız ve ölürüz ve son geri dönüş size"
+  },
+  {
+    "id": "evening_5",
+    "translation": "O Allah, akşam sana Allah ve Muhammed olduğuna şahit oluyorum"
+  },
+  {
+    "id": "evening_6",
+    "translation": "Allah'nin yarattığı şeyin kötülüğünden mükemmel bir şekilde sığınırım."
+  },
+  {
+    "id": "sleeping_3",
+    "translation": "Benim Rabbin adına, yanımı kaldırıyorum ve onu yükseltiyorum. Eğer ruhumu alırsan, ona merhamet edin. Eğer geri gönderirseniz, doğru hizmetkarlarınızı koruduğunuz gibi koruyun"
+  },
+  {
+    "id": "sleeping_4",
+    "translation": "O Allah, Ruhumu yarattın ve geri aldın. Onun ölümüne ve hayatına aitsin. Eğer onu canlı tutarsanız, onu korursunuz. Eğer ölmesine neden olursan, affedin"
+  },
+  {
+    "id": "sleeping_5",
+    "translation": "O Allah, beni gün cezanızdan korudun"
+  },
+  {
+    "id": "sleeping_6",
+    "translation": "Yüce olarak Allah (33 kez), Öfke Allah (33 kez), Allah en büyük (34 kez) - 100 tamamlandı"
+  },
+  {
+    "id": "tawbah_1",
+    "translation": "Âyet-i Ekrem'den mağfiret dilerim. Hiç bir tanrı yok, Ever-Living, Kendi kendini kınayan nefse ve ben O'na tövbe ediyorum"
+  },
+  {
+    "id": "tawbah_2",
+    "translation": "O Allah, sen benim Rabbimsin, Tanrı yok ama sen. Beni yarattın ve ben senin hizmetkarım. Ben senin antlaşman üzerineyim ve elimden geldiğince söz veriyorum. Yaptığım kötülükten sana sığınırım. Memleketlerinizi kabul ediyorum ve günahlarımı itiraf ediyorum, bu yüzden beni affet, çünkü günahları affedin ama sen"
+  },
+  {
+    "id": "tawbah_3",
+    "translation": "Rabbimiz, kendimizi yanlış anladık ve bizi affetmediyseniz ve bize merhamet ederseniz, kesinlikle kaybedenler arasında olacağız."
+  },
+  {
+    "id": "parents_1",
+    "translation": "Rabbim, küçükken beni yetiştirdikleri için onlara merhamet edin."
+  },
+  {
+    "id": "parents_2",
+    "translation": "Rabbim, beni affedin ve ailemi ve müminleri gün boyunca korur"
+  },
+  {
+    "id": "gratitude_3",
+    "translation": "Tüm övgüler Allah nedeniyle, iyi işler tamamlandıktan sonra"
+  },
+  {
+    "id": "gratitude_4",
+    "translation": "Rabbim, bana ve aileme ve benim aileme verdiğiniz iyilik için minnettar olmamı sağlar ve bu konuda dürüst işler yapmanızı sağlayın."
+  },
+  {
+    "id": "distress_3",
+    "translation": "Tanrı yoktur ama Allah, Forbear, Genrous. Büyük Throne Lordu Allah'ye gelin. Âyet-i İmran'a yemin olsun ki, dünyaların Rabbine"
+  },
+  {
+    "id": "distress_4",
+    "translation": "O Allah, merhametiniz için umut ediyorum, bu yüzden bir göz açıp bile kendime güvenmeyin. Bütün işlerimi iptal edin. Tanrı yok ama sen"
+  },
+  {
+    "id": "distress_5",
+    "translation": "Tanrı yok ama sen, yücelik senin için, gerçekten yanlışlar arasındaydım"
+  },
+  {
+    "id": "after_prayer_3",
+    "translation": "Tanrı yok ama Allah, yalnız, hiçbir ortağın O'na sahip değil. Onun egemenliğidir ve onun övgüdür ve her şey yeteneklidir. O Allah, hiçbir şey size ne verdiğinizi tutamaz ve hiçbir zenginlik size karşı herhangi birine fayda veremez"
+  },
+  {
+    "id": "after_prayer_4",
+    "translation": "O zaman imanın ilanı 100 $ 'dır."
+  },
+  {
+    "id": "protection_3",
+    "translation": "O Allah, endişe ve üzüntü, zayıflık ve tembellik, yanlışlıklar ve korkaklık, borçların yükü ve erkekler tarafından aşırı güçlenerek,"
+  },
+  {
+    "id": "protection_4",
+    "translation": "Allah adına, yeryüzünde ya da gökte hiçbir şey zarar veremez ve O, bilendir, bilendir."
+  },
+  {
+    "id": "fasting_1",
+    "translation": "O Allah, sizin için hızlı bir şekilde uğraştım, sana güveniyorum, sana güveniyorum ve benim hızlımı kırıyorum"
+  },
+  {
+    "id": "fasting_2",
+    "translation": "Susuzluk gitti, veinler moistize edildi ve ödül onaylandıysa Allah willss"
+  },
+  {
+    "id": "hajj_1",
+    "translation": "İşte ben, O Allah, işte buradayım. İşte ben, hiçbir ortağın sana sahip değil, işte buradayım. Gerçekten de bütün övgüler, lütuf ve egemenlik sizindir. Hiçbir ortağın You"
+  },
+  {
+    "id": "hajj_2",
+    "translation": "O Allah, kabul edilmiş bir Hajj, affedilen bir günah ve övgüye değer bir çaba"
+  },
+  {
+    "id": "moon_1",
+    "translation": "NOORKEN0END en büyük olanıdır. O Allah, bu yeni ay bizi güvenlik, inanç, güvenlik, İslam ve sevdiğiniz şeyin başarısıyla getiriyor. Rabbimiz ve Rabbin Allah"
+  },
+  {
+    "id": "sick_visit_1",
+    "translation": "Endişelenmeyin, eğer Allah bir arıtmaysa"
+  },
+  {
+    "id": "sick_visit_2",
+    "translation": "Yüce Throne'un Rabbine, seni tedavi etmek için Allah'ye soruyorum."
+  },
+  {
+    "id": "travel_return_1",
+    "translation": "Geri dönüş, tövbe etmek, ibadet etmek ve Rabbimizi övmek"
+  },
+  {
+    "id": "sneeze_1",
+    "translation": "Âyet-i İmran'a yemin ederim ki,"
+  },
+  {
+    "id": "sneeze_2",
+    "translation": "Allah'nin size merhameti vardır (neezler ve övgüler Allah)"
+  },
+  {
+    "id": "market_1",
+    "translation": "Tanrı yok ama Allah, sadece ortakla değil. Onun varlığı ve onun övgüdür. Hayatı verir ve ölüme neden olur ve O yaşıyor ve ölmez. Elinde her şey iyidir ve her şeyden üstündür"
+  },
+  {
+    "id": "clothes_new_1",
+    "translation": "O Allah, hepiniz övgüsün. Beni bununla besledin. Size onun iyiliği ve ne için yapıldığının iyiliği için soruyorum ve sana kötülükten ve ne yapıldığının kötülüğünden ve kötülüğünden sığınırım."
+  },
+  {
+    "id": "children_protect_1",
+    "translation": "Her şeytandan, her zehirli yaratıktan ve her şeytandan gelen mükemmel kelimelerde her ikiniz için koruma ararım."
+  },
+  {
+    "id": "forgiveness_3",
+    "translation": "Allah'den bağışlanmaya çalışıyorum ve ona zarar verdim ( peygamber KEN وسلم وسلم günde yedi kez daha söyledim)"
+  },
+  {
+    "id": "forgiveness_4",
+    "translation": "Rabbimiz, unutsak veya erirsek bizi işe alma. Rabbimiz, bizi bizden önce yüklediğin gibi yükle taşımaz. Rabbimiz, bize ne alamayacağımızla yüklenemez. Bizi affet, bizi affet ve bize merhamet edin. Sen bizim Koruyucumuz, bu yüzden insanlara karşı bize yardım edin"
+  },
+  {
+    "id": "forgiveness_5",
+    "translation": "Rabbimiz, günahlarımızı affedin ve işlerimizde aşırılıklarımızı affedin, ayaklarımızı sağlamlaştırın ve bizi dehşete düşürün insanları bağışlayın"
+  },
+  {
+    "id": "forgiveness_6",
+    "translation": "O Allah, tüm günahlarımı affet, küçük ve büyük, ilk ve son, açık ve gizli,"
+  },
+  {
+    "id": "forgiveness_7",
+    "translation": "O Allah, kendimi büyük ölçüde yanlış yaptım ve günahları affetmedim, ama sen, bu yüzden bana kendinizden bağışlanmamı ve benim için merhametlisin, çünkü çoğu merhametlisin"
+  },
+  {
+    "id": "forgiveness_8",
+    "translation": "O'na övülmeye ve övgüye layık olmak, bir gün yüz defa, günahları bağışlanır, deniz köpük gibi olsalar bile affedilir."
+  },
+  {
+    "id": "forgiveness_9",
+    "translation": "Rabbimiz, bize günahlarımızı affet ve kötü işlerimizi kuşatın ve bizi adaletle,"
+  },
+  {
+    "id": "forgiveness_10",
+    "translation": "O Allah, beni önceden gönderdiğimi ve neyin geciktiğimi affet, ne gizlediğimi ve ne ortaya çıktığımı affet, ne aşırı olduğunu ve benden daha iyi tanıdığımı affet. Sen ileriye giden ve geri dönen kişisin, Tanrı yok ama sen"
+  },
+  {
+    "id": "protection_5",
+    "translation": "NOORKEN0END, Tanrı yok ama O, Ever-Living, Sustainer. O'nu ya da uyumayın. O, göklerde ve dünyada her şeye ait. Kim onun izni dışında O'yla birlikte sorgulayabilir? Onlardan önce ne olduğunu ve onların arkasında ne olduğunu bilir ve O'nun ne yapacağı dışında onun bilgisinin hiçbirini kapsamazlar. Throne gökleri ve yeryüzünü genişletir ve onların korunması O'nu yorulmaz. O en yüksek olanı, çoğu büyük (bu sabaha kadar zarardan korunuyor)"
+  },
+  {
+    "id": "protection_6",
+    "translation": "De ki: O, Allah, Bir. Allah, Ebedi Mülteci. O, ne de doğar, ne de O'na eşdeğerdir."
+  },
+  {
+    "id": "protection_7",
+    "translation": "De ki: «Muhammed'in Rabbine sığınırım, ne yarattığının kötülüğünden, ne zaman yarattığından, ne zaman yarattığının kötülüklerinden, ne zaman akıttığından,"
+  },
+  {
+    "id": "protection_8",
+    "translation": "De ki: “İnsanlığın Rabbine sığınırım, insanlığın kralı, geri çekilmenin kötülüğünden, insanlığın göğüslerine, jinn ve insanlıktan nefret eden,"
+  },
+  {
+    "id": "protection_9",
+    "translation": "O Allah, görünmeyen ve görülen, göklerin ve dünyanın yaratıcısı, bütün şeylerin Lordu ve Egemenliği, Tanrı'nın hiçbir tanrı olmadığına şahit oluyorum ama sen. Seni ruhumun kötülüğünden, şeytan ve onun çağrısından (NORTOKEN1END ile ortaklar) sığınırım ve kendime karşı yanlış bir şekilde getirmek veya başka bir Müslümanı getirmekten"
+  },
+  {
+    "id": "protection_10",
+    "translation": "O Allah, sana bu dünyada ve ahirette istiğfar ve esenlik diliyorum. O Allah, sana dinim, dünyasal işlerim, ailem ve servetim için affediyorum. O Allah, hatalarımı gizleyin ve korkularımı sakinleştirir. O Allah, beni önümden, sağımda, solunda ve üzerimde, ve üzerime sığınıyorum ve benim üzerimden ele geçirilen büyüklüğüme sığınırım."
+  },
+  {
+    "id": "protection_11",
+    "translation": "O Allah, size leprosy, çılgınlık, filiasis ve hastalıkların en kötüsünden sığınırım."
+  },
+  {
+    "id": "parents_3",
+    "translation": "Rabbim, beni ve ailemi affedin ve kim benim evime bir inanç olarak girer ve inanılan erkekler ve kadınlar"
+  },
+  {
+    "id": "parents_4",
+    "translation": "O Allah, onu affedin, ona merhamet edin ve onu affet. Onun dinlenme yeri, onun girişi geniş, onu su, kar ile yıka ve selam olsun, günahları beyaz bir elbise olarak temizlemek, evini daha iyi bir evle değiştirmek, daha iyi bir aile ile ve eşini daha iyi bir eşle yıkamak, onu Cennete kabul etmek ve onun ateşin azabından korumak,"
+  },
+  {
+    "id": "parents_5",
+    "translation": "Barış size, Ey bu mezarların sakinleri, inanan erkeklerden ve kadınlardan. Gerçekten de, Allah olacaksa, size katılacakız. Allah, ileriye giden ve takip edecek olanlara merhamet etmiş olabilir."
+  },
+  {
+    "id": "knowledge_3",
+    "translation": "O Allah, size faydalı bilgi, saf hüküm ve kabul edilen işler için soruyorum."
+  },
+  {
+    "id": "knowledge_4",
+    "translation": "Rabbim, benim görevim için beni genişletin ve dilimden düğümü bağlayamazlar, böylece konuşmamı anlayabilirler."
+  },
+  {
+    "id": "knowledge_5",
+    "translation": "O Allah, kolay yaptığınız şey dışında hiçbir şey kolay değildir ve zorluk yapabilirsiniz, eğer istersen, kolay"
+  },
+  {
+    "id": "knowledge_6",
+    "translation": "Şimdi size, bize öğrettiğiniz şey dışında hiçbir bilgimiz yok. Gerçekten de, biliyorsun, All-Wise"
+  },
+  {
+    "id": "knowledge_7",
+    "translation": "O Allah, ona dinin derin anlayışını verir ve ona yorumlamasını öğretir (AbORTOKEN1END'nin Şam'ı Abbas için)"
+  },
+  {
+    "id": "rizq_1",
+    "translation": "Rabbim, gerçekten bana gönderdiğin her şeye ihtiyacım var"
+  },
+  {
+    "id": "rizq_2",
+    "translation": "O Allah, beni affet, bana merhamet et, bana rehberlik et, bana iyi dilekler ver ve bana iyi dilek ver"
+  },
+  {
+    "id": "rizq_3",
+    "translation": "O, yedi göğün Rabbi ve neleri, yeryüzündeki Rableri ve ne taşıdıkları, şeytanların Rabbi ve ne olursa olsun, bütün yaratığın kötülüğünden benim koruyucum,"
+  },
+  {
+    "id": "rizq_4",
+    "translation": "Allah olarak kabul edilir; Allah dışında hiçbir güç yoktur (bir şeyi finanse ederken, bu yüzden zarar vermez ve kutsanır)."
+  },
+  {
+    "id": "rizq_5",
+    "translation": "O Allah, sana dehşet verici ve yoksulluktan sığınırım ve sana ağır cezalardan sığınırım."
+  },
+  {
+    "id": "rizq_6",
+    "translation": "Bütün övgüler, bunu besleyen Allah nedeniyledir ve bana bir çaba ya da güç olmadan benim için sağlanır"
+  },
+  {
+    "id": "anxiety_1",
+    "translation": "Bizim için özür dilerim Allah, ve O en iyi işsizliğidir"
+  },
+  {
+    "id": "anxiety_2",
+    "translation": "NOORKEN0END benim için yeterli; Tanrı yoktur ama O. O'na güvendiğimde, O, Canlı Throne'un Rabbinedir."
+  },
+  {
+    "id": "anxiety_3",
+    "translation": "O Ever-Living, O Self-Susence, senin merhametin yardımıyla. Tüm işlerimi doğrulayın ve beni bir göz kırağı için bile kendime bırakmayın"
+  },
+  {
+    "id": "anxiety_4",
+    "translation": "Rabbim, gerçekten bana dokunmuş ve sen merhametin çoğunuz"
+  },
+  {
+    "id": "anxiety_5",
+    "translation": "Allah dışında hiçbir güç veya güç yoktur ( Cennet hazinelerinden bir hazine)"
+  },
+  {
+    "id": "anxiety_6",
+    "translation": "Gerçekten de Allah'ye aitiz ve gerçekten de geri döneceğiz. O Allah, canımı ödüllendirin ve onu daha iyi bir şeyle değiştirin"
+  },
+  {
+    "id": "guidance_1",
+    "translation": "O Allah, sana rehberlik, pastalık, chastity ve benlik için soruyorum"
+  },
+  {
+    "id": "guidance_2",
+    "translation": "Ey kalpler Turner, kalbimi dininize yap"
+  },
+  {
+    "id": "guidance_3",
+    "translation": "Rabbimiz, kalplerimizi bize rehberlik ettikten sonra tasarlamamıza izin vermeyin ve kendimize merhamet edin. Gerçekten, sen en iyiowersin"
+  },
+  {
+    "id": "guidance_4",
+    "translation": "Rabbımız, size güvendiğimizde, size ve nihai geri dönüşüz"
+  },
+  {
+    "id": "guidance_5",
+    "translation": "Bizi doğru yola yönlendirin, iyilik verdiğinizlerin yolu, öfkenizi ya da yalanlayanların değil."
+  },
+  {
+    "id": "guidance_6",
+    "translation": "O Allah, kutsamalarınızın geri çekilmesinden sana sığınırım, korumanızın değişimi, ani cezanız ve tüm bu hoşnutsuzluk sizi memnun eder"
+  },
+  {
+    "id": "rain_2",
+    "translation": "O Allah, bizi geri çekilen yağmuru gönderin, besleyici, üretken, faydalı ve zararlı değil, er gel ve daha sonra gelmiyor (daha sonra yağmur için soru sorduğunda)"
+  },
+  {
+    "id": "rain_3",
+    "translation": "Allah'nin lütfu ve merhameti ile yağmur yağdırdık."
+  },
+  {
+    "id": "wind_1",
+    "translation": "O Allah, sana onun iyiliği için soruyorum, içinde iyi ve iyi gönderildi, ve sana kötülükten sığınırım, içindeki kötülük ve kötülükle gönderildim."
+  },
+  {
+    "id": "weather_1",
+    "translation": "O'na andolsun ki, O'nun rahmetinden ve melek lerden korkanlara,"
+  },
+  {
+    "id": "dressing_1",
+    "translation": "Onu giyebilirsin, ve Allah En Yüksek Onu Değiştirebilir (yeni kıyafetler giymek için başka bir kişiye karşı)."
+  },
+  {
+    "id": "mosque_3",
+    "translation": "Allah adı ve barış, Allah Peygamberi üzerine olsun. O Allah, bana merhametin kapılarını açtı (sijid’e girmeye başladı)"
+  },
+  {
+    "id": "mosque_4",
+    "translation": "Allah adı ve barış, Allah Peygamberi üzerine olsun. O Allah, sana bounty'den (saçtan ayrıldıktan sonra) soruyorum."
+  },
+  {
+    "id": "adhan_1",
+    "translation": "Ben Allah’a yemin ederim ki, hiçbir tanrı yoktur, ancak hiçbir kimse olmadan, hiçbir kimse olmadan ve o Muhammed'nin hizmetkârı ve elçisidir. Ben Rabbim olarak Allah'den memnunum, dinim olarak İslam'la ve Peygamberim (said After the adhan) olarak Muhammed ile."
+  },
+  {
+    "id": "adhan_2",
+    "translation": "O Allah, Muhammed ve Muhammed ailesi İbrahim ve İbrahim ailesi olarak. Gerçekten de övgüye değersin, Glorious. O Allah, kutsa Muhammed ve Muhammed ailesi İbrahim'i ve İbrahim ailesini kutsadı. Gerçekten de övgüye değersin, Glorious (salawat, adhan’dan sonra söyledi)"
+  },
+  {
+    "id": "adhan_3",
+    "translation": "O Allah, Bu mükemmel çağrı ve duanın Rabbine, hayırORTOKEN1END'ye saygı ve iyilik ver ve onu şerefli istasyona yükselt. Ona söz verdin (kimse bunu adhan’ın peygamber’nin iç içe geçmesinden sonra)"
+  },
+  {
+    "id": "family_1",
+    "translation": "Rabbimiz, eşlerimiz ve yavrularımız arasında gözlerimizi rahatlatır ve bizi doğru liderler haline getirir."
+  },
+  {
+    "id": "family_2",
+    "translation": "Rabbim, beni yalnız bırakma, çünkü sen en iyi mirasçısın"
+  },
+  {
+    "id": "family_3",
+    "translation": "Rabbim, bana doğru olanı (haklı bir çocuk) ver"
+  },
+  {
+    "id": "family_4",
+    "translation": "Rabbim, beni bir dua seti haline getirin ve torunlarımdan. Rabbımız, benim bütünlememi kabul et"
+  },
+  {
+    "id": "family_5",
+    "translation": "Rabbimiz, bizi affedin ve bizi inançta terk eden kardeşlerimizi affet ve kalbimizde iman edenler için herhangi bir kızgınlık yok. Rabbımız, gerçekten sen kibarsın ve merhametlisin"
+  },
+  {
+    "id": "qadr_1",
+    "translation": "O Allah, çoğunuz affedicidir ve Generoussiniz, affedin, bu yüzden beni affet (NoORTOKEN1END’nin Leylatul Qadr için Aisha’ya talimat)"
+  },
+  {
+    "id": "istikharah_1",
+    "translation": "O Allah, sizin bilginiz ve gücünüz tarafından rehberliğinizi ararım ve size muazzam iyiliklerden rica ediyorum, çünkü sen bunu biliyorsun ve bilmiyorum, ve siz de gizlisiniz. O Allah, eğer bu maddenin benim dinimde iyi olduğunu biliyorsan, benim geçimim ve benim işimin sonucum, o zaman ya da benim için bunu kolaylaştır, benim için kolay yapın. Ve eğer benim dinim için kötü olduğunu biliyorsan, benim geçimim ve işlerim sonucum, o zaman benden uzaklaşıp beni oradan uzaklaştırır ve nerede olursa olsun iyi bir şey için ya dadain, o zaman benimle içerik yapın."
+  },
+  {
+    "id": "wudu_1",
+    "translation": "Ben Allah’a yemin ederim ki, hiçbir tanrı yoktur, ancak hiçbir kimse olmadan, hiçbir kimsesiz ve ben de O’nun hizmetkârı ve elçisi olduğuna şahit oluyorum. O Allah, beni tövbe edenler arasında yapar ve kendilerini temizleyenler arasında yapar (daha sonra wudu)"
+  },
+  {
+    "id": "wudu_2",
+    "translation": "Ey hayırORTOKEN0END, ve övgü size. Ben Tanrı olmadığına şahit oluyorum ama sen. Bağışlarınızı ararım ve size tövbe eder (daha sonra wudu)"
+  }
+]

@@ -8,6 +8,7 @@ Only English fields are translated; Arabic, transliteration and references stay 
 Requires: pip install argostranslate
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -43,32 +44,69 @@ GLOSSARY = {
 cache = json.loads(CACHE_PATH.read_text("utf8")) if CACHE_PATH.exists() else {}
 
 
-def protect(text: str, lang: str):
-    """Replace placeholders/URLs/terms with tokens the translator cannot mangle."""
-    tokens = {}
-
-    def token(value: str) -> str:
-        key = f"NOORTOKEN{len(tokens)}END"
-        tokens[key] = value
-        return key
-
-    text = re.sub(r"\{\{[^}]+\}\}", lambda m: token(m.group(0)), text)
-    text = re.sub(r"https?://\S+", lambda m: token(m.group(0)), text)
-    for term, replacement in GLOSSARY[lang].items():
-        text = re.sub(r"\b" + re.escape(term) + r"\b", lambda m, r=replacement: token(r), text, flags=re.I)
-    return text, tokens
+def segments(text: str, lang: str):
+    """Split text into translatable prose and literal spans (placeholders,
+    URLs and glossary terms). Literal spans never enter the MT engine."""
+    glossary = GLOSSARY[lang]
+    term_lookup = {term.lower(): term for term in glossary}
+    patterns = [r"\{\{[^}]+\}\}", r"https?://\S+"]
+    patterns += [r"\b" + re.escape(term) + r"(?:'s)?\b" for term in glossary]
+    spans = []
+    for pattern in patterns:
+        for m in re.finditer(pattern, text, flags=re.I):
+            raw = m.group(0)
+            canonical = term_lookup.get(raw.lower().rstrip("'s"))
+            literal = glossary[canonical] if canonical else raw
+            if lang == "zh" and canonical:
+                literal = literal + ("的" if raw.lower().endswith("'s") else "")
+            spans.append((m.start(), m.end(), literal))
+    spans.sort()
+    merged = []
+    for span in spans:
+        if merged and span[0] < merged[-1][1]:
+            continue
+        merged.append(span)
+    parts = []
+    pos = 0
+    for start, end, literal in merged:
+        if start > pos:
+            parts.append((True, text[pos:start]))
+        parts.append((False, literal))
+        pos = end
+    if pos < len(text):
+        parts.append((True, text[pos:]))
+    return parts
 
 
 def translate(text: str, lang: str, engine) -> str:
-    key = f"{lang}:{text}"
+    # v3 cache key invalidates output without preserved spacing.
+    key = f"v5:{lang}:{text}"
     if key in cache:
         return cache[key]
-    protected, tokens = protect(text, lang)
-    result = engine.translate(protected, "en", lang)
-    for k, v in tokens.items():
-        result = result.replace(k, v)
-    cache[key] = result
-    return result
+    result = []
+    for translatable, chunk in segments(text, lang):
+        if not chunk.strip():
+            piece = chunk
+        elif translatable:
+            leading = chunk[:len(chunk) - len(chunk.lstrip())]
+            trailing = chunk[len(chunk.rstrip()):]
+            core = chunk.strip()
+            piece = leading + (engine.translate(core, "en", lang) if core else "") + trailing
+        else:
+            piece = chunk
+        # Scripts that use word spacing need a space when a protected term
+        # meets translated prose without one in the source string.
+        if lang != "zh" and result:
+            previous = result[-1]
+            if re.search(r"\w$", previous) and re.match(r"\w", piece):
+                result.append(" ")
+        result.append(piece)
+    output = "".join(result)
+    if lang == "zh":
+        output = output.replace("'s", "")
+        output = re.sub(r"(?<=[\u4e00-\u9fff]) +(?=[\u4e00-\u9fff])", "", output)
+    cache[key] = output
+    return output
 
 
 def main():
@@ -87,9 +125,13 @@ def main():
             print(f"Installing en->{lang} model...", flush=True)
             argostranslate.package.install_from_path(pkg.download())
 
+    only_langs = [x for x in os.environ.get("CONTENT_LANGS", "").split(",") if x]
+    only_files = [x for x in os.environ.get("CONTENT_FILES", "").split(",") if x]
     for file, fields in FIELDS.items():
+        if only_files and file not in only_files:
+            continue
         records = json.loads((SOURCE / file).read_text("utf8"))
-        for lang in LANGS:
+        for lang in (only_langs or LANGS):
             out = []
             for record in records:
                 item = {"id": record.get("id", record.get("number"))}

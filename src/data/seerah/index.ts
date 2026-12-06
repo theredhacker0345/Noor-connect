@@ -12,7 +12,7 @@ import { isGzipSupported, loadGzippedJson } from "../../lib/gzip-loader";
 import i18n from "@/lib/i18n-new";
 
 async function localizedTitles(): Promise<Map<string, any>> {
-  const lang = i18n.language || "en";
+  const lang = (typeof localStorage !== "undefined" && localStorage.getItem("app-language")) || i18n.language || "en";
   if (lang === "en") return new Map();
   try {
     const res = await fetch(`${PUBLIC_BASE}/content/${lang}/seerah-meta.json`);

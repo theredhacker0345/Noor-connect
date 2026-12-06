@@ -147,6 +147,7 @@ const DuaCard = memo(function DuaCard({ dua, isFavorite, onToggleFavorite, onSha
 }, (prevProps, nextProps) => {
   return (
     prevProps.dua.id === nextProps.dua.id &&
+    prevProps.dua.translation === nextProps.dua.translation &&
     prevProps.isFavorite === nextProps.isFavorite &&
     prevProps.isDuaOfDay === nextProps.isDuaOfDay
   );
