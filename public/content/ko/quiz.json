@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "pillars_1",
+    "question": "이슬람의 첫 번째 기둥은 무엇입니까?",
+    "options": [
+      "살라트 (플라워)",
+      "Shahada ( 믿음의 선언)",
+      "자카트 (요금)",
+      "톱 (Fasting)"
+    ],
+    "explanation": "Shahada (신의 선언)은 첫 번째 기둥입니다 : \"신이 없다하지만 알라· 무함마드 그의 메신저입니다.\""
+  },
+  {
+    "id": "quran_1",
+    "question": "얼마나 많은 surahs에 쿠란·",
+    "options": [
+      "100명",
+      "114 원",
+      "120명",
+      "100명"
+    ],
+    "explanation": "더 보기 쿠란 포함 114 surahs (채)."
+  },
+  {
+    "id": "prophets_1",
+    "question": "누가 첫 번째 예언자 이슬람에서?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 아담 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 아담 (AS)는 첫 번째이었다 예언자 창조하는 첫 인간 알라·"
+  },
+  {
+    "id": "prayer_1",
+    "question": "얼마나 많은 의무 기도가 하루에 있습니까?",
+    "options": [
+      "3개",
+      "4개",
+      "55,000원",
+      "6개"
+    ],
+    "explanation": "무슬림은 매일 5 회기도해야합니다 : Fajr, Dhuhr, Asr, Maghrib 및 Isha."
+  },
+  {
+    "id": "ramadan_1",
+    "question": "그 달은 쿠란 공개?",
+    "options": [
+      "인기 카테고리",
+      "카테고리",
+      "스낵 바",
+      "프로모션"
+    ],
+    "explanation": "더 보기 쿠란 Laylat al-Qadr에 특히 라마다의 달에 밝혀졌다."
+  },
+  {
+    "id": "history_1",
+    "question": "이름은 무엇인가? 예언자 무함마드 (PBUH) 첫 아내?",
+    "options": [
+      "아이샤 (RA)",
+      "카디하 (RA)",
+      "살구 (RA)",
+      "하프사 (RA)"
+    ],
+    "explanation": "Khadijah bint Khuwaylid (RA)는 첫 번째 아내였습니다. 예언자 무함마드 (PBUH)."
+  },
+  {
+    "id": "prayer_2",
+    "question": "어떤 방향은기도 동안 무슬림 얼굴을합니까?",
+    "options": [
+      "(주)",
+      "(주)",
+      "마카 (Qibla)",
+      "한국어"
+    ],
+    "explanation": "무슬림은 Qibla 방향으로 알려진 Makkah의 Kaaba에 직면."
+  },
+  {
+    "id": "angels_1",
+    "question": "이름 * 천사 revelations 제공에 책임 있습니까?",
+    "options": [
+      "미카일",
+      "이란",
+      "지브릴 (Gabriel)",
+      "아즈라엘"
+    ],
+    "explanation": "천사 Jibril (Gabriel) 배달 알라 prophets에 대한 계시."
+  },
+  {
+    "id": "quran_2",
+    "question": "가장 짧은 Surah는 무엇인가? 쿠란·",
+    "options": [
+      "사이트맵",
+      "알-Ikhlas",
+      "알카wthar",
+      "사이트맵"
+    ],
+    "explanation": "Surah 알-Kawthar는 가장 짧은 Surah입니다."
+  },
+  {
+    "id": "pillars_2",
+    "question": "Hajjj는 무엇입니까?",
+    "options": [
+      "매일기도",
+      "빠른 속도",
+      "Pilgrimage로 Makkah",
+      "이름 *"
+    ],
+    "explanation": "Hajjj는 무슬림을 위해 일생에 한 번 필요한 Makkah에 연간 순례입니다."
+  },
+  {
+    "id": "prophets_2",
+    "question": "이름 * 예언자 카바를 내장?",
+    "options": [
+      "예언자 무함마드 (피부)",
+      "예언자 이브라힘 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이사 (AS)"
+    ],
+    "explanation": "예언자 Ibrahim (AS)와 그의 아들 Ismail (AS)는 Kaaba를 건설했습니다."
+  },
+  {
+    "id": "quran_3",
+    "question": "얼마나 많은 juz (parts)는 쿠란 분할?",
+    "options": [
+      "20명",
+      "25 분",
+      "30 분",
+      "40명"
+    ],
+    "explanation": "더 보기 쿠란 한 달에 독서를 촉진하기 위해 30 juz로 나뉩니다."
+  },
+  {
+    "id": "prayer_3",
+    "question": "기도는 무엇인가?",
+    "options": [
+      "살라트",
+      "광고",
+      "뚱 베어",
+      "사이트맵"
+    ],
+    "explanation": "Adhan은 이슬람은 매일 5 번 기도를 발표했습니다."
+  },
+  {
+    "id": "ramadan_2",
+    "question": "전원의 밤은 무엇입니까?",
+    "options": [
+      "Laylat 알-쿼드",
+      "Laylat 알-바라",
+      "카테고리",
+      "Laylat 알-이스라"
+    ],
+    "explanation": "Laylat al-Qadr (전력의 밤)은 천 개월보다 낫습니다."
+  },
+  {
+    "id": "angels_2",
+    "question": "이름 * 천사 심판의 날에 나팔을 불어?",
+    "options": [
+      "주 메뉴",
+      "미카일",
+      "이란",
+      "아즈라엘"
+    ],
+    "explanation": "천사 Israfil은 Judgment의 날에 trumpet (Sur)을 부는 작업입니다."
+  },
+  {
+    "id": "quran_4",
+    "question": "가장 긴 surah는 무엇인가? 쿠란·",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "사이트맵",
+      "사이트맵"
+    ],
+    "explanation": "Surah 알-Baqarah는 가장 긴 surah 286 구절입니다."
+  },
+  {
+    "id": "history_2",
+    "question": "Hijra (madinah로 이동)은 어떻게됩니까?",
+    "options": [
+      "610의 세륨",
+      "622의 세륨",
+      "630의 세륨",
+      "632 세륨"
+    ],
+    "explanation": "Hijra는 이슬람 달력의 시작을 표시하는 622 CE에서 발생했습니다."
+  },
+  {
+    "id": "pillars_3",
+    "question": "재산의 비율은 다음과 같습니다. 자카트·",
+    "options": [
+      "1% 할인",
+      "2.5%년",
+      "5% 할인",
+      "10% 할인"
+    ],
+    "explanation": "자카트 nisab 임계 값의 1 %의 저축 및 자산입니다."
+  },
+  {
+    "id": "prophets_3",
+    "question": "얼마나 많은 prophets 언급 쿠란·",
+    "options": [
+      "15 분",
+      "25 분",
+      "355,000원",
+      "45 분"
+    ],
+    "explanation": "25 prophets는 이름에 의해 언급됩니다 쿠란·"
+  },
+  {
+    "id": "prayer_4",
+    "question": "기도는 Adhan이 호출 한 후 말했다?",
+    "options": [
+      "살라트",
+      "뚱 베어",
+      "사이트맵",
+      "채용 정보"
+    ],
+    "explanation": "Iqamah는기도가 시작되는 통화입니다."
+  },
+  {
+    "id": "ramadan_3",
+    "question": "라마다가 칭하는 동안 새벽 전에 먹는 것은 무엇입니까?",
+    "options": [
+      "(주)",
+      "주 메뉴",
+      "주 메뉴",
+      "저녁 식사"
+    ],
+    "explanation": "Suhoor (또는 Sahur)는 빠르기 전에 먹은 식사입니다."
+  },
+  {
+    "id": "history_3",
+    "question": "몇 명의 아이들이 예언자 무함마드 (PBUH)가 있습니까?",
+    "options": [
+      "3개",
+      "55,000원",
+      "7 월",
+      "9 월"
+    ],
+    "explanation": "예언자 무함마드 (PBUH)는 7명의 아이들이 있었습니다: 3개의 아들과 4개의 딸."
+  },
+  {
+    "id": "angels_3",
+    "question": "이름 * 천사 자연 현상에 대한 책임은?",
+    "options": [
+      "주 메뉴",
+      "미카일",
+      "이란",
+      "아즈라엘"
+    ],
+    "explanation": "천사 Mikail는 비와 sustenance 같이 자연적인 현상을 책임집니다."
+  },
+  {
+    "id": "quran_5",
+    "question": "\"The Heart of the 쿠란\"?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "인기 카테고리",
+      "아르-라만"
+    ],
+    "explanation": "Surah Yasin은 종종 \"The Heart of the 쿠란\"그 중요성 때문에."
+  },
+  {
+    "id": "pillars_4",
+    "question": "어느 달 동안 무슬림은 Hajjj를 수행합니까?",
+    "options": [
+      "스낵 바",
+      "인기 카테고리",
+      "카테고리",
+      "프로모션"
+    ],
+    "explanation": "Hajjj는 이슬람 달력의 12 개월 인 Dhul Hijjah의 달 동안 수행됩니다."
+  },
+  {
+    "id": "prophets_4",
+    "question": "이름 * 예언자 \"Khalilullah\"로 알려져 있습니다 (금) 알라)?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 Ibrahim (AS)는 \"Khalilullah\"또는 Friend로 알려져 있습니다. 알라·"
+  },
+  {
+    "id": "prayer_5",
+    "question": "배운 기도는 무엇입니까?",
+    "options": [
+      "와지브",
+      "스낵 바",
+      "나플",
+      "기본 정보"
+    ],
+    "explanation": "Nafl기도는 무슬림이 여분의 보상을 위해 수행 할 수있는 자발적인기도입니다."
+  },
+  {
+    "id": "ramadan_4",
+    "question": "라마다 밤에는 특별한 기도는 무엇입니까?",
+    "options": [
+      "인기 카테고리",
+      "타라위",
+      "채용 정보",
+      "아이샤"
+    ],
+    "explanation": "Tarawih기도는 Isha 후 라마다 밤에 수행 된 특별한기도입니다."
+  },
+  {
+    "id": "history_4",
+    "question": "이름은 무엇입니까? 예언자 무함마드 (PBUH) 어머니?",
+    "options": [
+      "이름 *",
+      "체류 시간",
+      "뚱 베어",
+      "아이샤"
+    ],
+    "explanation": "Amina bint Wahb는 어머니였습니다. 예언자 무함마드 (PBUH)."
+  },
+  {
+    "id": "quran_6",
+    "question": "어떤 surah가 \"의 이름으로 시작 알라, 가장 거짓, 가장 자비로운\"?",
+    "options": [
+      "모든 것을 제외하고",
+      "모든 surahs",
+      "마키 surahs",
+      "매디니 surahs"
+    ],
+    "explanation": "Surah At-Tawbah를 제외한 모든 surahs는 Bismillah로 시작합니다."
+  },
+  {
+    "id": "quran_7",
+    "question": "Bismillah로 시작하지 않는 장의 이름은 무엇입니까?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "아타우바",
+      "사이트맵"
+    ],
+    "explanation": "Surah At-Tawbah (The Repentance)는 Bismillah로 시작되지 않는 유일한 장입니다."
+  },
+  {
+    "id": "history_5",
+    "question": "이름은 무엇입니까? 예언자 무함마드 (PBUH) 아버지?",
+    "options": [
+      "아프리카",
+      "아부 타리",
+      "아바타",
+      "스낵 바"
+    ],
+    "explanation": "Abdullah ibn Abdul-Muttalib는 아버지였습니다. 예언자 무함마드 (PBUH)."
+  },
+  {
+    "id": "prophets_5",
+    "question": "이름 * 예언자 자주 묻는 질문 알라 중급없이?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 무함마드 (피부)",
+      "예언자 이브라힘 (AS)",
+      "예언자 아담 (AS)"
+    ],
+    "explanation": "예언자 Musa (AS)와 직접 대변 알라 산 Sinai에."
+  },
+  {
+    "id": "prayer_6",
+    "question": "태양 eclipse에서 수행 된기도는 무엇입니까?",
+    "options": [
+      "쿠스프",
+      "스낵 바",
+      "사이트맵",
+      "타라위"
+    ],
+    "explanation": "Salat al-Kusuf는 태양 eclipse 동안 수행 된기도입니다. Salat al-Khusuf는 달 eclipse를 위해 입니다."
+  },
+  {
+    "id": "ramadan_5",
+    "question": "라마다의 밤은 Laylat al-Qadr가 처음 공개되었습니까?",
+    "options": [
+      "21일",
+      "23일",
+      "27일",
+      "29일"
+    ],
+    "explanation": "Laylat al-Qadr는 가장 일반적으로 Ramadan의 27 야간에 될 것으로 믿고있다."
+  },
+  {
+    "id": "angels_4",
+    "question": "이름 * 천사 죽음의 시간에 영혼을 가지고?",
+    "options": [
+      "주 메뉴",
+      "미카일",
+      "이란",
+      "아즈라엘"
+    ],
+    "explanation": "천사 Azrael (Malak al-Mawt)는 죽음의 시간에 영혼을 가지고 책임집니다."
+  },
+  {
+    "id": "quran_8",
+    "question": "Surah 알-Baqarah에는 몇 개의 구절이 있습니까?",
+    "options": [
+      "200명",
+      "286명",
+      "300명",
+      "350명"
+    ],
+    "explanation": "Surah Al-Baqarah는 가장 긴 surah를 만드는 286 구절을 포함합니다."
+  },
+  {
+    "id": "pillars_5",
+    "question": "nisab 임계 값은 무엇입니까? 자카트 금에서?",
+    "options": [
+      "75 그램",
+      "85 그램",
+      "87.5 그램",
+      "100 그램"
+    ],
+    "explanation": "nisab 임계 값 자카트 금 또는 그 동등한 값의 87.5 그램입니다."
+  },
+  {
+    "id": "prophets_6",
+    "question": "이름 * 예언자 Zabur (Psalms)가 주어졌습니까?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 다우드 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 이브라힘 (AS)"
+    ],
+    "explanation": "예언자 Dawud (AS)는 Zabur (Psalms)를 받았습니다."
+  },
+  {
+    "id": "prayer_7",
+    "question": "라는 지도를 찾는 기도는 무엇입니까?",
+    "options": [
+      "Istikhara, 인도네시아",
+      "뚱 베어",
+      "인기 카테고리",
+      "채용 정보"
+    ],
+    "explanation": "Salat al-Istikhara님이 찾는 기도입니다. 알라 지도 보기"
+  },
+  {
+    "id": "ramadan_6",
+    "question": "이슬람은 무엇인가?",
+    "options": [
+      "(주)",
+      "주 메뉴",
+      "한국어",
+      "스낵 바"
+    ],
+    "explanation": "식사는 라마다가(Ramn)의 일몰에 빠릅니다."
+  },
+  {
+    "id": "history_6",
+    "question": "동굴의 이름은 무엇입니까? 예언자 무함마드 (PBUH) 첫 번째 계시를 받았습니까?",
+    "options": [
+      "히라의 동굴",
+      "Thawr의 동굴",
+      "사우르의 동굴",
+      "의 동굴"
+    ],
+    "explanation": "Hira의 동굴은 어디 예언자 무함마드 (PBUH)는 첫번째 계시를 받았습니다."
+  },
+  {
+    "id": "quran_9",
+    "question": "누가 밝혀 쿠란 으로 예언자 무함마드 (피부)?",
+    "options": [
+      "천사 주 메뉴",
+      "천사 미카일",
+      "천사 이란",
+      "자주 묻는 질문 알라"
+    ],
+    "explanation": "천사 Jibril (Gabriel)이 밝혀졌다 쿠란 으로 예언자 무함마드 (PBUH) 23 년 이상."
+  },
+  {
+    "id": "pillars_6",
+    "question": "이슬람 용어는 무엇입니까?",
+    "options": [
+      "자카트",
+      "사이트맵",
+      "살라트",
+      "뚱 베어"
+    ],
+    "explanation": "Sawm은 특히 Ramadan 중 빠른 아랍 용어입니다."
+  },
+  {
+    "id": "prophets_7",
+    "question": "이름 * 예언자 이슬람에서 \"Musa\"로 알려져 있습니까?",
+    "options": [
+      "모세관",
+      "아브라함",
+      "이름 *",
+      "노아"
+    ],
+    "explanation": "예언자 무사 (AS)는 모세의 이슬람 이름입니다."
+  },
+  {
+    "id": "prayer_8",
+    "question": "하루의 첫 번째기도는 무엇입니까?",
+    "options": [
+      "뚱 베어",
+      "사이트맵",
+      "사이트맵",
+      "스낵 바"
+    ],
+    "explanation": "Fajr는 일출하기 전에 수행 한 새벽기도입니다."
+  },
+  {
+    "id": "ramadan_7",
+    "question": "라마다는 몇 일이 지속됩니까?",
+    "options": [
+      "29 ·",
+      "30 분",
+      "31 ·",
+      "28 ·"
+    ],
+    "explanation": "라마다는 달 달력에 따라 29 또는 30 일 지속됩니다."
+  },
+  {
+    "id": "history_7",
+    "question": "어디가? 예언자 무함마드 (PBUH) 마이그레이션?",
+    "options": [
+      "스낵 바",
+      "스낵 바",
+      "한국어",
+      "카테고리"
+    ],
+    "explanation": "예언자 무함마드 (PBUH) Makkah에서 Madinah로 마이그레이션 622 CE."
+  },
+  {
+    "id": "angels_5",
+    "question": "많은 천사들이 이름에 의해 언급되는 방법 쿠란·",
+    "options": [
+      "4개",
+      "7 월",
+      "10대",
+      "12 월"
+    ],
+    "explanation": "4 천사는 이름에 의해 언급된다 쿠란: Jibril, Mikail, Israfil 및 Azrael."
+  },
+  {
+    "id": "quran_10",
+    "question": "\"Bismillah\"는 무엇을 의미합니까?",
+    "options": [
+      "Praise는 알라",
+      "이름에서 알라",
+      "알라 큰 가슴",
+      "신은 없지만 알라"
+    ],
+    "explanation": "Bismillah는 \"의 이름으로 알라, 가장 거짓, 가장 자비로운.\""
+  },
+  {
+    "id": "pillars_7",
+    "question": "라마다가르에서 빠르는 것은 누구입니까?",
+    "options": [
+      "이름 *",
+      "한국어",
+      "여행",
+      "위의 모든 것"
+    ],
+    "explanation": "어린이, 노인, 질병, 임신, 간호 어머니, 여행자는 빠르다."
+  },
+  {
+    "id": "prophets_8",
+    "question": "이름 * 예언자 동물과 대화할 수 있습니까?",
+    "options": [
+      "예언자 스릴만 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 Sulaiman (AS)는 동물과 이해하고 말하는 능력을 주었다."
+  },
+  {
+    "id": "prayer_9",
+    "question": "교회는 무엇인가?",
+    "options": [
+      "주 메뉴",
+      "채용 정보",
+      "인기 카테고리",
+      "나플"
+    ],
+    "explanation": "Jama'ah기도는 Imam에 의해 주도 교회입니다."
+  },
+  {
+    "id": "ramadan_8",
+    "question": "이슬람은 무엇인가?",
+    "options": [
+      "(주)",
+      "주 메뉴",
+      "주 메뉴",
+      "저녁 식사"
+    ],
+    "explanation": "Suhoor는 라마다 패스트 중 새벽 전에 먹는 식사입니다."
+  },
+  {
+    "id": "history_8",
+    "question": "이슬람의 첫 번째 전투는 무엇입니까?",
+    "options": [
+      "배의 전투",
+      "핵의 전투",
+      "Khaybar의 전투",
+      "Tabuk의 전투"
+    ],
+    "explanation": "배의 전투는 이슬람에서 첫 번째 주요 전투, 624 CE에서 싸웠다."
+  },
+  {
+    "id": "angels_6",
+    "question": "이름 * 천사 Human deeds를 기록합니까?",
+    "options": [
+      "Kiraman 키빈",
+      "주 메뉴",
+      "미카일",
+      "이란"
+    ],
+    "explanation": "Kiraman Katibin (Honorable Scribes)는 인간적인 deeds를 기록하는 천사입니다."
+  },
+  {
+    "id": "quran_11",
+    "question": "어떤 surah 라고 “의 어머니의 쿠란\"?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "사이트맵",
+      "사이트맵"
+    ],
+    "explanation": "Surah 알-Fatiha는 \"Umm al-라고합니다.쿠란\"(어머니) 쿠란)."
+  },
+  {
+    "id": "pillars_8",
+    "question": "놓은 빠른 보상은 무엇입니까?",
+    "options": [
+      "한국어",
+      "스낵 바",
+      "자카트",
+      "스낵 바"
+    ],
+    "explanation": "Fidyah는 놓인 빠름을 위한 보상, 보통 빈약한 사람을 먹이."
+  },
+  {
+    "id": "prophets_9",
+    "question": "이름 * 예언자 가장 많이 언급 쿠란·",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 무함마드 (피부)",
+      "예언자 이사 (AS)"
+    ],
+    "explanation": "예언자 Musa (AS)는 대부분 자주 언급 쿠란·"
+  },
+  {
+    "id": "prayer_10",
+    "question": "비의기도는 무엇입니까?",
+    "options": [
+      "사이트맵",
+      "쿠스프",
+      "스낵 바",
+      "Istikhara, 인도네시아"
+    ],
+    "explanation": "Salat al-Istisqa 가뭄 동안 비를위한기도입니다."
+  },
+  {
+    "id": "ramadan_9",
+    "question": "날짜로 빠른 끊는 이슬람 용어는 무엇입니까?",
+    "options": [
+      "(주)",
+      "주 메뉴",
+      "팟캐스트",
+      "뚱 베어"
+    ],
+    "explanation": "Iftar는 일년과 물로 빠르고, 전통적으로 끊는 행위입니다."
+  },
+  {
+    "id": "history_9",
+    "question": "올해는 예언자 무함마드 (PBUH)는 멀리 통과?",
+    "options": [
+      "622의 세륨",
+      "630의 세륨",
+      "632 세륨",
+      "634의 세륨"
+    ],
+    "explanation": "예언자 무함마드 (PBUH)는 Madinah에 있는 632 세륨에서 멀리 통과했습니다."
+  },
+  {
+    "id": "angels_7",
+    "question": "이름 * 천사 무덤의 영혼?",
+    "options": [
+      "Munkar와 나키르",
+      "Jibril 과 Mikail",
+      "Israfil와 Azrael",
+      "Ridwan과 Malik"
+    ],
+    "explanation": "Munkar와 Nakir는 무덤에서 영혼을 질문하는 천사입니다."
+  },
+  {
+    "id": "hadith_1",
+    "question": "어떤 용어는 예언자 무함마드 이름 *",
+    "options": [
+      "하디스",
+      "스낵 바",
+      "쿠란",
+      "팟캐스트"
+    ],
+    "explanation": "하디스 기록된 말과 행동 예언자 무함마드 (PBUH)."
+  },
+  {
+    "id": "hadith_2",
+    "question": "누가 가장 정통한 하디스 수집?",
+    "options": [
+      "Imam 부카리",
+      "이슬람",
+      "임아 Tirmidhi",
+      "Imam 아부 Dawud"
+    ],
+    "explanation": "Imam Bukhari는 Sahih al-Bukhari를 컴파일했으며 가장 확실한 것으로 간주됩니다. 하디스 회사 소개"
+  },
+  {
+    "id": "hadith_3",
+    "question": "무엇을 의미합니까? 하디스 \"Actions는 의도에 의해 판단된다\"고?",
+    "options": [
+      "의도의 중요성",
+      "행동의 가치",
+      "기도의 필요",
+      "믿음의 의미"
+    ],
+    "explanation": "이 유명한 하디스 행동 뒤에 의도가 그들의 가치를 결정한다는 것을 강조합니다."
+  },
+  {
+    "id": "hadith_4",
+    "question": "몇 가지 인증 하디스 컬렉션이 있습니까?",
+    "options": [
+      "4개",
+      "6개",
+      "8개",
+      "10대"
+    ],
+    "explanation": "6개의 정통이 있습니다 하디스 \"Sihah Sittah\"로 알려진 컬렉션."
+  },
+  {
+    "id": "hadith_5",
+    "question": "narrators의 체인은 무엇입니까? 하디스 이름 *",
+    "options": [
+      "인기 있는",
+      "로그아웃",
+      "샌드",
+      "스낵 바"
+    ],
+    "explanation": "Isnad는 narrators의 체인입니다. 하디스·"
+  },
+  {
+    "id": "islamic_terms_1",
+    "question": "이슬람은 무엇인가?",
+    "options": [
+      "더 보기 알라",
+      "이름 *",
+      "이름 *",
+      "빠른 속도"
+    ],
+    "explanation": "Taqwa는 하나님 의식 또는 두려움을 의미합니다. 알라, 의로운 행동에 지도."
+  },
+  {
+    "id": "islamic_terms_2",
+    "question": "\"Insha\"의 의미는 무엇입니까?알라\"?",
+    "options": [
+      "이름 * 알라 뚱 베어",
+      "이름 * 알라",
+      "알라 큰 가슴",
+      "신은 없지만 알라"
+    ],
+    "explanation": "아샤 알라 의미 \"If 알라 \"God willing\"을 뜻합니다."
+  },
+  {
+    "id": "quran_12",
+    "question": "\"The Exordium\"로 알려진 어떤 surah?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "알-Ikhlas",
+      "사이트맵"
+    ],
+    "explanation": "Surah Al-Fatiha는 또한 “The Exordium” 또는 “The 오프닝”로 알려져 있습니다."
+  },
+  {
+    "id": "quran_13",
+    "question": "Surah Al-Fatiha는 몇 개의 구절이 있습니까?",
+    "options": [
+      "55,000원",
+      "6개",
+      "7 월",
+      "8개"
+    ],
+    "explanation": "Surah 알-Fatiha는 7 개의 구절을 포함하고 모든기도에 회고됩니다."
+  },
+  {
+    "id": "quran_14",
+    "question": "어떤 surah는 \"여성\"이라고 불립니다?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "사이트맵",
+      "알 마이다"
+    ],
+    "explanation": "Surah An-Nisa는 \"여성\"을 의미하며 여성의 권리와 가족 법률을 논의합니다."
+  },
+  {
+    "id": "prophets_10",
+    "question": "이름 * 예언자 고래에 의해 삼키셨습니까?",
+    "options": [
+      "예언자 유니우스 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 누 (AS)",
+      "예언자 이브라힘 (AS)"
+    ],
+    "explanation": "예언자 Yunus (AS)는 그의 사람들로부터 도망 한 후 고래에 의해 삼키었습니다."
+  },
+  {
+    "id": "prophets_11",
+    "question": "이름 * 예언자 바람을 제어 할 수 있습니까?",
+    "options": [
+      "예언자 스릴만 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 Sulaiman (AS)는 바람, 동물, 그리고 jinn에 통제되었습니다."
+  },
+  {
+    "id": "prophets_12",
+    "question": "이름 * 예언자 바다를 분할?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 무사 (AS)는 Pharaoh에서 탈출하기 위해 붉은 바다를 분할."
+  },
+  {
+    "id": "prophets_13",
+    "question": "이름 * 예언자 아버지없이 태어났습니까?",
+    "options": [
+      "예언자 이사 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 아담 (AS)"
+    ],
+    "explanation": "예언자 Isa (AS)는 아버지없이 기적적으로 태어났습니다."
+  },
+  {
+    "id": "prayer_11",
+    "question": "일출 전에기도는 무엇입니까?",
+    "options": [
+      "뚱 베어",
+      "사이트맵",
+      "사이트맵",
+      "스낵 바"
+    ],
+    "explanation": "Fajr기도는 일출하기 전에 수행되고 일의 첫 번째기도입니다."
+  },
+  {
+    "id": "prayer_12",
+    "question": "늦은 밤기도라고하는 것은 무엇입니까?",
+    "options": [
+      "인기 카테고리",
+      "채용 정보",
+      "아이샤",
+      "타라위"
+    ],
+    "explanation": "Tahajjud는 Isha 후 수행 한 자 늦은 밤기도입니다."
+  },
+  {
+    "id": "prayer_13",
+    "question": "얼마나 많은 토끼가 Fajr기도에 있습니까?",
+    "options": [
+      "2개",
+      "3개",
+      "4개",
+      "6개"
+    ],
+    "explanation": "Fajr기도는 2 개의 토끼 (기도 단위)로 구성됩니다."
+  },
+  {
+    "id": "prayer_14",
+    "question": "금요일 의회기도는 무엇입니까?",
+    "options": [
+      "주무아",
+      "지원하다",
+      "타라위",
+      "채용 정보"
+    ],
+    "explanation": "Jumu'ah기도는 Dhuhr를 대체하는 금요일 회중기도입니다."
+  },
+  {
+    "id": "ramadan_10",
+    "question": "라마다가 칭한 후 축하는 무엇입니까?",
+    "options": [
+      "에이드 알-Fitr",
+      "에이드 알-Adha",
+      "Laylat 알-쿼드",
+      "스낵 바"
+    ],
+    "explanation": "Eid al-Fitr는 라마다의 끝을 표시하는 축제입니다."
+  },
+  {
+    "id": "ramadan_11",
+    "question": "Eid가 호출되기 전에 밤은 무엇입니까?",
+    "options": [
+      "Laylat 알-제이사",
+      "Laylat 알-쿼드",
+      "Laylat 알-바라",
+      "카테고리"
+    ],
+    "explanation": "Laylat al-Jaizah (Night of Rewards)는 Eid al-Fitr의 밤입니다."
+  },
+  {
+    "id": "ramadan_12",
+    "question": "월요일과 목요일에 배운 것은 무엇입니까?",
+    "options": [
+      "Sunnah 빠른",
+      "Wajib 고속",
+      "Nafl 빠는",
+      "Mustahabb 빠는"
+    ],
+    "explanation": "Nafl fasting는 월요일과 목요일에 자발적인 빠릅니다."
+  },
+  {
+    "id": "history_10",
+    "question": "후 첫 번째 칼이었다 예언자 무함마드 (피부)?",
+    "options": [
+      "아부 바크 (RA)",
+      "우마르 (RA)",
+      "우즈만 (RA)",
+      "알리 (RA)"
+    ],
+    "explanation": "Abu Bakr (RA)는 첫 번째 칼리프와 가장 가까운 동반자였습니다. 예언자 무함마드 (PBUH)."
+  },
+  {
+    "id": "history_11",
+    "question": "\"Al-Faruq\"로 알려진 것은 무엇입니까?",
+    "options": [
+      "우마르 (RA)",
+      "아부 바크 (RA)",
+      "우즈만 (RA)",
+      "알리 (RA)"
+    ],
+    "explanation": "Umar (RA)는 \"Al-Faruq\"라는 의미로 알려져있다. \" 진실과 거짓 사이에 구별하는 것\"."
+  },
+  {
+    "id": "history_12",
+    "question": "어떤 Caliph 컴파일 쿠란 책으로?",
+    "options": [
+      "우즈만 (RA)",
+      "아부 바크 (RA)",
+      "우마르 (RA)",
+      "알리 (RA)"
+    ],
+    "explanation": "Uthman (RA) 표준화 및 컴파일 쿠란 캘리포니아의 한 책으로"
+  },
+  {
+    "id": "history_13",
+    "question": "이름은 무엇입니까? 예언자 무함마드 (PBUH) 할아버지?",
+    "options": [
+      "Abdul의 Muttalib",
+      "아부 타리",
+      "아바타",
+      "스낵 바"
+    ],
+    "explanation": "Abdul Muttalib는 할아버지였습니다. 예언자 무함마드 (PBUH) 그를 모은."
+  },
+  {
+    "id": "angels_8",
+    "question": "이름 * 천사 천국의 문을 감시?",
+    "options": [
+      "체류 시간",
+      "스낵 바",
+      "주 메뉴",
+      "미카일"
+    ],
+    "explanation": "천사 Ridwan은 천국의 문의 보호자입니다."
+  },
+  {
+    "id": "angels_9",
+    "question": "이름 * 천사 지옥의 문을 감시?",
+    "options": [
+      "스낵 바",
+      "체류 시간",
+      "주 메뉴",
+      "미카일"
+    ],
+    "explanation": "천사 Malik은 지옥의 문의 보호자입니다."
+  },
+  {
+    "id": "angels_10",
+    "question": "얼마나 많은 천사가 수행 알라 이름 *",
+    "options": [
+      "4개",
+      "6개",
+      "8개",
+      "12 월"
+    ],
+    "explanation": "4개의 천사는 나릅니다 알라 목장의 날에."
+  },
+  {
+    "id": "fiqh_1",
+    "question": "이슬람 법학은 무엇인가?",
+    "options": [
+      "팟캐스트",
+      "샤리아",
+      "뚱 베어",
+      "하디스"
+    ],
+    "explanation": "Fiqh 이슬람 법학 또는 이슬람법에 대한 이해."
+  },
+  {
+    "id": "fiqh_2",
+    "question": "이슬람법은 무엇인가?",
+    "options": [
+      "샤리아",
+      "팟캐스트",
+      "뚱 베어",
+      "하디스"
+    ],
+    "explanation": "Sharia는 신성한 이슬람법입니다. 쿠란 그리고 Sunnah."
+  },
+  {
+    "id": "fiqh_3",
+    "question": "이슬람 법의 다섯 학교는 무엇입니까?",
+    "options": [
+      "스낵 바",
+      "스낵 바",
+      "하디스",
+      "뚱 베어"
+    ],
+    "explanation": "다섯 Madhhabs는 Hanafi, Maliki, Shafi'i, Hanbali, Jafari입니다."
+  },
+  {
+    "id": "fiqh_4",
+    "question": "이슬람법에 대한 용어는 무엇입니까?",
+    "options": [
+      "뚱 베어",
+      "허km",
+      "Ijtihad는",
+      "카테고리"
+    ],
+    "explanation": "Fatwa는 자격을 갖춘 이슬람 학자가 발행 한 법적 의견입니다."
+  },
+  {
+    "id": "calendar_1",
+    "question": "몇 달은 이슬람 달력에 있습니까?",
+    "options": [
+      "12 월",
+      "10대",
+      "11 월",
+      "10대"
+    ],
+    "explanation": "이슬람 달력은 12 개월, 그레고리 달력과 유사."
+  },
+  {
+    "id": "calendar_2",
+    "question": "어떤 달은 라마다 후 온다?",
+    "options": [
+      "인기 카테고리",
+      "카테고리",
+      "프로모션",
+      "인기 카테고리"
+    ],
+    "explanation": "Shawwal은 10 개월이며 Ramadan 이후에 즉시 제공됩니다."
+  },
+  {
+    "id": "calendar_3",
+    "question": "이슬람 달력의 첫 달은 무엇입니까?",
+    "options": [
+      "프로모션",
+      "인기 카테고리",
+      "스낵 바",
+      "카테고리"
+    ],
+    "explanation": "Muharram은 이슬람 달력의 첫 달입니다."
+  },
+  {
+    "id": "calendar_4",
+    "question": "어떤 이슬람 달은 \"Hajjj 월\"로 알려져 있습니까?",
+    "options": [
+      "카테고리",
+      "스낵 바",
+      "프로모션",
+      "인기 카테고리"
+    ],
+    "explanation": "Dhul Hijjah는 Hajj가 수행 할 때 12 개월입니다."
+  },
+  {
+    "id": "ethics_1",
+    "question": "이슬람 용어는 무엇입니까?",
+    "options": [
+      "스낵 바",
+      "자카트",
+      "사이트맵",
+      "하라"
+    ],
+    "explanation": "Sadaqah는 자발적인 자선이며, 자카트 의무 자선입니다."
+  },
+  {
+    "id": "ethics_2",
+    "question": "\"할랄\"은 무엇을 의미합니까?",
+    "options": [
+      "기타 제품",
+      "뚱 베어",
+      "관련 링크",
+      "(주)"
+    ],
+    "explanation": "할랄은 이슬람에서 허용하거나 허용한다."
+  },
+  {
+    "id": "ethics_3",
+    "question": "\"Haram\"는 무엇을 의미합니까?",
+    "options": [
+      "뚱 베어",
+      "기타 제품",
+      "관련 링크",
+      "(주)"
+    ],
+    "explanation": "Haram은 이슬람을 금지하거나 금지합니다."
+  },
+  {
+    "id": "ethics_4",
+    "question": "모세관을위한 이슬람 용어는 무엇입니까?",
+    "options": [
+      "하야시",
+      "스낵 바",
+      "아이산",
+      "뚱 베어"
+    ],
+    "explanation": "Haya는 모종과 수줍기의 이슬람 개념입니다."
+  },
+  {
+    "id": "quran_15",
+    "question": "예술은 무엇인가? 쿠란 recitation 호출?",
+    "options": [
+      "뚱 베어",
+      "뚱 베어",
+      "하디스",
+      "팟캐스트"
+    ],
+    "explanation": "Tajweed는 적절 한 발음 및 recitation의 쿠란·"
+  },
+  {
+    "id": "quran_16",
+    "question": "이란? 쿠란 해석은?",
+    "options": [
+      "뚱 베어",
+      "뚱 베어",
+      "하디스",
+      "팟캐스트"
+    ],
+    "explanation": "Tafsir는 공증 또는 해석입니다. 쿠란·"
+  },
+  {
+    "id": "quran_17",
+    "question": "어떤 surah는 과일 후에 지명됩니까?",
+    "options": [
+      "사이트맵",
+      "알 바카라",
+      "사이트맵",
+      "언어: 한국어"
+    ],
+    "explanation": "Surah At-Tin은 fig 과일 후에 명명됩니다."
+  },
+  {
+    "id": "quran_18",
+    "question": "어떤 surah는 곤충 후에 지명됩니까?",
+    "options": [
+      "사이트맵",
+      "언어: 한국어",
+      "사이트맵",
+      "알 바카라"
+    ],
+    "explanation": "Surah An-Naml는 ant 후에 명명됩니다."
+  },
+  {
+    "id": "prophets_14",
+    "question": "이름 * 예언자 ark를 내장?",
+    "options": [
+      "예언자 누 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 이사 (AS)"
+    ],
+    "explanation": "예언자 Nuh (AS)는 큰 홍수를 생존하기 위해 ark를 내장."
+  },
+  {
+    "id": "prophets_15",
+    "question": "이름 * 예언자 불에 던졌다?",
+    "options": [
+      "예언자 이브라힘 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이사 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 Ibrahim (AS)는 불로 던져졌지만 알라 그를 저장."
+  },
+  {
+    "id": "prophets_16",
+    "question": "이름 * 예언자 블라인드를 치유 할 수 있습니까?",
+    "options": [
+      "예언자 이사 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 누 (AS)"
+    ],
+    "explanation": "예언자 Isa (AS)는 블라인드를 치유하는 miracles를 받았다."
+  },
+  {
+    "id": "places_1",
+    "question": "Makkah라는 검은 큐브는 무엇입니까?",
+    "options": [
+      "카바",
+      "Masjid 알 하람",
+      "Masjid 알-나바위",
+      "바위의 돔"
+    ],
+    "explanation": "Kaaba는기도 동안 무슬림이 얼굴을 숭배하는 Makkah의 검은 관형 건물입니다."
+  },
+  {
+    "id": "places_2",
+    "question": "이란? 예언자 사원 Madinah 호출?",
+    "options": [
+      "Masjid 알-나바위",
+      "Masjid 알 하람",
+      "마스지드 알-Aqsa",
+      "바위의 돔"
+    ],
+    "explanation": "Masjid 알-나바위는 예언자 사원 에 madinah."
+  },
+  {
+    "id": "places_3",
+    "question": "이란? 사원 예루살렘에서?",
+    "options": [
+      "마스지드 알-Aqsa",
+      "Masjid 알 하람",
+      "Masjid 알-나바위",
+      "바위의 돔"
+    ],
+    "explanation": "Masjid al-aqsa 이다 그만큼 holy 사원 예루살렘"
+  },
+  {
+    "id": "names_1",
+    "question": "\"Abdul\"는 아랍어 이름에서 무엇을 의미합니까?",
+    "options": [
+      "서비스",
+      "아들의",
+      "아버지의",
+      "이름 *"
+    ],
+    "explanation": "Abdul은 \"servant of\"를 의미하며 Abdul Rahman (Servant of the Merciful)와 같은 이름으로 사용됩니다."
+  },
+  {
+    "id": "names_2",
+    "question": "\"Ibn\"은 아랍어 이름에서 무엇을 의미합니까?",
+    "options": [
+      "아들의",
+      "아버지의",
+      "서비스",
+      "이름 *"
+    ],
+    "explanation": "Ibn은 아랍 naming 대회에서 \"son of\"을 의미합니다."
+  },
+  {
+    "id": "beliefs_1",
+    "question": "신성한 운명의 믿음은 무엇인가?",
+    "options": [
+      "사이트맵",
+      "팟캐스트",
+      "스낵 바",
+      "카테고리"
+    ],
+    "explanation": "Qadar는 신성한 운명과 선지의 이슬람 신념입니다."
+  },
+  {
+    "id": "beliefs_2",
+    "question": "한 하나님에 대한 믿음은 무엇입니까?",
+    "options": [
+      "카테고리",
+      "주 메뉴",
+      "쿠프",
+      "아이만"
+    ],
+    "explanation": "Tawhid는 이슬람의 기본 믿음입니다. 알라·"
+  },
+  {
+    "id": "beliefs_3",
+    "question": "Tawhid의 반대는 무엇입니까?",
+    "options": [
+      "주 메뉴",
+      "아이만",
+      "한국어",
+      "아이산"
+    ],
+    "explanation": "Shirk는 협력 파트너의 죄입니다. 알라, Tawhid의 반대."
+  },
+  {
+    "id": "worship_1",
+    "question": "기도 전에 의식은 무엇입니까?",
+    "options": [
+      "우두머리",
+      "사이트맵",
+      "사이트맵",
+      "주 메뉴"
+    ],
+    "explanation": "Wudu는 기도의 앞에 실행된 ablution 또는 의식 세척입니다."
+  },
+  {
+    "id": "worship_2",
+    "question": "몸이 씻는 것은 무엇입니까?",
+    "options": [
+      "사이트맵",
+      "우두머리",
+      "사이트맵",
+      "주 메뉴"
+    ],
+    "explanation": "Ghusl은 불순의 특정 상태 후에 요구되는 가득 차있는 몸 세척입니다."
+  },
+  {
+    "id": "worship_3",
+    "question": "건조한 ablution는 칭합니까?",
+    "options": [
+      "사이트맵",
+      "우두머리",
+      "사이트맵",
+      "주 메뉴"
+    ],
+    "explanation": "Tayammum은 물이 사용할 수 없을 때 수행 된 건조 ablution입니다."
+  },
+  {
+    "id": "aqeedah_1",
+    "question": "\"Aqeedah\"의 의미는 무엇입니까?",
+    "options": [
+      "이름 *",
+      "크리드 또는 믿음",
+      "이름 *",
+      "빠른 속도"
+    ],
+    "explanation": "Aqeedah는 이슬람 크리드를 나타냅니다. - 모든 무슬림이 보유하는 핵심 믿음."
+  },
+  {
+    "id": "aqeedah_2",
+    "question": "몇 가지 이름 알라 (Asma ul-Husna)는 알려져 있습니까?",
+    "options": [
+      "88,800 원",
+      "100명",
+      "100명",
+      "77,800 원"
+    ],
+    "explanation": "알라 99 아름다운 이름 (Asma ul-Husna)가 있습니다. 쿠란 그리고 하디스·"
+  },
+  {
+    "id": "aqeedah_3",
+    "question": "이슬람에서 가장 큰 죄는 무엇인가? 쿠란·",
+    "options": [
+      "한국어",
+      "주 메뉴",
+      "제품 정보",
+      "뚱 베어"
+    ],
+    "explanation": "Shirk (관계 파트너와 알라)는 가장 큰 죄입니다. 알라 shirk를 제외하고 모든 죄를 용서하십시오."
+  },
+  {
+    "id": "aqeedah_4",
+    "question": "Ihsan은 무엇입니까?",
+    "options": [
+      "빠른 속도",
+      "당신이 본 것처럼 예배 알라",
+      "회사 소개",
+      "지원하다 쿠란"
+    ],
+    "explanation": "Ihsan 의미 알라 너희는 그분을 볼 수 없나니 그분을 볼 수 없노라"
+  },
+  {
+    "id": "aqeedah_5",
+    "question": "이슬람에 대한 첫 번째 의무는 무엇입니까?",
+    "options": [
+      "이름 *",
+      "빠른 속도",
+      "샤하다",
+      "뚱 베어"
+    ],
+    "explanation": "첫 번째 의무는 Shahada - 신이 아니었지만 테스트 알라 그리고 무함마드 그의 메신저입니다."
+  },
+  {
+    "id": "aqeedah_6",
+    "question": "이슬람의 6개의 기사는 무엇입니까?",
+    "options": [
+      "5개의 기둥",
+      "6 기사",
+      "7 기사",
+      "4 기사"
+    ],
+    "explanation": "6개의 기사는: 신념 알라, 그의 천사, 그의 책, 그의 메신저, 의 주님의 날, 신성한 신자."
+  },
+  {
+    "id": "aqeedah_7",
+    "question": "\"Ar-Rahman\"은 무엇을 의미합니까?",
+    "options": [
+      "전체보기",
+      "가장 큰",
+      "모든 힘",
+      "더 보기"
+    ],
+    "explanation": "Ar-Rahman은 \"The Most Gracious\"를 의미합니다. 알라 가장 빈번한 속성 쿠란·"
+  },
+  {
+    "id": "aqeedah_8",
+    "question": "이 중 하나는 이름 중 하나입니다 알라·",
+    "options": [
+      "알-하프즈",
+      "사이트맵",
+      "Al-Mutakabbir, 이탈리아",
+      "알-라후"
+    ],
+    "explanation": "Al-Mutakabbir (The Supreme/The Majestic)의 이름은 알라. 모든 4는 실제로 유효한 이름입니다 — 이 질문은 더 깊은 지식을 시험합니다."
+  },
+  {
+    "id": "seerah_1",
+    "question": "올해는 예언자 무함마드 (PBUH) 가?",
+    "options": [
+      "570 세륨",
+      "571 세륨",
+      "572의 세륨",
+      "569의 세륨"
+    ],
+    "explanation": "더 보기 예언자 코끼리의 해에서 태어난, Makkah의 약 570 CE."
+  },
+  {
+    "id": "seerah_2",
+    "question": "직업은 무엇인가? 예언자 무함마드 (PBUH) prophethood 전에?",
+    "options": [
+      "회사 소개",
+      "셰퍼드와 상인",
+      "카펜터",
+      "블랙 smith"
+    ],
+    "explanation": "더 보기 예언자 마카와 시리아 사이의 상인 거래로 그의 젊음과 나중에에 깎아 작업."
+  },
+  {
+    "id": "seerah_3",
+    "question": "몇 년 전 예언자 무함마드 (PBUH) 그는 첫 번째 계시를 받았을 때?",
+    "options": [
+      "30 분",
+      "355,000원",
+      "40명",
+      "45 분"
+    ],
+    "explanation": "더 보기 예언자 40 세 때 천사 Jibril 처음으로 came 에 그를 에 the cave 의 Hira."
+  },
+  {
+    "id": "seerah_4",
+    "question": "몇 년 동안 예언자 Makkah에서 이슬람에 전화?",
+    "options": [
+      "10 년",
+      "13 년",
+      "15 년",
+      "20 년"
+    ],
+    "explanation": "더 보기 예언자 Madinah로 마이그레이션하기 전에 Makkah에서 설교 13 년을 보냈습니다."
+  },
+  {
+    "id": "seerah_5",
+    "question": "이슬람을 수락하는 최초의 남성은 누구입니까?",
+    "options": [
+      "Umar ibn 알 Khattab (RA)",
+      "아부 바크 (RA)",
+      "알리 ibn Abi Talib (RA)",
+      "하마자 (RA)"
+    ],
+    "explanation": "Ali ibn Abi Talib (RA)는 10 세에서 이슬람을 수락하는 최초의 남성이었습니다."
+  },
+  {
+    "id": "seerah_6",
+    "question": "이슬람의 첫 번째 마이그레이션의 이름은 무엇입니까?",
+    "options": [
+      "Madinah에 대한 마이그레이션",
+      "Abyssinia로 마이그레이션",
+      "Ta'if의 마이그레이션",
+      "시리아의 마이그레이션"
+    ],
+    "explanation": "첫 번째 마이그레이션 (Hijra)는 Abysssinia (Ethiopia)에게 기독교 왕 Negus가 보호 한 것입니다."
+  },
+  {
+    "id": "seerah_7",
+    "question": "Badr의 전투는 어떤 해가 일어났습니까?",
+    "options": [
+      "622의 세륨",
+      "624의 세륨",
+      "625의 세륨",
+      "630의 세륨"
+    ],
+    "explanation": "배의 전투는 2 AH (624 CE), 이슬람의 첫 번째 주요 전투에서 일어났다."
+  },
+  {
+    "id": "seerah_8",
+    "question": "무슬림과 628 CE에서 Quraysh 사이에 어떤 조약이 서명되었습니까?",
+    "options": [
+      "Hudaibiya의 치료",
+      "Aqaba 소개",
+      "Ridwan 소개",
+      "Madinah의 헌법"
+    ],
+    "explanation": "Hudaibiya의 조약은 이슬람과 Quraysh 사이의 10 년 평화 협정이었다."
+  },
+  {
+    "id": "seerah_9",
+    "question": "그 전투는 예언자 (PBUH) 부상?",
+    "options": [
+      "뚱 베어",
+      "뚱 베어",
+      "칸다크",
+      "스낵 바"
+    ],
+    "explanation": "우주의 전투에서, 예언자 돌이 그의 얼굴과 그의 치아가 깨진 때 부상했다."
+  },
+  {
+    "id": "seerah_10",
+    "question": "반송 세몬은 무엇입니까?",
+    "options": [
+      "Khutbat 알 와다",
+      "Khutbat 알-Jumu'ah",
+      "산의 설교",
+      "최종 주소"
+    ],
+    "explanation": "갓몬(Khutbat al-Wada)가 전달되었습니다. 예언자 그의 마지막 Hajjj 632 CE에서."
+  },
+  {
+    "id": "sahabah_1",
+    "question": "누가 \"As-Siddiq\"로 알려져 있었습니까?",
+    "options": [
+      "우마르 (RA)",
+      "아부 바크 (RA)",
+      "우즈만 (RA)",
+      "알리 (RA)"
+    ],
+    "explanation": "Abu Bakr (RA)은 \"As-Siddiq\"라는 제목을 주었다. 그는 Hesitation없이 Isra와 Miraj를 확인했습니다."
+  },
+  {
+    "id": "sahabah_2",
+    "question": "누가 이슬람의 두 번째 칼이었다?",
+    "options": [
+      "아부 바크 (RA)",
+      "Umar ibn 알 Khattab (RA)",
+      "우먼 ibn Affan (RA)",
+      "알리 ibn Abi Talib (RA)"
+    ],
+    "explanation": "Umar ibn al-Khattab (RA)는 634에서 644 세륨에 돌리는 두번째 칼이었습니다."
+  },
+  {
+    "id": "sahabah_3",
+    "question": "누가 컴파일 쿠란 단일 책으로?",
+    "options": [
+      "아부 바크 (RA)",
+      "우마르 (RA)",
+      "우즈만 (RA)",
+      "알리 (RA)"
+    ],
+    "explanation": "Uthman ibn Affan (RA)는 Quranic 텍스트를 표준화하고 공식 mushaf를 컴파일했습니다."
+  },
+  {
+    "id": "sahabah_4",
+    "question": "이슬람을 받아들이는 첫 아이는 누구입니까?",
+    "options": [
+      "Hasan ibn 알리",
+      "알리 ibn Abi Talib",
+      "Abdullah ibn 우마르",
+      "Anas ibn 말릭"
+    ],
+    "explanation": "Ali ibn Abi Talib (RA)는 10 세의 나이에 이슬람을 수락하는 최초의 아이였습니다."
+  },
+  {
+    "id": "sahabah_5",
+    "question": "누가 \"The Sword of 알라\"?",
+    "options": [
+      "하마자 (RA)",
+      "칼리 ibn al-walid (ra)",
+      "사드 ibn Abi Waqas (RA)",
+      "아부 Ubaidah (RA)"
+    ],
+    "explanation": "Khalid ibn al-Walid (RA)는 제목 \"Saifullah\"(스카프 오브 알라) 에 의해 예언자·"
+  },
+  {
+    "id": "sahabah_6",
+    "question": "이슬람을 수락하는 최초의 여성은 누구입니까?",
+    "options": [
+      "아이샤 (RA)",
+      "카디하 (RA)",
+      "살구 (RA)",
+      "스미야 (RA)"
+    ],
+    "explanation": "Khadijah bint Khuwaylid (RA)는 이슬람, 남성과 여성 모두 허용하는 최초의 사람이었습니다."
+  },
+  {
+    "id": "sahabah_7",
+    "question": "이슬람의 첫 마티는 누구입니까?",
+    "options": [
+      "빌알 (RA)",
+      "스미야 (RA)",
+      "야수 (RA)",
+      "카디하 (RA)"
+    ],
+    "explanation": "Sumayyah bint Khayyat (RA)는 이슬람의 첫 번째 마티였다, 그녀의 믿음에 대한 Abu Jahl에 의해 살았다."
+  },
+  {
+    "id": "sahabah_8",
+    "question": "얼마나 많은 사람들이 Abyssinia로 마이그레이션 된 그룹에 있었습니까?",
+    "options": [
+      "11 남성과 4 여성",
+      "15 남자와 5 여자",
+      "12 남자와 4 여자",
+      "10 남자와 6 여자"
+    ],
+    "explanation": "Abyssinia의 첫 번째 마이그레이션은 Jafar ibn Abi Talib (RA)가 이끄는 11 남성과 4 여성으로 구성됩니다."
+  },
+  {
+    "id": "tafsir_1",
+    "question": "\"Tafsir\"는 말 그대로 무엇을 의미합니까?",
+    "options": [
+      "읽기",
+      "설명 또는 해석",
+      "기억하기",
+      "관련 기사"
+    ],
+    "explanation": "Tafsir 말 그대로 설명 또는 해석, Quranic exegesis 참조."
+  },
+  {
+    "id": "tafsir_2",
+    "question": "가장 유명한 Tafsir는 무엇입니까? 쿠란·",
+    "options": [
+      "티퍼 알-Jalalayn",
+      "카테고리",
+      "Tafsir 알 타바리",
+      "티퍼 알-Qurtubi"
+    ],
+    "explanation": "Tafsir Ibn Kathir는 가장 널리 이용되고 존중된 Quranic 주석 중 하나입니다."
+  },
+  {
+    "id": "tafsir_3",
+    "question": "Makki와 Madani surahs는 다음과 같이 분류됩니까?",
+    "options": [
+      "surah의 길이",
+      "재발의 시간과 장소",
+      "구절의 수",
+      "surah의 테마"
+    ],
+    "explanation": "Makki surahs는 Makkah의 Hijra 전에 밝혀졌으며 Madinah에서 Madani surahs는 밝혀졌습니다."
+  },
+  {
+    "id": "tafsir_4",
+    "question": "\"Surah\"의 리터 의미는 무엇입니까?",
+    "options": [
+      "이름 *",
+      "순위 또는 높이",
+      "한국어",
+      "제품정보"
+    ],
+    "explanation": "Surah는 말 그대로 \"랭크\"또는 \"해발\" 아랍어, 각 장의 높은 상태를 참조."
+  },
+  {
+    "id": "tafsir_5",
+    "question": "\"Muhkam\"은 무엇을 의미합니까?",
+    "options": [
+      "맑고 유쾌한 구절",
+      "복종된 구절",
+      "Metaphorical 구절",
+      "짧은 구절"
+    ],
+    "explanation": "Muhkam verses는 이슬람 법과 믿음의 기초를 형성하는 명확하고 비명적입니다."
+  },
+  {
+    "id": "tafsir_6",
+    "question": "누가 첫 번째 Mufassir (commentator)의 쿠란·",
+    "options": [
+      "Ibn 아바스 (RA)",
+      "알리 ibn Abi Talib (RA)",
+      "Abdullah ibn 마스 (RA)",
+      "더 보기 예언자 무함마드 (피부)"
+    ],
+    "explanation": "첫 번째와 1 차 Mufassir이었다 예언자 무함마드 (PBUH) 자신, 그가 설명 한대로 쿠란 그의 동반자."
+  },
+  {
+    "id": "fiqh_1",
+    "question": "\"Fiqh\"는 말 그대로 무엇을 의미합니까?",
+    "options": [
+      "제품정보",
+      "제품정보",
+      "(주)",
+      "한국어"
+    ],
+    "explanation": "Fiqh는 \"understanding\"을 의미하며 이슬람 법학부가에서 파생 된 것을 말합니다. 쿠란 그리고 Sunnah."
+  },
+  {
+    "id": "fiqh_2",
+    "question": "Fiqh의 4 가지 주요 소스는 무엇입니까?",
+    "options": [
+      "쿠란, Sunnah, 아이즈마, Qiyas",
+      "쿠란· 하디스, 빠른, 기도",
+      "Sunnah, 자선, Hajj, 자카트",
+      "쿠란, Tafsir, Fiqh, 이만"
+    ],
+    "explanation": "네 소스는: 쿠란, Sunnah, Ijma (콘센서스), 그리고 Qiyas (의학적인 이유)."
+  },
+  {
+    "id": "fiqh_3",
+    "question": "이슬람 법에 얼마나 많은 Fiqh는 있습니까?",
+    "options": [
+      "3개",
+      "55,000원",
+      "7 월",
+      "9 월"
+    ],
+    "explanation": "다섯 개의 rulings (Ahkam al-Khamsa)는 Fard (obligatory), Sunnah (recommended), Mubah (permissible), Makruh (disliked), Haram (forbidden)입니다."
+  },
+  {
+    "id": "fiqh_4",
+    "question": "어떤 행동은 \"Fard Kifayah\"로 간주됩니다?",
+    "options": [
+      "라마다에서 빠른",
+      "Janazah (진짜) 기도",
+      "매일 다섯 명의 기도",
+      "자카트"
+    ],
+    "explanation": "Fard Kifayah는 통일 의무입니다. 일부가 그것을 성취하면 나머지는 해결됩니다. Janazah기도는 예입니다."
+  },
+  {
+    "id": "fiqh_5",
+    "question": "\"Qiyas\"는 Fiqh에서 무엇을 참조합니까?",
+    "options": [
+      "학자의 합의",
+      "아날로그 deduction",
+      "개인 의견",
+      "팟캐스트"
+    ],
+    "explanation": "Qiyas는 아날로그적인 이유입니다 - 유사한 원인을 가진 새로운 케이스에 설치한 ruling 적용."
+  },
+  {
+    "id": "fiqh_6",
+    "question": "Fiqh (Madhahib)의 많은 학교가 오늘날에 따라 널리 있습니까?",
+    "options": [
+      "2개",
+      "3개",
+      "4개",
+      "55,000원"
+    ],
+    "explanation": "네 가지 주요 태양 학교 : Hanafi, Maliki, Shafi'i 및 Hanbali. Jafari는 주요 시아 학교입니다."
+  },
+  {
+    "id": "arabic_1",
+    "question": "아랍 알파벳은 몇 글자입니까?",
+    "options": [
+      "26 · 26",
+      "28 ·",
+      "30 분",
+      "24 시간"
+    ],
+    "explanation": "아랍 알파벳은 28 문자로 구성됩니다."
+  },
+  {
+    "id": "arabic_2",
+    "question": "어떤 방향은 아랍에 쓴?",
+    "options": [
+      "오른쪽으로",
+      "왼쪽으로",
+      "맨 위로",
+      "두 방향"
+    ],
+    "explanation": "아랍어가 작성하고 왼쪽에서 읽습니다."
+  },
+  {
+    "id": "arabic_3",
+    "question": "\"Jazakallah Khair\"는 무엇을 의미합니까?",
+    "options": [
+      "알라 큰 가슴",
+      "5 월 알라 Goodness로 당신을 보상하십시오",
+      "평화가 당신을 위해",
+      "이름에서 알라"
+    ],
+    "explanation": "Jazakallah Khair는 \"5 월 알라 Goodness로 보상\"- 감사의 일반적인 표현."
+  },
+  {
+    "id": "arabic_4",
+    "question": "\"Masha의 의미는 무엇입니까 알라\"?",
+    "options": [
+      "이름 * 알라 뚱 베어",
+      "알라 그대는",
+      "알라 큰 가슴",
+      "감사합니다. 알라"
+    ],
+    "explanation": "마샤 알라 의미 \"알라 그것은\"- 좋은 무언가를 위해 감사를 표현하는 말했다."
+  },
+  {
+    "id": "arabic_5",
+    "question": "\"heart\"의 아랍어 단어는 무엇입니까?",
+    "options": [
+      "사이트맵",
+      "사이트맵",
+      "뚱 베어",
+      "나프스"
+    ],
+    "explanation": "Qalb (قلب)는 아랍에 있는 심장을 의미합니다."
+  },
+  {
+    "id": "arabic_6",
+    "question": "\"Alhamdulillah\"는 말 그대로 번역합니까?",
+    "options": [
+      "알라 큰 가슴",
+      "모든 칭찬은 알라",
+      "신은 없지만 알라",
+      "알라 가장 좋은"
+    ],
+    "explanation": "Alhamdulillah는 말 그대로 \"모든 칭찬은 \" 알라·"
+  },
+  {
+    "id": "hadith_1",
+    "question": "가장 정통 책은 무엇인가? 하디스·",
+    "options": [
+      "사히 무슬림",
+      "사히 부카리",
+      "Sunan 아부 Dawud",
+      "Sunan Ibn 마하"
+    ],
+    "explanation": "Sahih Bukhari는 가장 확실한 책으로 간주됩니다. 쿠란·"
+  },
+  {
+    "id": "hadith_2",
+    "question": "\"Sahih\"는 무엇입니까? 하디스·",
+    "options": [
+      "뚱 베어 하디스",
+      "진정한 하디스",
+      "관련 상품 하디스",
+      "제품 정보 하디스"
+    ],
+    "explanation": "아사히 하디스 믿을 수 있는 narrators 및 아무 inconsistencies의 unbroken 사슬로 하나 입니다."
+  },
+  {
+    "id": "hadith_3",
+    "question": "누가 Sahih Bukhari를 컴파일?",
+    "options": [
+      "이슬람 ibn 알-Hajjaj",
+      "무함마드 알-Bukhari",
+      "아부 Dawud",
+      "알-티르미히"
+    ],
+    "explanation": "뚱 베어 무함마드 ibn Ismail al-Bukhari는 Sahih Bukhari 컬렉션을 컴파일했습니다."
+  },
+  {
+    "id": "hadith_4",
+    "question": "더 알아보기 하디스 Sahih Bukhari에 있습니까?",
+    "options": [
+      "약 4,000",
+      "약 7,275",
+      "약 3,000",
+      "약 10,000"
+    ],
+    "explanation": "사히 부카리 포함 약 7,275 하디스 (경쟁 포함)."
+  },
+  {
+    "id": "quran_11",
+    "question": "어떤 surah는 \"북의 어머니\"(Umm al-Kitab)로 알려져 있습니까?",
+    "options": [
+      "알 바카라",
+      "사이트맵",
+      "알-Ikhlas",
+      "인기 카테고리"
+    ],
+    "explanation": "Surah Al-Fatiha는 Umm al-Kitab (책의 다른)라고합니다. 쿠란·"
+  },
+  {
+    "id": "quran_12",
+    "question": "Surah Al-Fatiha는 몇 개의 구절이 있습니까?",
+    "options": [
+      "55,000원",
+      "6개",
+      "7 월",
+      "8개"
+    ],
+    "explanation": "Surah Al-Fatiha는 7 개의 구절을 포함하고 가장 구절 된 장입니다. 쿠란·"
+  },
+  {
+    "id": "pillars_7",
+    "question": "Shahada는 무엇입니까?",
+    "options": [
+      "이름 *",
+      "믿음의 선언",
+      "이름 *",
+      "빠른 속도"
+    ],
+    "explanation": "Shahada는 선언입니다 : \"나는 신이 없다는 것을 목격하지만 알라· 무함마드 그의 종과 메신저입니다.\""
+  },
+  {
+    "id": "prayer_9",
+    "question": "밤의 기도는 무엇입니까?",
+    "options": [
+      "타라위",
+      "인기 카테고리",
+      "채용 정보",
+      "아이샤"
+    ],
+    "explanation": "Tahajjud는 잠에서 하이킹 후 수행 된 자발적인 밤기도입니다."
+  },
+  {
+    "id": "prophets_8",
+    "question": "이름 * 예언자 고래에 의해 삼키셨습니까?",
+    "options": [
+      "예언자 무사 (AS)",
+      "예언자 유니우스 (AS)",
+      "예언자 누 (AS)",
+      "예언자 유스프 (AS)"
+    ],
+    "explanation": "예언자 Yunus (Jonah) (AS)는 고래에 의해 삼켜기도 알라 그 종의."
+  },
+  {
+    "id": "ramadan_8",
+    "question": "라마다에서 빠르는 것은 누구입니까?",
+    "options": [
+      "아이들",
+      "여행자, 질병, 노인 및 임산부",
+      "단지 elderly",
+      "여행 정보"
+    ],
+    "explanation": "여행자, 질병, 노인, 임산부 / 간호 여성, 아이들은 빠르다."
+  },
+  {
+    "id": "vq_quran_1",
+    "question": "어떤 surah는 모든기도의 모든 rakat에 recited?",
+    "options": [
+      "Surah 알-이킬라스",
+      "Surah 알-파티하",
+      "Surah 알-바카라",
+      "Surah 알-밀크"
+    ],
+    "explanation": "더 보기 예언자 (PBUH) 그는 말했다 : \"Al-Fatiha를 회견하지 않는 한기도 없다\"(Bukhari 756, 무슬림 394)."
+  },
+  {
+    "id": "vq_quran_2",
+    "question": "어떤 말 예언자 (PBUH)는 1 세의 똑같이 말했다. 쿠란·",
+    "options": [
+      "Surah 야신",
+      "Surah 알-카피룬",
+      "Surah 알-이킬라스",
+      "Surah 안나"
+    ],
+    "explanation": "더 보기 예언자 (PBUH) Surah Al-Ikhlas가 한 번에 동일하다고 말했다. 쿠란 (Bukhari 5013), 그것은 Tawhid을 요약하기 때문에."
+  },
+  {
+    "id": "vq_quran_3",
+    "question": "어떤 surah는 무덤의 벌에서 보호 알려져 있습니까?",
+    "options": [
+      "Surah 알-밀크",
+      "Surah 알-라만",
+      "Surah 알-와치아",
+      "Surah 야신"
+    ],
+    "explanation": "더 보기 예언자 (PBUH) Surah Tabarak (Al-Mulk)은 무덤 (Tirmidhi 2891 - hasan)의 침입으로부터 보호관입니다."
+  },
+  {
+    "id": "vq_quran_4",
+    "question": "얼마나 많은 surahs의 쿠란 Alif-Lam-Mim과 같은 별도의 문자 (Muqatta'at)로 시작합니까?",
+    "options": [
+      "14 · 14",
+      "24시간",
+      "29 ·",
+      "33,400원"
+    ],
+    "explanation": "정확히 29 surahs는 Al-Baqarah (Alif-Lam-Mim)에서 Al-Qalam (Nun)로 약어 문자 (Muqatta'at)로 시작합니다."
+  },
+  {
+    "id": "vq_quran_5",
+    "question": "Sulaiman (AS)과 ant 사이의 대화를 언급합니까?",
+    "options": [
+      "Surah 안나ml",
+      "Surah 알-안카부",
+      "Surah 안나",
+      "Surah 알-밀"
+    ],
+    "explanation": "Surah An-Naml (The Ant)는 Sulaiman (AS)가 ant의 말에 미소를 낳는 방법을 재조정합니다 (쿠란 27:18-19)."
+  },
+  {
+    "id": "vq_quran_6",
+    "question": "Surah 알-쿠르시(Ayat al-Kursi)는?",
+    "options": [
+      "Surah 알-이란",
+      "Surah 안-누르",
+      "Surah 알-바카라",
+      "Surah 알-아프"
+    ],
+    "explanation": "Ayat al-Kursi (throne Verse)는 Surah Al-Baqarah의 255, 가장 큰 구절입니다 쿠란 (810)."
+  },
+  {
+    "id": "vq_quran_7",
+    "question": "첫 번째 단어는 무엇입니까? 쿠란 공개 될?",
+    "options": [
+      "Sabbih ( 영광)",
+      "Qul (세)",
+      "Iqra (더 읽기)",
+      "알함두 (Praise)"
+    ],
+    "explanation": "첫 번째 공개 된 구절은 \"Iqra bismi rabbika...\" (독서, 주님의 이름으로) - Surah Al-Alaq 96 : 1 (Bukhari 3)."
+  },
+  {
+    "id": "vq_quran_8",
+    "question": "몇 년 동안 쿠란 공개?",
+    "options": [
+      "10 년",
+      "13 년",
+      "23 년",
+      "40 년"
+    ],
+    "explanation": "더 보기 쿠란 약 23 년 동안 밝혀졌다 : 마카의 13 년과 마딘가에서 10 년."
+  },
+  {
+    "id": "vq_hadith_1",
+    "question": "누가 Sahih 무슬림을 컴파일?",
+    "options": [
+      "Imam 무슬림 ibn al-Hajjaj",
+      "Imam Malik ibn 아나스",
+      "Imam Ahmad ibn 한발",
+      "Imam 에-Tirmidhi"
+    ],
+    "explanation": "사히 무슬림은 이마 무슬림 ibn al-Hajjaj (d. 261 AH)에 의해 컴파일되었습니다. 하디스 회사 소개"
+  },
+  {
+    "id": "vq_hadith_2",
+    "question": "\"Sunnah\"라는 단어는 무엇입니까?",
+    "options": [
+      "경로 또는 방법",
+      "신성한 책",
+      "종교적인 순서",
+      "오시는 길"
+    ],
+    "explanation": "Sunnah는 말 그대로 경로, 방법, 또는 행동의 과정을 의미합니다 - 연습 예언자 (PBUH)."
+  },
+  {
+    "id": "vq_hadith_3",
+    "question": "얼마나 많은 컬렉션은 \"Kutub al-Sittah\"(6 권의 책) 하디스)?",
+    "options": [
+      "4개",
+      "55,000원",
+      "6 개월",
+      "한국어"
+    ],
+    "explanation": "여섯 책은 사히 부카리, 사히 무슬림, 선안 아부 다우드, Jami' At-Tirmidhi, Sunan An-Nasa'i, Sunan Ibn Majah입니다."
+  },
+  {
+    "id": "vq_hadith_4",
+    "question": "어떤 유명한 책 하디스 그리고 법은 Imam Malik 쓴?",
+    "options": [
+      "알-무와트",
+      "Musnad 아마드",
+      "Sunan 아부 Dawud",
+      "Riyad 아 살리힌"
+    ],
+    "explanation": "Al-Muwatta는 Imam Malik의 귀가 쓴 컬렉션입니다. 하디스 그리고 이슬람 법, \"지구에서 가장 건강한 책 쿠란\" Imam Ash-Shafi'i에 의해."
+  },
+  {
+    "id": "vq_hadith_5",
+    "question": "\"Da'if\"는 무엇입니까? 하디스 의미?",
+    "options": [
+      "이름 * 하디스",
+      "약한 하디스",
+      "연락처 하디스",
+      "자주 묻는 질문 하디스"
+    ],
+    "explanation": "Da'if는 약합니다 - a 하디스 narrators 또는 text의 체인은 정체성의 조건을 충족하지 않습니다."
+  },
+  {
+    "id": "vq_prayer_1",
+    "question": "얼마나 많은 의무 (배드) 토끼는 Maghrib기도에 있습니까?",
+    "options": [
+      "2 년",
+      "상세 정보",
+      "4개",
+      "55,000원"
+    ],
+    "explanation": "Maghrib는 세 개의 비례로 구성되어 일몰 후 즉시기도."
+  },
+  {
+    "id": "vq_prayer_2",
+    "question": "어떤 자발적인 기도는 토끼의 이상한 수를 가지고 Isha 후에 수행된다?",
+    "options": [
+      "뚱 베어",
+      "채용 정보",
+      "인기 카테고리",
+      "스낵 바"
+    ],
+    "explanation": "Witr는 말 그대로 \"odd number\"를 의미합니다. Isha기도 한 후, 3, 5, 또는 더 많은 확률 rakats."
+  },
+  {
+    "id": "vq_prayer_3",
+    "question": "얼마나 많은 takbirs (Allahu Akbar)는 funeral (Janazah)기도에 말했다?",
+    "options": [
+      "2 년",
+      "상세 정보",
+      "4개",
+      "55,000원"
+    ],
+    "explanation": "Janazah기도에는 4 개의 조끼가 있습니다. 알라, salawat, deceased를 위한 dua, 그리고 마지막 salam."
+  },
+  {
+    "id": "vq_prayer_4",
+    "question": "기도에 실수 또는 잊을 수 없는 것을 막기 위해 수행 된 증언은 무엇입니까?",
+    "options": [
+      "Sujud 재슈크",
+      "채용 정보",
+      "수주 at-Tilawah",
+      "수주 알-파라"
+    ],
+    "explanation": "기도에 대한 오류를 보상 (Bukhari 1224, 무슬림 571)."
+  },
+  {
+    "id": "vq_prayer_5",
+    "question": "몇 번의 기도의 한 rakat에서 사람의 발음 (sujud)은?",
+    "options": [
+      "지원하다",
+      "뚱 베어",
+      "3 시간",
+      "4 시간"
+    ],
+    "explanation": "모든 rakat에는 2개의 prostrations (sujud) - 인용 및 서 있는 후에 1개, 그리고 사이에서 앉아 후에 하나 포함합니다."
+  },
+  {
+    "id": "vq_prayer_6",
+    "question": "어느 매일기도 Jumu'ah는 금요일에 교체합니까?",
+    "options": [
+      "뚱 베어",
+      "사이트맵",
+      "사이트맵",
+      "아이샤"
+    ],
+    "explanation": "금요일기도 (Jumu'ah)는 금요일에 Dhuhr기도를 대체, khutbah와 회중에서 수행 (쿠란 62:9)."
+  },
+  {
+    "id": "vq_prayer_7",
+    "question": "얼마나 많은 분노가 총에있다 5 매일기도?",
+    "options": [
+      "15 분",
+      "16개",
+      "17.04.2019 ·",
+      "20명"
+    ],
+    "explanation": "Fajr 2 + Dhuhr 4 + Asr 4 + Maghrib 3 + Isha 4 = 하루 17 obligatory rakats."
+  },
+  {
+    "id": "vq_pillars_1",
+    "question": "얼마나 많은 시간은 할 수있는 무슬림에 Hajjj obligatory?",
+    "options": [
+      "일생에 한 번",
+      "매년",
+      "5년마다 한 번씩",
+      "일생에 Twice"
+    ],
+    "explanation": "Hajjj는 할 수있는 사람들을 위해 일생에 한 번 의무입니다 (쿠란 3:97); 더 많은 것은 배운다."
+  },
+  {
+    "id": "vq_pillars_2",
+    "question": "Hajjj commemorate 도중 Jamarat의 stoning는 무엇입니까?",
+    "options": [
+      "카바의 건물",
+      "Ibrahim (AS) 사탄의 유혹을 거부",
+      "굿모닝",
+      "기도의 첫 번째 호출"
+    ],
+    "explanation": "stoning re-enacts Ibrahim (AS)는 사탄에서 돌을 던질 때 그는 그를 방해하려고 알라 명령."
+  },
+  {
+    "id": "vq_ramadan_1",
+    "question": "어떤 파라다이스의 문은 빠른 사람들을 위해 예약됩니까?",
+    "options": [
+      "Bab 아-살라트",
+      "Bab Ar-레이얀",
+      "Bab 아사다큐아",
+      "Bab 알-지하드"
+    ],
+    "explanation": "\" 파라다이스에서 Ar-Rayyan라는 게이트가 있습니다. 즉, \"(Bukhari 1896, 무슬림 1152)."
+  },
+  {
+    "id": "vq_ramadan_2",
+    "question": "Eid al-Fitr기도 전에 지불 한 의무 자선은 무엇입니까?",
+    "options": [
+      "자카트 사이트맵",
+      "자카트 al-Fitr (피트라나)",
+      "Sadaqah 자비야",
+      "스낵 바"
+    ],
+    "explanation": "자카트 al-Fitr는 빠른 정화하고 가난한 피드; the 예언자 (PBUH) Eid기도 전에 지불하도록 명령 (Bukhari 1503)."
+  },
+  {
+    "id": "vq_ramadan_3",
+    "question": "이슬람 달력의 어느 날은 Eid al-Fitr 가을입니까?",
+    "options": [
+      "샤왈의 1",
+      "Dhul Hijjah의 10",
+      "1위 Muharram",
+      "라비의 12"
+    ],
+    "explanation": "Eid al-Fitr는 라마다의 마지막 빠른 후에 Shawwal의 제 1에 있습니다. (10th Dhul Hijjah는 Eid al-Adha입니다.)"
+  },
+  {
+    "id": "vq_prophets_1",
+    "question": "이름 * 예언자 \"Abu al-Anbiya\"로 알려져 있습니다 (예를 들어)?",
+    "options": [
+      "예언자 누 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 무사 (AS)",
+      "예언자 아담 (AS)"
+    ],
+    "explanation": "Ibrahim (AS)는 많은 prophets가 그에게서 내려진 때문에 Prophets의 아버지에게 불립니다, 그는 Ismail과 Ishaq (AS)의 아버지입니다."
+  },
+  {
+    "id": "vq_prophets_2",
+    "question": "이름 * 예언자 'Ad의 사람들에게 보내졌다?",
+    "options": [
+      "예언자 후드 (AS)",
+      "예언자 말리 (AS)",
+      "예언자 루 (AS)",
+      "예언자 슈이브 (AS)"
+    ],
+    "explanation": "예언자 Hud (AS)는 'Ad의 사람들에게 보내졌다, 누가 그들의 disbelief에 대한 furious 바람에 의해 파괴되었다 (쿠란 11:50-60)."
+  },
+  {
+    "id": "vq_prophets_3",
+    "question": "이름 * 예언자 그녀가 카메라의 기적과 Thamud의 사람들로 보내졌다?",
+    "options": [
+      "예언자 말리 (AS)",
+      "예언자 후드 (AS)",
+      "예언자 이브라힘 (AS)",
+      "예언자 유니우스 (AS)"
+    ],
+    "explanation": "예언자 Salih (AS)는 Thamud로 보내졌다; 그녀가 카메라는 그의 기호였다, 그들은 그것을 hamstrung (쿠란 11:61-68)."
+  },
+  {
+    "id": "vq_prophets_4",
+    "question": "이름 * 예언자 Nineveh의 사람들에게 보내졌다?",
+    "options": [
+      "예언자 유니우스 (AS)",
+      "예언자 Ayyub (아스)",
+      "예언자 아이리스 (AS)",
+      "예언자 사카리야(AS)"
+    ],
+    "explanation": "예언자 Yunus (AS)는 Nineveh로 보내졌다; 그가 왼쪽 때, 그 사람들은 믿고 예비했다 (쿠란 10:98)."
+  },
+  {
+    "id": "vq_seerah_1",
+    "question": "어머니의 이름은 무엇입니까? 예언자 무함마드 (피부)?",
+    "options": [
+      "Halimah 사디야",
+      "아미나 bint Wahb",
+      "Fatimah bint 암",
+      "바카 (Umm Ayman)"
+    ],
+    "explanation": "그의 어머니는 Aminah bint Wahb이었다, 그는 6 살 때 사망; Halimah는 그의 젖은-nurse이었다."
+  },
+  {
+    "id": "vq_seerah_2",
+    "question": "어느 도시는 예언자 무함마드 (PBUH) 매장?",
+    "options": [
+      "스낵 바",
+      "스낵 바",
+      "한국어",
+      "타if"
+    ],
+    "explanation": "그는 (PBUH) 마사히아에 묻고, 아부 바크와 우마르 (RA) 옆에 아사히 (RA)의 방에 있습니다."
+  },
+  {
+    "id": "vq_seerah_3",
+    "question": "어떤 삼촌 예언자 (PBUH)는 Makkah에서 그를 제기하고 보호?",
+    "options": [
+      "아부 라하브",
+      "아부 타리",
+      "아바스 (RA)",
+      "하마자 (RA)"
+    ],
+    "explanation": "Abu Talib, Banu Hashim의 수석, Abdul-Muttalib의 죽음 이후 그를 제기하고 40 년 이상 그를 보호."
+  },
+  {
+    "id": "vq_seerah_4",
+    "question": "Mi'raj 동안, 얼마나 많은 매일기도 원래 전에 처방되었다 알라 그들을 5로 감소?",
+    "options": [
+      "·",
+      "20대",
+      "뚱 베어",
+      "뚱 베어"
+    ],
+    "explanation": "밤의 여행에, fifty기도 첫 번째 처방; 무사 (AS) 조언 예언자 (PBUH)는 반복적으로까지 반환했습니다 알라 그들에게 다섯 (부카리 349, 무슬림 162)."
+  },
+  {
+    "id": "vq_seerah_5",
+    "question": "올해는 Makkah의 Conquest가 일어났습니까?",
+    "options": [
+      "2 시간",
+      "5 시간",
+      "8 시간",
+      "10 시간"
+    ],
+    "explanation": "Makkah는 라마다 8 AH (630 CE)에서 평화롭게 정복 한 후, Quraysh는 Hudaybiyyah의 조약을 깨었다."
+  },
+  {
+    "id": "vq_sahabah_1",
+    "question": "어떤 동반자가 \"Dhun-Nurayn\"(두 개의 빛의 노출)라고 불렀습니까?",
+    "options": [
+      "우먼 ibn Affan (RA)",
+      "Umar ibn 알 Khattab (RA)",
+      "Talhah ibn Ubaydullah (라)",
+      "Zubayr ibn 알-아와우 (RA)"
+    ],
+    "explanation": "Uthman (RA) 그는 두 딸의 결혼 때문에이 제목을 얻었다. 예언자 (PBUH), 다른 한 후."
+  },
+  {
+    "id": "vq_sahabah_2",
+    "question": "어떤 동반자는 사촌과 아들 인 law 모두이었다. 예언자 (피부)?",
+    "options": [
+      "알리 ibn Abi Talib (RA)",
+      "아부 바크 (RA)",
+      "사드 ibn Abi Waqas (RA)",
+      "빌랄 ibn Rabah (RA)"
+    ],
+    "explanation": "Ali (RA)는 Abu Talib의 아들이었다 ( 예언자 아저씨)와 결혼 그의 딸 Fatimah (RA)."
+  },
+  {
+    "id": "vq_sahabah_3",
+    "question": "이슬람에서 첫 번째 muezzin (기도에 대한 호출)은 누구입니까?",
+    "options": [
+      "빌랄 ibn Rabah (RA)",
+      "Abdullah ibn Zayd (RA), 그리스",
+      "Umar ibn 알 Khattab (RA)",
+      "살만 알-파리시 (RA)"
+    ],
+    "explanation": "Bilal ibn Rabah (RA), 자유 Abysssinian 노예, 선택되었다 예언자 (PBUH) 첫번째 muezzin로."
+  },
+  {
+    "id": "vq_sahabah_4",
+    "question": "어떤 젊은 동반자는 \"Hibr al-Ummah\"(우마의 가장 배운) 그의 깊은 지식에 대한 쿠란·",
+    "options": [
+      "Abdullah ibn 아바스 (RA)",
+      "Anas ibn 말릭 (RA)",
+      "우사마 ibn Zayd (RA)",
+      "자이드 ibn Thabit (RA)"
+    ],
+    "explanation": "Abdullah ibn Abbas (RA), 그만큼 예언자 사촌, tafsir와 fiqh의 가장 큰 초기 학자 중 하나가되었습니다."
+  },
+  {
+    "id": "vq_fiqh_1",
+    "question": "\"Makruh\"은 무엇을 의미합니까?",
+    "options": [
+      "관련 링크",
+      "(주)",
+      "부정 행위",
+      "관련 상품"
+    ],
+    "explanation": "Makruh는 싫어하는 행동입니다. 보상을 피하지만 처벌되지 않습니다."
+  },
+  {
+    "id": "vq_fiqh_2",
+    "question": "\"Ijma\"는 이슬람 법을 참조합니까?",
+    "options": [
+      "채용정보",
+      "자격을 갖춘 학자의 합의",
+      "제품 정보",
+      "법적 최대"
+    ],
+    "explanation": "Ijma는 수련에 대한 세대의 자격을 갖춘 학자의 무례 계약입니다 - 이슬람 법의 세 번째 소스 후 쿠란 그리고 Sunnah."
+  },
+  {
+    "id": "vq_fiqh_3",
+    "question": "얼마나 오래 된 부가 개최 될 수 있습니다 (\"hawl\") 전에 자카트 현재 위치",
+    "options": [
+      "6 개월",
+      "1 달 년",
+      "1개의 태양 년",
+      "2 년"
+    ],
+    "explanation": "자카트 부는 nisab 위의 1 풀 달 년 (하울)을 소유 한 후 부가됩니다."
+  },
+  {
+    "id": "vq_worship_1",
+    "question": "wudu (ablution)의 뒤에 오는 틈의 어느?",
+    "options": [
+      "wudu에서 말하는",
+      "깊은 잠",
+      "식용수",
+      "광고"
+    ],
+    "explanation": "wudu에 깊은 수면은 인식을 잃기 때문에 (Bukhari 236, 무슬림 362); 앉아있는 동안 빛은하지 않습니다."
+  },
+  {
+    "id": "vq_worship_2",
+    "question": "Tayammum은 무엇입니까?",
+    "options": [
+      "깨끗한 지구 또는 먼지",
+      "바다 물 만",
+      "건조한 피복",
+      "눈만"
+    ],
+    "explanation": "\"...그런 얼굴을 닦고 깨끗한 지구로 손을 닦아\" (쿠란 4:43) - Tayammum은 물을 사용할 때 깨끗한 지구 / 먼지를 사용합니다."
+  },
+  {
+    "id": "vq_calendar_1",
+    "question": "이 중 하나는 이슬람에서 4 신성한 달 중 하나입니까?",
+    "options": [
+      "인기 카테고리",
+      "Dhul-Qa'dah, 그리스",
+      "Rabi' 알 팔",
+      "샤바"
+    ],
+    "explanation": "신성한 달 (4 월)쿠란 9:36) Dhul-Qa'dah, Dhul-Hijjah, Muharram 및 Rajab입니다."
+  },
+  {
+    "id": "vq_calendar_2",
+    "question": "어느 날에는 이슬람 (Hijri) 새해가 시작됩니까?",
+    "options": [
+      "1위 Muharram",
+      "라마다 1위",
+      "샤왈의 1",
+      "사파의 1"
+    ],
+    "explanation": "Hijri 달력은 Muharram, 첫 달, 그리고 그 새해가 1 Muharram에 시작합니다."
+  },
+  {
+    "id": "vq_angels_1",
+    "question": "이름 * 천사 비와 sustenance에 대한 책임 알라 명령?",
+    "options": [
+      "지브릴 (AS)",
+      "Mika'il (아스)",
+      "Israfil (아스)",
+      "말릭 (AS)"
+    ],
+    "explanation": "Mika'il (AS)는 지브릴 (AS)가 계시를 가져다주는 비와 채식으로 위탁됩니다."
+  },
+  {
+    "id": "vq_aqeedah_1",
+    "question": "어느 퀄리티 타이틀(33:40)은 그 예언자 무함마드 (PBUH)는 마지막 메신저입니까?",
+    "options": [
+      "카테고리",
+      "Khatam an-Nabiyin (진자의 물개)",
+      "체류 시간",
+      "바히르 Nadhir"
+    ],
+    "explanation": "·무함마드 너희 남자의 아버지는 아니지만 그는 너희의 메신저이다 알라 그리고 Prophets의 물개 (Khatam) (쿠란 33:40)."
+  },
+  {
+    "id": "vq_places_1",
+    "question": "Hajjj/Umrah에서 Safa와 Marwah의 언덕 사이의 산책은 무엇입니까?",
+    "options": [
+      "타와프",
+      "사나이",
+      "사이트맵",
+      "Rami의"
+    ],
+    "explanation": "Sa'i는 Safa와 Marwah 사이의 도보 7 개의 회로이며, Hajar의 물을 위해 검색합니다 (쿠란 2:158)."
+  },
+  {
+    "id": "vq_places_2",
+    "question": "카바의 구석에 신성한 검은 돌은 무엇입니까?",
+    "options": [
+      "Al-Hajar 알-아스왈드",
+      "Al-Maqam 이브라힘",
+      "사이트맵",
+      "사이트맵"
+    ],
+    "explanation": "Al-Hajar al-Aswad (Black Stone)은 각 Tawaf 회로의 시작에 키스 또는 제스처입니다. 그것은 Ibrahim (AS)에 의해 배치되었습니다."
+  },
+  {
+    "id": "vq_arabic_1",
+    "question": "\"Subhan은 무엇입니까? 알라\" 의미?",
+    "options": [
+      "알라 더 큰",
+      "영광은 알라",
+      "Praise는 알라",
+      "알라 뚱 베어"
+    ],
+    "explanation": "주 메뉴 알라 이름 * 알라 Perfection - 어떤 불완전 또는 그분에 대한 잘못된 속성의 위."
+  },
+  {
+    "id": "vq_arabic_2",
+    "question": "\"Astaghfirullah\"의 의미는 무엇입니까?",
+    "options": [
+      "알라 가장 큰 것",
+      "나는 추구 알라 법적고지",
+      "알라 그대는",
+      "내 계정 알라 우리는 신뢰합니다"
+    ],
+    "explanation": "Astaghfirullah는 \"나는 용서를 구합니다. 알라\" - dhikr의 예언자 (PBUH)는 하루에 70 회 이상 말했다 (Bukhari 6307)."
+  },
+  {
+    "id": "vq_ethics_1",
+    "question": "에 따르면 쿠란, 세계적 의무는 즉시 예배와 함께 명령 알라·",
+    "options": [
+      "부모들에게",
+      "회사연혁",
+      "여행 정보",
+      "빠른 속도"
+    ],
+    "explanation": "\"보너스 알라 그분과 함께 아무것도 숭배하고 부모에게 일종이 되리라 쿠란 4:36; 또한 17:23, 31:14)."
+  },
+  {
+    "id": "vq_ethics_2",
+    "question": "backbiting (자신 뒤에 사람의 ill을 촬영) 아랍에 호출?",
+    "options": [
+      "스낵 바",
+      "이름emah",
+      "스낵 바",
+      "리야"
+    ],
+    "explanation": "Ghibah는 안으로 연결됩니다 쿠란 49:12: \"또 다른 한 개를 백업하지 마십시오. 죽은 형제의 살을 먹고 싶습니까?"
+  },
+  {
+    "id": "vq_tafsir_1",
+    "question": "\"Asbab al-Nuzul\"이란 무엇입니까?",
+    "options": [
+      "일곱 독서의 쿠란",
+      "계시의 경우와 이유",
+      "의 컬렉션 쿠란",
+      "복종된 구절"
+    ],
+    "explanation": "Asbab al-Nuzul은 특정 구절을 공개 할 수있는 특정 이벤트 / 통계를 연구하는 분야입니다."
+  }
+]

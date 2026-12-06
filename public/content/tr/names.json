@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "meaning": "En Güzelleri",
+    "description": "Bu dünyada inananlar ve kâfirler için bol merhametli olan kişi."
+  },
+  {
+    "id": 2,
+    "meaning": "En çok merhametli",
+    "description": "inananlar için çok merhametli olan kişi."
+  },
+  {
+    "id": 3,
+    "meaning": "Kral",
+    "description": "Güç sahibi olan ve her şeyden önce komuta eden kişi."
+  },
+  {
+    "id": 4,
+    "meaning": "En Kutsalı",
+    "description": "Herhangi bir kusurdan saf olan kişi."
+  },
+  {
+    "id": 5,
+    "meaning": "Barışın Kaynağı",
+    "description": "Her kusurdan özgür olan kişi."
+  },
+  {
+    "id": 6,
+    "meaning": "Güvenlik Desteği",
+    "description": "Kendisi için tanık olan kişi Tanrı değil, O'dur."
+  },
+  {
+    "id": 7,
+    "meaning": "The Guardian",
+    "description": "Onun yaratıklarının sözlerini ve eylemlerini tanık eden kişi."
+  },
+  {
+    "id": 8,
+    "meaning": "Yüce Allah'a yemin ederim ki",
+    "description": "Asla yenilmeyen Defeater."
+  },
+  {
+    "id": 9,
+    "meaning": "The Compeller",
+    "description": "Onun Dominion'da ne yapacağı dışında hiçbir şey olmaz."
+  },
+  {
+    "id": 10,
+    "meaning": "Yüce",
+    "description": "yaratıkların özelliklerinden açık olan kişi."
+  },
+  {
+    "id": 11,
+    "meaning": "Yaratıcı",
+    "description": "Her şeyi varoluş dışı olmayandan getiren kişi."
+  },
+  {
+    "id": 12,
+    "meaning": "The Maker",
+    "description": "Varlıkları dönüştürmek için güce sahip olan Yaradan."
+  },
+  {
+    "id": 13,
+    "meaning": "Modacı",
+    "description": "Kim formları oluşturan kişi Farklı resimlerdeki yaratıklar."
+  },
+  {
+    "id": 14,
+    "meaning": "Büyük Bağışlayıcı",
+    "description": "Kölelerinin günahlarını affeten kişi tekrar tekrar."
+  },
+  {
+    "id": 15,
+    "meaning": "All-Prevailing",
+    "description": "Mükemmel güce sahip olan Dominant One."
+  },
+  {
+    "id": 16,
+    "meaning": "En İyiower",
+    "description": "Generous olan kişi herhangi bir geri dönüş olmadan bol miktarda veriyor."
+  },
+  {
+    "id": 17,
+    "meaning": "Sağlayıcı",
+    "description": "Tüm yaratıma sustenance veren kişi."
+  },
+  {
+    "id": 18,
+    "meaning": "The Opener",
+    "description": "Onun köleleri için açılan kişi kapalı dünya ve dini konular."
+  },
+  {
+    "id": 19,
+    "meaning": "All- Knowing",
+    "description": "Bir şey bilgisinden yoksun değildir."
+  },
+  {
+    "id": 20,
+    "meaning": "The Withholder",
+    "description": "Sustenance'ı kısıtlayan kişi."
+  },
+  {
+    "id": 21,
+    "meaning": "The genişletilmişer",
+    "description": "Genişleyen ve bol miktarda veren kişi."
+  },
+  {
+    "id": 22,
+    "meaning": "Kurulum",
+    "description": "O'nun Destruction tarafından ereceği kimse."
+  },
+  {
+    "id": 23,
+    "meaning": "The Exalter",
+    "description": "O'nun emrine yemin ettiği kişiyi yükseltir."
+  },
+  {
+    "id": 24,
+    "meaning": "The Honorer",
+    "description": "Kime değer veren kişi."
+  },
+  {
+    "id": 25,
+    "meaning": "The Dishonourer",
+    "description": "Kimini aşağı düşüren kişi."
+  },
+  {
+    "id": 26,
+    "meaning": "All-Hearing",
+    "description": "Ebedi Duyduğu her şeyi duyan kişi."
+  },
+  {
+    "id": 27,
+    "meaning": "All-Seeing",
+    "description": "Onun Ebedi Görmesi tarafından görülen her şeyi gören kişi."
+  },
+  {
+    "id": 28,
+    "meaning": "Yargıç",
+    "description": "O Ruler ve onun yargısı onun sözüdür."
+  },
+  {
+    "id": 29,
+    "meaning": "Sadece",
+    "description": "Yaptığı şeyi yapmaya hak eden kişi."
+  },
+  {
+    "id": 30,
+    "meaning": "Alttle",
+    "description": "Onun kölelerine nazik olan ve onlara selâm verir."
+  },
+  {
+    "id": 31,
+    "meaning": "All-Aware",
+    "description": "Her şeyin gerçeğini bilen kişi."
+  },
+  {
+    "id": 32,
+    "meaning": "The Forbearing",
+    "description": "Bunu hak edenler için cezayı geciktiren kişi."
+  },
+  {
+    "id": 33,
+    "meaning": "The Magnificent",
+    "description": "The One deserving the attributes of Exaltment, Glory, Extolement."
+  },
+  {
+    "id": 34,
+    "meaning": "Affedersiniz",
+    "description": "Çok affeden kişi."
+  },
+  {
+    "id": 35,
+    "meaning": "Appreciative",
+    "description": "Küçük bir itaat için çok fazla ödül veren kişi."
+  },
+  {
+    "id": 36,
+    "meaning": "En Yüksek Yüksek Yüksek",
+    "description": "yaratıkların özelliklerinden açık olan kişi."
+  },
+  {
+    "id": 37,
+    "meaning": "En büyüğü",
+    "description": "Durumdaki her şeyden daha büyük olan kişi."
+  },
+  {
+    "id": 38,
+    "meaning": "The Protectionr",
+    "description": "Her şeyi koruyan ve kim koruyacaktır."
+  },
+  {
+    "id": 39,
+    "meaning": "Nourisher",
+    "description": "Güç sahibi olan kişi."
+  },
+  {
+    "id": 40,
+    "meaning": "Reckoner",
+    "description": "Memnuniyetini veren kişi."
+  },
+  {
+    "id": 41,
+    "meaning": "Majestic",
+    "description": "Power ve Glory büyüklüğüne atfedilen kişi."
+  },
+  {
+    "id": 42,
+    "meaning": "Genrous",
+    "description": "Power ve Glory büyüklüğüne atfedilen kişi."
+  },
+  {
+    "id": 43,
+    "meaning": "The Watchful",
+    "description": "O'ndan hiçbir şey yok değildir."
+  },
+  {
+    "id": 44,
+    "meaning": "The Responsive",
+    "description": "Ona sorsa ihtiyacı olan kişi."
+  },
+  {
+    "id": 45,
+    "meaning": "All-Encompassing",
+    "description": "Bilgilenebilir."
+  },
+  {
+    "id": 46,
+    "meaning": "Bilgeler",
+    "description": "Onun yaptığında doğru olan kişi."
+  },
+  {
+    "id": 47,
+    "meaning": "Aşkı",
+    "description": "Onun inanan kölelerini ve onun inanan kölelerini seven biri onu seviyor."
+  },
+  {
+    "id": 48,
+    "meaning": "Glorious",
+    "description": "Mükemmel Güç, Yüksek Durum, Compassion ile olan kişi."
+  },
+  {
+    "id": 49,
+    "meaning": "Resurrector",
+    "description": "Yeniden dirilten kişi Onun köleleri ödül veya ceza için ölümden sonra."
+  },
+  {
+    "id": 50,
+    "meaning": "Tanıklık",
+    "description": "O'ndan hiçbir şey olmayan biri."
+  },
+  {
+    "id": 51,
+    "meaning": "Gerçeklik",
+    "description": "Gerçekten var olan kişi."
+  },
+  {
+    "id": 52,
+    "meaning": "Trusteee",
+    "description": "Memnuniyetini veren ve güvenen kişi."
+  },
+  {
+    "id": 53,
+    "meaning": "Güçlüler Güçlü",
+    "description": "The One with the complete Power."
+  },
+  {
+    "id": 54,
+    "meaning": "Şirket",
+    "description": "Aşırı güç olan biri, kırılmaz."
+  },
+  {
+    "id": 55,
+    "meaning": "Arkadaşı Korumak",
+    "description": "Destekleyici."
+  },
+  {
+    "id": 56,
+    "meaning": "Âyet-i kerîm",
+    "description": "övülmeyi hak eden biri."
+  },
+  {
+    "id": 57,
+    "meaning": "The Counter",
+    "description": "Bir şeylerin sayılması onun için bilinir."
+  },
+  {
+    "id": 58,
+    "meaning": "The Originator",
+    "description": "İnsan olmaya başlayan kişi."
+  },
+  {
+    "id": 59,
+    "meaning": "Geri yükleme",
+    "description": "Ölümden sonra yaratıkları geri getiren kişi."
+  },
+  {
+    "id": 60,
+    "meaning": "The Giver of Life",
+    "description": "Bir ruha sahip olmayan semen’den yaşayan bir insan çıkardı."
+  },
+  {
+    "id": 61,
+    "meaning": "Ölüm Getiricisi",
+    "description": "Yaşayan ölüleri yaratan kişi."
+  },
+  {
+    "id": 62,
+    "meaning": "Ever Living",
+    "description": "Yaşamımızın aksine olan bir hayata atfedin."
+  },
+  {
+    "id": 63,
+    "meaning": "Self-Subsisting",
+    "description": "Kalan ve bitmeyen biri."
+  },
+  {
+    "id": 64,
+    "meaning": "Finder",
+    "description": "Hiç fakir olmayan Zengin."
+  },
+  {
+    "id": 65,
+    "meaning": "The Noble",
+    "description": "Majid olan kişi."
+  },
+  {
+    "id": 66,
+    "meaning": "Biri",
+    "description": "Bir partner olmadan biri."
+  },
+  {
+    "id": 67,
+    "meaning": "Benzersiz The Unique",
+    "description": "Biri."
+  },
+  {
+    "id": 68,
+    "meaning": "Sonsuza dek",
+    "description": "Önemli olan Üstat."
+  },
+  {
+    "id": 69,
+    "meaning": "Able",
+    "description": "Biri güçle atılır."
+  },
+  {
+    "id": 70,
+    "meaning": "Güçlü Güçlü",
+    "description": "O'ndan hiçbir şeyin olmadığı mükemmel güçle biri."
+  },
+  {
+    "id": 71,
+    "meaning": "The Expediter",
+    "description": "Şeyleri doğru yerlere koyan kişi."
+  },
+  {
+    "id": 72,
+    "meaning": "Gecikme",
+    "description": "O, doğru yerlerdeki şeyleri koyar."
+  },
+  {
+    "id": 73,
+    "meaning": "İlk Albüm: The First",
+    "description": "Var olan kişi bir başlangıç olmadandır."
+  },
+  {
+    "id": 74,
+    "meaning": "Sonuncu The Last",
+    "description": "Var olan kişi sonsuzdur."
+  },
+  {
+    "id": 75,
+    "meaning": "Manifest",
+    "description": "O'nun üzerinde hiçbir şey olmadığı ve hiçbir şey onun altında değildir."
+  },
+  {
+    "id": 76,
+    "meaning": "The Hidden The Hidden",
+    "description": "O'nun üzerinde hiçbir şey olmadığı ve hiçbir şey onun altında değildir."
+  },
+  {
+    "id": 77,
+    "meaning": "Vali",
+    "description": "Her şeye sahip olan ve onları yöneten kişi."
+  },
+  {
+    "id": 78,
+    "meaning": "En yüceleri",
+    "description": "Yaratılışın özelliklerinden açık olan kişi."
+  },
+  {
+    "id": 79,
+    "meaning": "İyiliğin Kaynağı",
+    "description": "Onun yaratıklarına nazik olan biri."
+  },
+  {
+    "id": 80,
+    "meaning": "Repentance Kabulü",
+    "description": "Kime tevbe eden kişi,"
+  },
+  {
+    "id": 81,
+    "meaning": "Avenger",
+    "description": "Düşmanlarının üzerinde galip gelen kişi."
+  },
+  {
+    "id": 82,
+    "meaning": "Pardoner",
+    "description": "Büyük affedici olan kişi."
+  },
+  {
+    "id": 83,
+    "meaning": "The Compassate",
+    "description": "Aşırı merhametli biri."
+  },
+  {
+    "id": 84,
+    "meaning": "Krallığın Sahibi",
+    "description": "Dominion'u kontrol eden ve kime hükmedeceğine hükmediyor."
+  },
+  {
+    "id": 85,
+    "meaning": "Majesteleri ve Bounty",
+    "description": "Yüce olmayı hak eden ve inkar etmeyen kişi."
+  },
+  {
+    "id": 86,
+    "meaning": "Equitable",
+    "description": "Sadece onun yargısında olan kişi."
+  },
+  {
+    "id": 87,
+    "meaning": "The Gatherer",
+    "description": "Bir günde yaratıkları toplayan kişi şüphe yok."
+  },
+  {
+    "id": 88,
+    "meaning": "Kendi kendini kınayan",
+    "description": "Yaratılışa ihtiyacı olmayan kişi."
+  },
+  {
+    "id": 89,
+    "meaning": "Enricher",
+    "description": "Yararlıların ne gereklerini yerine getiren kişi."
+  },
+  {
+    "id": 90,
+    "meaning": "The Withholder",
+    "description": "Sahip olan kişi."
+  },
+  {
+    "id": 91,
+    "meaning": "The Distresser",
+    "description": "Kime zarar veren kişi."
+  },
+  {
+    "id": 92,
+    "meaning": "Benector",
+    "description": "Kime fayda sağlayan kişi."
+  },
+  {
+    "id": 93,
+    "meaning": "Işık Işığı",
+    "description": "Rehberleri yönlendiren kişi."
+  },
+  {
+    "id": 94,
+    "meaning": "Kılavuz",
+    "description": "Rehberleri yönlendiren kişi."
+  },
+  {
+    "id": 95,
+    "meaning": "The Originator",
+    "description": "Yaratılışı yaratan ve onu herhangi bir örnek olmadan yarattı."
+  },
+  {
+    "id": 96,
+    "meaning": "Sonsuza dek",
+    "description": "Onun için bir varlık devletinin imkansız olması."
+  },
+  {
+    "id": 97,
+    "meaning": "The Inheritor",
+    "description": "Var olan kişi kalır."
+  },
+  {
+    "id": 98,
+    "meaning": "The Guide to the Right Path",
+    "description": "Rehberleri yönlendiren kişi."
+  },
+  {
+    "id": 99,
+    "meaning": "Hasta",
+    "description": "Günahkarları çabuk cezalandırmayan biri."
+  }
+]

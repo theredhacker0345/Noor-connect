@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "meaning": "Les plus gracieuses",
+    "description": "Celui qui a beaucoup de miséricorde pour les croyants et les mécréants dans ce monde."
+  },
+  {
+    "id": 2,
+    "meaning": "Le plus clément",
+    "description": "Celui qui a beaucoup de miséricorde pour les croyants."
+  },
+  {
+    "id": 3,
+    "meaning": "Le Roi",
+    "description": "Celui qui a le pouvoir et le commandement sur toutes choses."
+  },
+  {
+    "id": 4,
+    "meaning": "Le Très Saint",
+    "description": "Celui qui est pur de toute imperfection."
+  },
+  {
+    "id": 5,
+    "meaning": "La source de la paix",
+    "description": "Celui qui est libre de toute imperfection."
+  },
+  {
+    "id": 6,
+    "meaning": "Le donneur de sûreté",
+    "description": "Celui qui a témoigné par lui-même que personne n'est Dieu sauf Lui."
+  },
+  {
+    "id": 7,
+    "meaning": "Le gardien",
+    "description": "Celui qui est témoin de la parole et des actes de Ses créatures."
+  },
+  {
+    "id": 8,
+    "meaning": "Le Tout Puissant",
+    "description": "Le Défaiteur qui n'est jamais vaincu."
+  },
+  {
+    "id": 9,
+    "meaning": "Le Compeller",
+    "description": "Celui que rien ne se passe dans son Dominion, sauf ce qu'Il veut."
+  },
+  {
+    "id": 10,
+    "meaning": "Le Suprême",
+    "description": "Celui qui est clair des attributs des créatures."
+  },
+  {
+    "id": 11,
+    "meaning": "Le Créateur",
+    "description": "Celui qui apporte tout de la non-existence à l'existence."
+  },
+  {
+    "id": 12,
+    "meaning": "Le Créateur",
+    "description": "Le Créateur qui a le pouvoir de transformer les entités."
+  },
+  {
+    "id": 13,
+    "meaning": "La modeuse",
+    "description": "Celui qui forme Ses créatures dans différentes images."
+  },
+  {
+    "id": 14,
+    "meaning": "Le Grand Pardonneur",
+    "description": "Celui qui pardonne les péchés de Ses esclaves encore et encore."
+  },
+  {
+    "id": 15,
+    "meaning": "L'ensemble des droits",
+    "description": "Le Dominant qui a le Pouvoir parfait."
+  },
+  {
+    "id": 16,
+    "meaning": "La tour supérieure",
+    "description": "Celui qui est généreux en donnant beaucoup sans aucun retour."
+  },
+  {
+    "id": 17,
+    "meaning": "Le fournisseur",
+    "description": "Celui qui donne de la nourriture à toute la création."
+  },
+  {
+    "id": 18,
+    "meaning": "L'ouvreur",
+    "description": "Celui qui ouvre à ses esclaves les questions secrètes et religieuses."
+  },
+  {
+    "id": 19,
+    "meaning": "La connaissance",
+    "description": "Celui que rien n'est absent de Sa connaissance."
+  },
+  {
+    "id": 20,
+    "meaning": "Le Détenteur",
+    "description": "Celui qui restreint la subsistance."
+  },
+  {
+    "id": 21,
+    "meaning": "L'Extendeur",
+    "description": "Celui qui se développe et donne abondamment."
+  },
+  {
+    "id": 22,
+    "meaning": "Le réducteur",
+    "description": "Celui qui baisse celui qu'il veut par Sa destruction."
+  },
+  {
+    "id": 23,
+    "meaning": "L'Exalter",
+    "description": "Celui qui élève celui qu'Il veut par Sa dotation."
+  },
+  {
+    "id": 24,
+    "meaning": "Le Honneur",
+    "description": "Celui qui donne de l'estime à qui Il voulait."
+  },
+  {
+    "id": 25,
+    "meaning": "Le déshonneur",
+    "description": "Celui qui humilie qui Il veut."
+  },
+  {
+    "id": 26,
+    "meaning": "L'écoute",
+    "description": "Celui qui entend toutes les choses qui sont entendues par Son Audition éternelle."
+  },
+  {
+    "id": 27,
+    "meaning": "Le Tout-Voyant",
+    "description": "Celui qui voit toutes les choses qui sont vues par Son Éternel."
+  },
+  {
+    "id": 28,
+    "meaning": "Le juge",
+    "description": "Il est le Chef et Son jugement est Sa Parole."
+  },
+  {
+    "id": 29,
+    "meaning": "Le juste",
+    "description": "Celui qui a le droit de faire ce qu'il fait."
+  },
+  {
+    "id": 30,
+    "meaning": "Le subtil",
+    "description": "Celui qui est bon envers Ses esclaves et leur donne."
+  },
+  {
+    "id": 31,
+    "meaning": "Le Tout-Aware",
+    "description": "Celui qui connaît la vérité."
+  },
+  {
+    "id": 32,
+    "meaning": "Les forçants",
+    "description": "Celui qui retarde la punition pour ceux qui le méritent."
+  },
+  {
+    "id": 33,
+    "meaning": "Le Magnifique",
+    "description": "Celui qui mérite les attributs de l'Exaltation, Gloire, Extolement."
+  },
+  {
+    "id": 34,
+    "meaning": "Le Pardonneur",
+    "description": "Celui qui pardonne beaucoup."
+  },
+  {
+    "id": 35,
+    "meaning": "L'appréciation",
+    "description": "Celui qui donne beaucoup de récompense pour un peu d'obéissance."
+  },
+  {
+    "id": 36,
+    "meaning": "Le plus élevé",
+    "description": "Celui qui est clair des attributs des créatures."
+  },
+  {
+    "id": 37,
+    "meaning": "Les plus grands",
+    "description": "Celui qui est plus grand que tout en statut."
+  },
+  {
+    "id": 38,
+    "meaning": "La réserve",
+    "description": "Celui qui protège quoi que ce soit et qui Il veut protéger."
+  },
+  {
+    "id": 39,
+    "meaning": "Le Nourisier",
+    "description": "Celui qui a le Pouvoir."
+  },
+  {
+    "id": 40,
+    "meaning": "Le Reckoner",
+    "description": "Celui qui donne la satisfaction."
+  },
+  {
+    "id": 41,
+    "meaning": "Le Majestic",
+    "description": "Celui qui est attribué avec grandeur de puissance et de gloire."
+  },
+  {
+    "id": 42,
+    "meaning": "Le généreux",
+    "description": "Celui qui est attribué avec grandeur de puissance et de gloire."
+  },
+  {
+    "id": 43,
+    "meaning": "La veille",
+    "description": "Celui que rien n'est absent de Lui."
+  },
+  {
+    "id": 44,
+    "meaning": "La réponse",
+    "description": "Celui qui répond à celui qui est dans le besoin s'il le demande."
+  },
+  {
+    "id": 45,
+    "meaning": "Le Tout-Encompassant",
+    "description": "Le Knowledgeable."
+  },
+  {
+    "id": 46,
+    "meaning": "Les sages",
+    "description": "Celui qui a raison dans ses actes."
+  },
+  {
+    "id": 47,
+    "meaning": "L'amour",
+    "description": "Celui qui aime Ses esclaves croyants et Ses esclaves croyants L'aiment."
+  },
+  {
+    "id": 48,
+    "meaning": "Le glorieux",
+    "description": "Celui qui est avec une puissance parfaite, un haut statut, de la compassion."
+  },
+  {
+    "id": 49,
+    "meaning": "Le Résurrecteur",
+    "description": "Celui qui ressuscite Ses esclaves après la mort pour récompense ou punition."
+  },
+  {
+    "id": 50,
+    "meaning": "Le témoin",
+    "description": "Celui qui n'est pas absent de Lui."
+  },
+  {
+    "id": 51,
+    "meaning": "La vérité",
+    "description": "Celui qui existe vraiment."
+  },
+  {
+    "id": 52,
+    "meaning": "Le fiduciaire",
+    "description": "Celui qui donne la satisfaction et se fie à lui."
+  },
+  {
+    "id": 53,
+    "meaning": "Les forts",
+    "description": "Celui avec la puissance complète."
+  },
+  {
+    "id": 54,
+    "meaning": "L'entreprise",
+    "description": "Celui avec une puissance extrême qui est sans interruption."
+  },
+  {
+    "id": 55,
+    "meaning": "L'ami protecteur",
+    "description": "Le soutien."
+  },
+  {
+    "id": 56,
+    "meaning": "Les louanges",
+    "description": "Celui qui mérite d'être loué."
+  },
+  {
+    "id": 57,
+    "meaning": "Le comptoir",
+    "description": "Celui qui compte les choses lui est connu."
+  },
+  {
+    "id": 58,
+    "meaning": "L'auteur",
+    "description": "Celui qui a commencé l'être humain."
+  },
+  {
+    "id": 59,
+    "meaning": "Le restaurateur",
+    "description": "Celui qui ramène les créatures après la mort."
+  },
+  {
+    "id": 60,
+    "meaning": "Celui qui donne la vie",
+    "description": "Celui qui a sorti un humain vivant du sperme qui n'a pas d'âme."
+  },
+  {
+    "id": 61,
+    "meaning": "Le porteur de la mort",
+    "description": "Celui qui rend les vivants morts."
+  },
+  {
+    "id": 62,
+    "meaning": "La vie éternelle",
+    "description": "Celui attribué avec une vie qui est différente de notre vie."
+  },
+  {
+    "id": 63,
+    "meaning": "L'autosubsistant",
+    "description": "Celui qui reste et ne finit pas."
+  },
+  {
+    "id": 64,
+    "meaning": "Le chercheur",
+    "description": "Les Rich qui ne sont jamais pauvres."
+  },
+  {
+    "id": 65,
+    "meaning": "Le Noble",
+    "description": "Celui qui est Majid."
+  },
+  {
+    "id": 66,
+    "meaning": "Celui",
+    "description": "Celui sans partenaire."
+  },
+  {
+    "id": 67,
+    "meaning": "L'unique",
+    "description": "Celui."
+  },
+  {
+    "id": 68,
+    "meaning": "L'Éternel",
+    "description": "Le Maître sur qui on se fie en matière."
+  },
+  {
+    "id": 69,
+    "meaning": "Les problèmes",
+    "description": "Celui attribué avec Pouvoir."
+  },
+  {
+    "id": 70,
+    "meaning": "Le Puissant",
+    "description": "Celui avec la Puissance parfaite que rien ne lui est refusé."
+  },
+  {
+    "id": 71,
+    "meaning": "L'Expediteur",
+    "description": "Celui qui met les choses dans leurs bons endroits."
+  },
+  {
+    "id": 72,
+    "meaning": "Le retardateur",
+    "description": "Il met les choses dans leur bon endroit."
+  },
+  {
+    "id": 73,
+    "meaning": "La première",
+    "description": "Celui dont l'existence est sans commencement."
+  },
+  {
+    "id": 74,
+    "meaning": "Le dernier",
+    "description": "Celui dont l'existence est sans fin."
+  },
+  {
+    "id": 75,
+    "meaning": "Le manifeste",
+    "description": "Celui que rien n'est au-dessus de Lui et que rien n'est sous Lui."
+  },
+  {
+    "id": 76,
+    "meaning": "Les cachés",
+    "description": "Celui que rien n'est au-dessus de Lui et que rien n'est sous Lui."
+  },
+  {
+    "id": 77,
+    "meaning": "Le gouverneur",
+    "description": "Celui qui possède et gère les choses."
+  },
+  {
+    "id": 78,
+    "meaning": "Les plus exaltés",
+    "description": "Celui qui est clair des attributs de la création."
+  },
+  {
+    "id": 79,
+    "meaning": "La source de la bonté",
+    "description": "Celui qui est bon envers Ses créatures."
+  },
+  {
+    "id": 80,
+    "meaning": "Acceptateur de la repentance",
+    "description": "Celui qui accorde la repentance à qui Il veut."
+  },
+  {
+    "id": 81,
+    "meaning": "Le vengeur",
+    "description": "Celui qui triomphe de ses ennemis."
+  },
+  {
+    "id": 82,
+    "meaning": "Le pardonneur",
+    "description": "Celui avec un grand pardon."
+  },
+  {
+    "id": 83,
+    "meaning": "La compassion",
+    "description": "Celui avec la miséricorde extrême."
+  },
+  {
+    "id": 84,
+    "meaning": "Propriétaire du Royaume",
+    "description": "Celui qui contrôle le Dominion et donne la domination à qui Il veut."
+  },
+  {
+    "id": 85,
+    "meaning": "Seigneur de la Majesté et du Bounty",
+    "description": "Celui qui mérite d'être exalté et non nié."
+  },
+  {
+    "id": 86,
+    "meaning": "L'équité",
+    "description": "Celui qui est juste dans son jugement."
+  },
+  {
+    "id": 87,
+    "meaning": "Le Rassembleur",
+    "description": "Celui qui rassemble les créatures un jour, il n'y a aucun doute."
+  },
+  {
+    "id": 88,
+    "meaning": "L'autosuffisant",
+    "description": "Celui qui n'a pas besoin de la création."
+  },
+  {
+    "id": 89,
+    "meaning": "L'enrichisseur",
+    "description": "Celui qui satisfait les nécessités des créatures."
+  },
+  {
+    "id": 90,
+    "meaning": "Le Détenteur",
+    "description": "Celui qui refuse."
+  },
+  {
+    "id": 91,
+    "meaning": "La détresse",
+    "description": "Celui qui fait du mal à qui Il veut."
+  },
+  {
+    "id": 92,
+    "meaning": "Le bienfaiteur",
+    "description": "Celui qui donne des bienfaits à qui Il veut."
+  },
+  {
+    "id": 93,
+    "meaning": "La Lumière",
+    "description": "Celui qui guide."
+  },
+  {
+    "id": 94,
+    "meaning": "Le Guide",
+    "description": "Celui qui guide."
+  },
+  {
+    "id": 95,
+    "meaning": "L'auteur",
+    "description": "Celui qui a créé la création et l'a formée sans aucun exemple précédent."
+  },
+  {
+    "id": 96,
+    "meaning": "L'éternité",
+    "description": "Celui que l'état de non-existence est impossible pour Lui."
+  },
+  {
+    "id": 97,
+    "meaning": "L'héritier",
+    "description": "Celui dont l'existence reste."
+  },
+  {
+    "id": 98,
+    "meaning": "Le Guide de la bonne voie",
+    "description": "Celui qui guide."
+  },
+  {
+    "id": 99,
+    "meaning": "Le patient",
+    "description": "Celui qui ne punit pas rapidement les pécheurs."
+  }
+]

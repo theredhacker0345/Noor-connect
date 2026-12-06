@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "pillars_1",
+    "question": "Quel est le premier pilier de l'Islam?",
+    "options": [
+      "prière (Prière)",
+      "Shahada (Déclaration de foi)",
+      "zakat (Charité)",
+      "Sciage"
+    ],
+    "explanation": "La Shahada (Déclaration de la foi) est le premier pilier: Allah et Muhammad est Son Messager.\""
+  },
+  {
+    "id": "quran_1",
+    "question": "Combien de sourates Coran?",
+    "options": [
+      "100",
+      "114",
+      "120",
+      "99"
+    ],
+    "explanation": "Les Coran contient 114 sourates (chapitres)."
+  },
+  {
+    "id": "prophets_1",
+    "question": "Qui était le premier prophète dans l'Islam ?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Adam (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Adam (AS) a été le premier prophète et le premier être humain créé par Allah."
+  },
+  {
+    "id": "prayer_1",
+    "question": "Combien de prières obligatoires y a-t-il en un jour?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "explanation": "Les musulmans sont tenus de prier 5 fois par jour : Fajr, Dhuhr, Asr, Maghrib et Isha."
+  },
+  {
+    "id": "ramadan_1",
+    "question": "Dans quel mois a été le Coran révélé ?",
+    "options": [
+      "Châssis",
+      "Dhul Hijjah",
+      "Ramadan",
+      "Muharram"
+    ],
+    "explanation": "Les Coran a été révélé au mois de Ramadan, en particulier sur Laylat al-Qadr."
+  },
+  {
+    "id": "history_1",
+    "question": "Quel est le nom de prophète Muhammad Première femme ?",
+    "options": [
+      "Aisha (RA)",
+      "Khadija (RA)",
+      "Fatimah (RA)",
+      "Hafsa (RA)"
+    ],
+    "explanation": "Khadija bint Khouwaylid (RA) était la première épouse de prophète Muhammad (PBUH)."
+  },
+  {
+    "id": "prayer_2",
+    "question": "Quelle direction les musulmans doivent - ils suivre pendant la prière?",
+    "options": [
+      "Est",
+      "Ouest",
+      "Vers Makkah (Qibla)",
+      "Nord"
+    ],
+    "explanation": "Les musulmans font face à la Kaaba à Makkah, connue sous le nom de direction Qibla."
+  },
+  {
+    "id": "angels_1",
+    "question": "Qui ange est - il responsable des révélations?",
+    "options": [
+      "Mikail",
+      "Israfil",
+      "Jibril (Gabriel)",
+      "Azrael"
+    ],
+    "explanation": "ange Jibril (Gabriel) livré Allah révélations aux prophètes."
+  },
+  {
+    "id": "quran_2",
+    "question": "Quelle est la sourate la plus courte Coran?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Ikhlas",
+      "Al-Kawthar",
+      "Une-Nas"
+    ],
+    "explanation": "Sourate Al-Kawthar est la sourate la plus courte avec seulement 3 versets."
+  },
+  {
+    "id": "pillars_2",
+    "question": "Qu'est-ce que Hajj?",
+    "options": [
+      "Prière quotidienne",
+      "Jeûne",
+      "Pèlerinage à Makkah",
+      "Organismes de bienfaisance"
+    ],
+    "explanation": "Hajj est le pèlerinage annuel à Makkah, requis une fois dans la vie pour les musulmans capables."
+  },
+  {
+    "id": "prophets_2",
+    "question": "Qui prophète a construit le Kaaba ?",
+    "options": [
+      "prophète Muhammad (PBUH)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Musa (AS)",
+      "prophète Isa (AS)"
+    ],
+    "explanation": "prophète Ibrahim (AS) et son fils Ismail (AS) ont construit la Kaaba."
+  },
+  {
+    "id": "quran_3",
+    "question": "Combien de juz (parties) est le Coran divisé en ?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "explanation": "Les Coran est divisé en 30 juz pour faciliter la lecture sur un mois."
+  },
+  {
+    "id": "prayer_3",
+    "question": "Quel est l'appel à la prière?",
+    "options": [
+      "prière",
+      "Adhan",
+      "Iqamah",
+      "Dua"
+    ],
+    "explanation": "L'Adhan est l'appel islamique à la prière annoncé cinq fois par jour."
+  },
+  {
+    "id": "ramadan_2",
+    "question": "Quelle est la nuit du pouvoir ?",
+    "options": [
+      "Laylat al-Qadr",
+      "Laylat al-Bara'ah",
+      "Laylat al-Miraj",
+      "Laylat al-Isra"
+    ],
+    "explanation": "Laylat al-Qadr (Nuit de puissance) est meilleur que mille mois."
+  },
+  {
+    "id": "angels_2",
+    "question": "Qui ange Sonnera-t-il la trompette au Jour du Jugement?",
+    "options": [
+      "Jibril",
+      "Mikail",
+      "Israfil",
+      "Azrael"
+    ],
+    "explanation": "ange Israfil est chargé de sonner la trompette (sur) au Jour du Jugement."
+  },
+  {
+    "id": "quran_4",
+    "question": "Quelle est la plus longue sourate dans le Coran?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Baqarah",
+      "Al-Imran",
+      "Une-Nisa"
+    ],
+    "explanation": "Sourate Al-Baqarah est la plus longue sourate avec 286 versets."
+  },
+  {
+    "id": "history_2",
+    "question": "Quelle année le Hijra (migration vers Madinah) a-t-il eu lieu?",
+    "options": [
+      "610 CE",
+      "622 CE",
+      "630 CE",
+      "632 CE"
+    ],
+    "explanation": "Le Hijra a eu lieu en 622, marquant le début du calendrier islamique."
+  },
+  {
+    "id": "pillars_3",
+    "question": "Quel pourcentage de la richesse est donné comme zakat?",
+    "options": [
+      "1 %",
+      "2,5 %",
+      "5%",
+      "10%"
+    ],
+    "explanation": "zakat représente 2,5 % de l'épargne et des actifs au-dessus du seuil de nisab."
+  },
+  {
+    "id": "prophets_3",
+    "question": "Combien de prophètes sont mentionnés dans le Coran?",
+    "options": [
+      "15",
+      "25",
+      "35",
+      "45"
+    ],
+    "explanation": "25 prophètes sont mentionnés par le nom dans le Coran."
+  },
+  {
+    "id": "prayer_4",
+    "question": "Que dit la prière après l'appel d'Adhan?",
+    "options": [
+      "prière",
+      "Iqamah",
+      "Dua",
+      "Witr"
+    ],
+    "explanation": "L'Iqama est l'appel qui indique que la prière est sur le point de commencer."
+  },
+  {
+    "id": "ramadan_3",
+    "question": "Quel est le repas mangé avant l'aube pendant le Ramadan appelé?",
+    "options": [
+      "Sitar",
+      "Sous-marin",
+      "Sahur",
+      "Dîner"
+    ],
+    "explanation": "Suhoor (ou Sahur) est le repas pré-dawn consommé avant le jeûne."
+  },
+  {
+    "id": "history_3",
+    "question": "Combien d'enfants ont fait prophète Muhammad Vraiment ?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "explanation": "prophète Muhammad (PBUH) avait 7 enfants: 3 fils et 4 filles."
+  },
+  {
+    "id": "angels_3",
+    "question": "Qui ange est responsable des phénomènes naturels?",
+    "options": [
+      "Jibril",
+      "Mikail",
+      "Israfil",
+      "Azrael"
+    ],
+    "explanation": "ange Mikail est responsable de phénomènes naturels comme la pluie et la subsistance."
+  },
+  {
+    "id": "quran_5",
+    "question": "Quelle sourate est connue comme \"Le Coeur du Coran\"?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Baqarah",
+      "Yassine",
+      "Ar-Rahman"
+    ],
+    "explanation": "Sourate Yasin est souvent appelé \"Le Cœur du Coran\" en raison de son importance."
+  },
+  {
+    "id": "pillars_4",
+    "question": "Pendant quel mois les musulmans exécutent-ils le Hajj?",
+    "options": [
+      "Ramadan",
+      "Châssis",
+      "Dhul Hijjah",
+      "Muharram"
+    ],
+    "explanation": "Hajj est exécuté pendant le mois de Dhul Hijjah, le 12e mois du calendrier islamique."
+  },
+  {
+    "id": "prophets_4",
+    "question": "Qui prophète est connu comme \"Khalilullah\" (Ami de Allah) ?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Isa (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Ibrahim (AS) est connu comme \"Khalilullah\" ou l'Ami de Allah."
+  },
+  {
+    "id": "prayer_5",
+    "question": "Quel est le nom de la prière volontaire?",
+    "options": [
+      "Wajib",
+      "Sunnah",
+      "Nafl",
+      "Fard"
+    ],
+    "explanation": "Les prières de Nafl sont des prières volontaires que les musulmans peuvent accomplir pour obtenir des récompenses supplémentaires."
+  },
+  {
+    "id": "ramadan_4",
+    "question": "Quelle est la prière spéciale faite pendant les nuits du Ramadan?",
+    "options": [
+      "Tahajjud",
+      "Tarawih",
+      "Witr",
+      "Isha"
+    ],
+    "explanation": "Tarawih prières sont des prières spéciales effectuées pendant les nuits de Ramadan après Isha."
+  },
+  {
+    "id": "history_4",
+    "question": "Quel était le nom de prophète Muhammad Mère ?",
+    "options": [
+      "Amina",
+      "Khadijah",
+      "Fatimah",
+      "Aisha"
+    ],
+    "explanation": "Amina bint Wahb était la mère de prophète Muhammad (PBUH)."
+  },
+  {
+    "id": "quran_6",
+    "question": "Qui sourate commence par \"Au nom de Allah, le Très Miséricordieux, le Très Miséricordieux ?",
+    "options": [
+      "Tous sauf un",
+      "Toutes les sourates",
+      "Seulement les sourates de Makki",
+      "Seulement les sourates de Madani"
+    ],
+    "explanation": "Toutes les sourates sauf Sourate At-Tawbah commencent par Bismillah."
+  },
+  {
+    "id": "quran_7",
+    "question": "Quel est le nom du chapitre qui ne commence pas avec Bismillah?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Baqarah",
+      "À Tawbah",
+      "Une-Nas"
+    ],
+    "explanation": "Sourate At-Tawbah (La repentance) est le seul chapitre qui ne commence pas avec Bismillah."
+  },
+  {
+    "id": "history_5",
+    "question": "Quel était le nom de prophète Muhammad Père ?",
+    "options": [
+      "Abdullah",
+      "Abu Talib",
+      "Abbas",
+      "Hamza"
+    ],
+    "explanation": "Abdullah ibn Abdul-Muttalib était le père de prophète Muhammad (PBUH)."
+  },
+  {
+    "id": "prophets_5",
+    "question": "Qui prophète ont parlé directement avec Allah sans intermédiaire ?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète Muhammad (PBUH)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Adam (AS)"
+    ],
+    "explanation": "prophète Musa (AS) a parlé directement avec Allah Au Mont Sinaï."
+  },
+  {
+    "id": "prayer_6",
+    "question": "Quelle est la prière faite lors d'une éclipse solaire?",
+    "options": [
+      "Kusuf",
+      "Khusuf",
+      "L'Istisqa",
+      "Tarawih"
+    ],
+    "explanation": "Salat al-Kusuf est la prière effectuée lors d'une éclipse solaire. Salat al-Khusuf est pour une éclipse lunaire."
+  },
+  {
+    "id": "ramadan_5",
+    "question": "Dans quelle nuit de Ramadan Laylat al-Qadr a été révélé pour la première fois ?",
+    "options": [
+      "21ème",
+      "23ème",
+      "27ème",
+      "29ème"
+    ],
+    "explanation": "Laylat al-Qadr est généralement considéré comme étant le 27e soir du Ramadan."
+  },
+  {
+    "id": "angels_4",
+    "question": "Qui ange Prendre des âmes au moment de la mort ?",
+    "options": [
+      "Jibril",
+      "Mikail",
+      "Israfil",
+      "Azrael"
+    ],
+    "explanation": "ange Azrael (Malak al-Mawt) est responsable de prendre des âmes au moment de la mort."
+  },
+  {
+    "id": "quran_8",
+    "question": "Combien de versets y a-t-il à Sourate Al-Baqarah ?",
+    "options": [
+      "200",
+      "286",
+      "300",
+      "350"
+    ],
+    "explanation": "Sourate Al-Baqarah contient 286 versets, ce qui en fait la plus longue sourate."
+  },
+  {
+    "id": "pillars_5",
+    "question": "Quel est le seuil de nisab pour zakat en or ?",
+    "options": [
+      "75 grammes",
+      "85 grammes",
+      "87,5 grammes",
+      "100 grammes"
+    ],
+    "explanation": "Le seuil de nisab pour zakat est de 87,5 grammes d'or ou sa valeur équivalente."
+  },
+  {
+    "id": "prophets_6",
+    "question": "Qui prophète On a donné le Zabur (Psaumes)?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète Dawud (AS)",
+      "prophète Isa (AS)",
+      "prophète M. Ibrahim (AS)"
+    ],
+    "explanation": "prophète Dawud (AS) a reçu le Zabur (Psaumes)."
+  },
+  {
+    "id": "prayer_7",
+    "question": "Qu'est - ce que la prière pour chercher des conseils?",
+    "options": [
+      "Istikhara",
+      "Hajat",
+      "Tahajjud",
+      "Witr"
+    ],
+    "explanation": "Salat al-Istikhara est la prière pour chercher Allah des conseils."
+  },
+  {
+    "id": "ramadan_6",
+    "question": "Quel est le terme islamique pour briser le jeûne?",
+    "options": [
+      "Sitar",
+      "Sous-marin",
+      "Fidiah",
+      "Kaffara"
+    ],
+    "explanation": "Sitar est le repas consommé pour briser le jeûne au coucher du soleil pendant le Ramadan."
+  },
+  {
+    "id": "history_6",
+    "question": "Quel était le nom de la grotte où prophète Muhammad (PBUH) a reçu la première révélation?",
+    "options": [
+      "Grotte de Hira",
+      "Cave de Thawr",
+      "Cave de Saur",
+      "Cave d'Uhud"
+    ],
+    "explanation": "Cave de Hira est où prophète Muhammad (PBUH) a reçu la première révélation."
+  },
+  {
+    "id": "quran_9",
+    "question": "Qui a révélé Coran à prophète Muhammad (PBUH) ?",
+    "options": [
+      "ange Jibril",
+      "ange Mikail",
+      "ange Israfil",
+      "Directement à partir Allah"
+    ],
+    "explanation": "ange Jibril (Gabriel) a révélé Coran à prophète Muhammad (PBUH) sur 23 ans."
+  },
+  {
+    "id": "pillars_6",
+    "question": "Quel est le terme islamique pour jeûner?",
+    "options": [
+      "zakat",
+      "Sciage",
+      "prière",
+      "Autres"
+    ],
+    "explanation": "Sawm est le terme arabe pour le jeûne, en particulier pendant le Ramadan."
+  },
+  {
+    "id": "prophets_7",
+    "question": "Qui prophète est connu comme \"Musa\" en Islam?",
+    "options": [
+      "Moïse",
+      "Abraham",
+      "Jésus",
+      "Noé"
+    ],
+    "explanation": "prophète Musa (AS) est le nom islamique de Moïse."
+  },
+  {
+    "id": "prayer_8",
+    "question": "Quelle est la première prière du jour?",
+    "options": [
+      "Fajr",
+      "Dhuhr",
+      "Sans objet",
+      "Maghrib"
+    ],
+    "explanation": "Fajr est la prière de l'aube, effectuée avant le lever du soleil."
+  },
+  {
+    "id": "ramadan_7",
+    "question": "Combien de jours dure le Ramadan ?",
+    "options": [
+      "29",
+      "30",
+      "31",
+      "28"
+    ],
+    "explanation": "Le ramadan dure 29 ou 30 jours selon le calendrier lunaire."
+  },
+  {
+    "id": "history_7",
+    "question": "Où l'a-t-on fait ? prophète Muhammad (PBUH) migrer vers ?",
+    "options": [
+      "Makkah",
+      "Madinah",
+      "Jérusalem",
+      "Bagdad"
+    ],
+    "explanation": "prophète Muhammad (PBUH) a migré de Makkah à Madinah en 622 CE."
+  },
+  {
+    "id": "angels_5",
+    "question": "Combien d'anges sont mentionnés par nom dans le Coran?",
+    "options": [
+      "4",
+      "7",
+      "10",
+      "12"
+    ],
+    "explanation": "Quatre anges sont mentionnés par leur nom dans le Coran: Jibril, Mikail, Israfil et Azrael."
+  },
+  {
+    "id": "quran_10",
+    "question": "Que signifie \"Bismillah\" ?",
+    "options": [
+      "Loué soit Allah",
+      "Au nom de Allah",
+      "Allah est génial",
+      "Il n'y a pas de dieu mais Allah"
+    ],
+    "explanation": "Bismillah signifie \"Au nom de Allah, le Très Miséricordieux, le Très Miséricordieux.\""
+  },
+  {
+    "id": "pillars_7",
+    "question": "Qui est exempté du jeûne pendant le Ramadan?",
+    "options": [
+      "Enfants",
+      "Sujets âgés",
+      "Voyageurs",
+      "Tous ces éléments"
+    ],
+    "explanation": "Les enfants, les personnes âgées, les malades, les femmes enceintes, les mères allaitantes et les voyageurs sont exemptés du jeûne."
+  },
+  {
+    "id": "prophets_8",
+    "question": "Qui prophète Tu pourrais parler aux animaux ?",
+    "options": [
+      "prophète Sulaiman (AS)",
+      "prophète Musa (AS)",
+      "prophète Isa (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Sulaiman (AS) a reçu la capacité de comprendre et de parler avec les animaux."
+  },
+  {
+    "id": "prayer_9",
+    "question": "Quelle est la prière de la congrégation?",
+    "options": [
+      "Jama'ah",
+      "Witr",
+      "Tahajjud",
+      "Nafl"
+    ],
+    "explanation": "La prière de Jama'ah est la prière de la congrégation dirigée par un imam."
+  },
+  {
+    "id": "ramadan_8",
+    "question": "Qu'est-ce que le terme islamique pour le repas avant le crépuscule?",
+    "options": [
+      "Sitar",
+      "Sous-marin",
+      "Sahur",
+      "Dîner"
+    ],
+    "explanation": "Suhoor est le repas mangé avant l'aube pendant le jeûne du Ramadan."
+  },
+  {
+    "id": "history_8",
+    "question": "Quelle a été la première bataille en Islam?",
+    "options": [
+      "Bataille de Badr",
+      "Bataille d'Uhud",
+      "Bataille de Khaybar",
+      "Bataille de Tabuk"
+    ],
+    "explanation": "La bataille de Badr a été la première bataille majeure en Islam, combattu en 624 CE."
+  },
+  {
+    "id": "angels_6",
+    "question": "Qui ange Les actes humains ?",
+    "options": [
+      "Kiraman Katibin",
+      "Jibril",
+      "Mikail",
+      "Israfil"
+    ],
+    "explanation": "Kiraman Katibin (Honorable Scribes) sont les anges qui enregistrent les actions humaines."
+  },
+  {
+    "id": "quran_11",
+    "question": "Quelle sourate s'appelle \"La Mère des Coran\"?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Baqarah",
+      "Al-Imran",
+      "Une-Nisa"
+    ],
+    "explanation": "Sourate Al-Fatiha s'appelle \"Umm al-Coran\" (Mère de la Coran)."
+  },
+  {
+    "id": "pillars_8",
+    "question": "Quelle est la compensation pour les jeûnes manqués?",
+    "options": [
+      "Fidiah",
+      "Kaffara",
+      "zakat",
+      "Sadaqah"
+    ],
+    "explanation": "Fidyah est la compensation pour les jeûnes manqués, habituellement nourrir une personne pauvre."
+  },
+  {
+    "id": "prophets_9",
+    "question": "Qui prophète est mentionné le plus dans le Coran?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Muhammad (PBUH)",
+      "prophète Isa (AS)"
+    ],
+    "explanation": "prophète Musa (AS) est mentionné le plus souvent dans le Coran."
+  },
+  {
+    "id": "prayer_10",
+    "question": "Quelle est la prière pour la pluie?",
+    "options": [
+      "L'Istisqa",
+      "Kusuf",
+      "Khusuf",
+      "Istikhara"
+    ],
+    "explanation": "Salat al-Istisqa est la prière pour la pluie pendant la sécheresse."
+  },
+  {
+    "id": "ramadan_9",
+    "question": "Quel est le terme islamique pour rompre rapidement avec les dates?",
+    "options": [
+      "Sitar",
+      "Sous-marin",
+      "Tamar",
+      "Rutab"
+    ],
+    "explanation": "Iftar est l'acte de briser le jeûne, traditionnellement avec des dates et de l'eau."
+  },
+  {
+    "id": "history_9",
+    "question": "Quelle année a-t-elle eue? prophète Muhammad (PBUH) est-ce que je passe ?",
+    "options": [
+      "622 CE",
+      "630 CE",
+      "632 CE",
+      "634 CE"
+    ],
+    "explanation": "prophète Muhammad (PBUH) est décédé en 632 CE à Madinah."
+  },
+  {
+    "id": "angels_7",
+    "question": "Qui ange questionner les âmes dans la tombe ?",
+    "options": [
+      "Munkar et Nakir",
+      "Jibril et Mikail",
+      "Israfil et Azrael",
+      "Ridwan et Malik"
+    ],
+    "explanation": "Munkar et Nakir sont les anges qui interrogent les âmes dans la tombe."
+  },
+  {
+    "id": "hadith_1",
+    "question": "Quel est le terme pour prophète Muhammad Dire ?",
+    "options": [
+      "hadith",
+      "Sunnah",
+      "Coran",
+      "Fiqh"
+    ],
+    "explanation": "hadith sont les paroles et les actions enregistrées de prophète Muhammad (PBUH)."
+  },
+  {
+    "id": "hadith_2",
+    "question": "Qui a compilé le plus authentique hadith La collecte ?",
+    "options": [
+      "Imam Bukhari",
+      "Imam musulman",
+      "Imam Tirmidhi",
+      "Imam Abu Dawud"
+    ],
+    "explanation": "Imam Bukhari a compilé Sahih al-Bukhari, considéré comme le plus authentique hadith recouvrement."
+  },
+  {
+    "id": "hadith_3",
+    "question": "Qu'est-ce que hadith \"Les actions sont jugées par des intentions\" enseigner?",
+    "options": [
+      "Importance des intentions",
+      "Valeur des actions",
+      "Nécessité de prier",
+      "Signification de la foi"
+    ],
+    "explanation": "Cette célèbre hadith souligne que l'intention derrière les actions détermine leur valeur."
+  },
+  {
+    "id": "hadith_4",
+    "question": "Combien d'authentiques hadith Il y a des collections ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "explanation": "Il y a six authentiques hadith collections connues sous le nom de \"Sihah Sittah\"."
+  },
+  {
+    "id": "hadith_5",
+    "question": "Quelle est la chaîne des narrateurs dans hadith Appelé ?",
+    "options": [
+      "Isnad",
+      "Matn",
+      "Sanad",
+      "Tarik"
+    ],
+    "explanation": "Isnad est la chaîne de narrateurs qui authentifie hadith."
+  },
+  {
+    "id": "islamic_terms_1",
+    "question": "Que signifie \"Taqwa\" en Islam ?",
+    "options": [
+      "Peur de Allah",
+      "Prière",
+      "Organismes de bienfaisance",
+      "Jeûne"
+    ],
+    "explanation": "Taqwa signifie la conscience de Dieu ou la peur de Allah, menant à un comportement juste."
+  },
+  {
+    "id": "islamic_terms_2",
+    "question": "Quelle est la signification de \"Insha\"Allah\"?",
+    "options": [
+      "Si Allah volontés",
+      "Merci Allah",
+      "Allah est génial",
+      "Il n'y a pas de dieu mais Allah"
+    ],
+    "explanation": "C'est vrai.Allah signifie \"Si Allah volontés\" ou \"Dieu veut\"."
+  },
+  {
+    "id": "quran_12",
+    "question": "Quelle sourate est connue comme \"l'Exordium\" ?",
+    "options": [
+      "Al-Fatiha",
+      "Al-Baqarah",
+      "Al-Ikhlas",
+      "Une-Nas"
+    ],
+    "explanation": "Sourate Al-Fatiha est également connu comme \"l'Exordium\" ou \"l'ouverture\"."
+  },
+  {
+    "id": "quran_13",
+    "question": "Combien y a-t-il de vers à la Sourate Al-Fatiha ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "explanation": "Sourate Al-Fatiha contient 7 versets et est récité dans chaque prière."
+  },
+  {
+    "id": "quran_14",
+    "question": "Quelle sourate s'appelle \"Les femmes\" ?",
+    "options": [
+      "Une-Nisa",
+      "Al-Baqarah",
+      "Al-Imran",
+      "Al-Ma'idah"
+    ],
+    "explanation": "Sourate An-Nisa signifie \"Les femmes\" et discute des droits des femmes et des lois familiales."
+  },
+  {
+    "id": "prophets_10",
+    "question": "Qui prophète a été avalé par une baleine ?",
+    "options": [
+      "prophète Yunus (AS)",
+      "prophète Musa (AS)",
+      "prophète NUH (AS)",
+      "prophète M. Ibrahim (AS)"
+    ],
+    "explanation": "prophète Yunus (AS) a été avalé par une baleine après avoir fui son peuple."
+  },
+  {
+    "id": "prophets_11",
+    "question": "Qui prophète Pourrait contrôler le vent ?",
+    "options": [
+      "prophète Sulaiman (AS)",
+      "prophète Musa (AS)",
+      "prophète Isa (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Sulaiman (AS) a reçu le contrôle du vent, des animaux et du jinn."
+  },
+  {
+    "id": "prophets_12",
+    "question": "Qui prophète Séparer la mer ?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Isa (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Musa (AS) a divisé la mer Rouge pour échapper à Pharaon."
+  },
+  {
+    "id": "prophets_13",
+    "question": "Qui prophète est né sans père ?",
+    "options": [
+      "prophète Isa (AS)",
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Adam (AS)"
+    ],
+    "explanation": "prophète Isa (AS) est né miraculeusement sans père."
+  },
+  {
+    "id": "prayer_11",
+    "question": "Quelle est la prière avant le lever du soleil?",
+    "options": [
+      "Fajr",
+      "Dhuhr",
+      "Sans objet",
+      "Maghrib"
+    ],
+    "explanation": "La prière fajr est effectuée avant le lever du soleil et est la première prière du jour."
+  },
+  {
+    "id": "prayer_12",
+    "question": "Comment s'appelle la prière de fin de nuit?",
+    "options": [
+      "Tahajjud",
+      "Witr",
+      "Isha",
+      "Tarawih"
+    ],
+    "explanation": "Tahajjud est la prière volontaire de fin de nuit effectuée après Isha."
+  },
+  {
+    "id": "prayer_13",
+    "question": "Combien de rakats sont dans la prière de Fajr ?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "La prière Fajr se compose de 2 rakats (unités de prière)."
+  },
+  {
+    "id": "prayer_14",
+    "question": "Quelle est la prière de la congrégation du vendredi?",
+    "options": [
+      "Jumu'ah",
+      "Aïd",
+      "Tarawih",
+      "Witr"
+    ],
+    "explanation": "La prière de Jumu'ah est la prière de la congrégation du vendredi qui remplace Dhuhr."
+  },
+  {
+    "id": "ramadan_10",
+    "question": "Quelle est la célébration après le Ramadan appelé?",
+    "options": [
+      "Aïd al-Fitr",
+      "Aïd al-Adha",
+      "Laylat al-Qadr",
+      "Ashura"
+    ],
+    "explanation": "Aid al-Fitr est le festival qui marque la fin du Ramadan."
+  },
+  {
+    "id": "ramadan_11",
+    "question": "Quelle est la nuit avant l'appel d'Eid ?",
+    "options": [
+      "Laylat al-Jaicha",
+      "Laylat al-Qadr",
+      "Laylat al-Bara'ah",
+      "Laylat al-Miraj"
+    ],
+    "explanation": "Laylat al-Jaicha (Nuit des récompenses) est la nuit précédant l'Aïd al-Fitr."
+  },
+  {
+    "id": "ramadan_12",
+    "question": "Quel est le nom du jeûne volontaire le lundi et le jeudi?",
+    "options": [
+      "Jeûne Sunnah",
+      "Jeûne Wajib",
+      "Jeûne de Nafl",
+      "Mustahabb jeûne"
+    ],
+    "explanation": "Le jeûne de Nafl comprend des jeûnes volontaires le lundi et le jeudi."
+  },
+  {
+    "id": "history_10",
+    "question": "Qui a été le premier Calife après prophète Muhammad (PBUH) ?",
+    "options": [
+      "Abu Bakr (RA)",
+      "Umar (RA)",
+      "Uthman (RA)",
+      "Ali (RA)"
+    ],
+    "explanation": "Abu Bakr (RA) a été le premier calife et compagnon le plus proche de prophète Muhammad (PBUH)."
+  },
+  {
+    "id": "history_11",
+    "question": "Quel calife était connu comme \"Al-Faruq\" ?",
+    "options": [
+      "Umar (RA)",
+      "Abu Bakr (RA)",
+      "Uthman (RA)",
+      "Ali (RA)"
+    ],
+    "explanation": "Umar (RA) était connu comme \"Al-Faruq\" signifiant \"celui qui distingue entre la vérité et le mensonge\"."
+  },
+  {
+    "id": "history_12",
+    "question": "Quel calife a compilé le Coran dans un livre ?",
+    "options": [
+      "Uthman (RA)",
+      "Abu Bakr (RA)",
+      "Umar (RA)",
+      "Ali (RA)"
+    ],
+    "explanation": "Uthman (RA) a normalisé et compilé les Coran dans un livre pendant son califat."
+  },
+  {
+    "id": "history_13",
+    "question": "Quel était le nom de prophète Muhammad Grand-père ?",
+    "options": [
+      "Abdul Muttalib",
+      "Abu Talib",
+      "Abbas",
+      "Hamza"
+    ],
+    "explanation": "Abdul Muttalib était le grand-père de prophète Muhammad Qui l'a élevé."
+  },
+  {
+    "id": "angels_8",
+    "question": "Qui ange garde les portes du Ciel ?",
+    "options": [
+      "Ridwan",
+      "Malik",
+      "Jibril",
+      "Mikail"
+    ],
+    "explanation": "ange Ridwan est le gardien des portes du Ciel."
+  },
+  {
+    "id": "angels_9",
+    "question": "Qui ange Vous gardez les portes de l'enfer ?",
+    "options": [
+      "Malik",
+      "Ridwan",
+      "Jibril",
+      "Mikail"
+    ],
+    "explanation": "ange Malik est le gardien des portes de l'Enfer."
+  },
+  {
+    "id": "angels_10",
+    "question": "Combien d'anges portent Allah Le Trône ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "explanation": "Quatre anges portent Allah Le Trône, le Jour du Jugement."
+  },
+  {
+    "id": "fiqh_1",
+    "question": "Comment s'appelle la jurisprudence islamique?",
+    "options": [
+      "Fiqh",
+      "La charia",
+      "Tafsir",
+      "hadith"
+    ],
+    "explanation": "Fiqh est la jurisprudence islamique ou la compréhension de la loi islamique."
+  },
+  {
+    "id": "fiqh_2",
+    "question": "Comment s'appelle la loi islamique?",
+    "options": [
+      "La charia",
+      "Fiqh",
+      "Tafsir",
+      "hadith"
+    ],
+    "explanation": "La charia est la loi islamique divine dérivée Coran et Sunnah."
+  },
+  {
+    "id": "fiqh_3",
+    "question": "Quelles sont les cinq écoles de droit islamique?",
+    "options": [
+      "Madhhabs",
+      "Sunnah",
+      "hadith",
+      "Tafsir"
+    ],
+    "explanation": "Les cinq Madhhabs sont Hanafi, Maliki, Shafi'i, Hanbali et Jafari."
+  },
+  {
+    "id": "fiqh_4",
+    "question": "Quel est le terme d'opinion juridique islamique?",
+    "options": [
+      "Fatwa",
+      "Hukm",
+      "Ijtihad",
+      "Qiyas"
+    ],
+    "explanation": "Un Fatwa est un avis juridique émis par des universitaires islamiques qualifiés."
+  },
+  {
+    "id": "calendar_1",
+    "question": "Combien de mois sont dans le calendrier islamique ?",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "13"
+    ],
+    "explanation": "Le calendrier islamique a 12 mois, similaire au calendrier grégorien."
+  },
+  {
+    "id": "calendar_2",
+    "question": "Quel mois vient après le Ramadan ?",
+    "options": [
+      "Châssis",
+      "Dhul Hijjah",
+      "Muharram",
+      "Safar"
+    ],
+    "explanation": "Shawwal est le 10ème mois et vient immédiatement après Ramadan."
+  },
+  {
+    "id": "calendar_3",
+    "question": "Quel est le premier mois du calendrier islamique?",
+    "options": [
+      "Muharram",
+      "Safar",
+      "Ramadan",
+      "Dhul Hijjah"
+    ],
+    "explanation": "Muharram est le premier mois du calendrier islamique."
+  },
+  {
+    "id": "calendar_4",
+    "question": "Quel mois islamique est connu sous le nom de \"Mois de Hajj\"?",
+    "options": [
+      "Dhul Hijjah",
+      "Ramadan",
+      "Muharram",
+      "Châssis"
+    ],
+    "explanation": "Dhul Hijjah est le 12e mois où Hajj est exécuté."
+  },
+  {
+    "id": "ethics_1",
+    "question": "Quel est le terme islamique de charité?",
+    "options": [
+      "Sadaqah",
+      "zakat",
+      "Waqf",
+      "Haram"
+    ],
+    "explanation": "La Sadaqah est une oeuvre de charité, alors que zakat est la charité obligatoire."
+  },
+  {
+    "id": "ethics_2",
+    "question": "Que signifie \"Halal\" ?",
+    "options": [
+      "Montant admissible",
+      "Interdit",
+      "Obligation",
+      "Recommandation"
+    ],
+    "explanation": "Halal signifie permis ou permis en Islam."
+  },
+  {
+    "id": "ethics_3",
+    "question": "Que veut dire \"Haram\" ?",
+    "options": [
+      "Interdit",
+      "Montant admissible",
+      "Obligation",
+      "Recommandation"
+    ],
+    "explanation": "Haram signifie interdit ou interdit en Islam."
+  },
+  {
+    "id": "ethics_4",
+    "question": "Quel est le terme islamique pour la modestie?",
+    "options": [
+      "Haya",
+      "Taqwa",
+      "Ihsan",
+      "Sabre"
+    ],
+    "explanation": "Haya est le concept islamique de modestie et de timidité."
+  },
+  {
+    "id": "quran_15",
+    "question": "Quel est l'art de Coran La récitation a appelé ?",
+    "options": [
+      "Tajweed",
+      "Tafsir",
+      "hadith",
+      "Fiqh"
+    ],
+    "explanation": "Tajweed est la prononciation et la récitation correctes du Coran."
+  },
+  {
+    "id": "quran_16",
+    "question": "Qu'est-ce que Coran Une interprétation appelée ?",
+    "options": [
+      "Tafsir",
+      "Tajweed",
+      "hadith",
+      "Fiqh"
+    ],
+    "explanation": "Tafsir est l'exégèse ou l'interprétation de Coran."
+  },
+  {
+    "id": "quran_17",
+    "question": "Quelle sourate porte le nom d'un fruit ?",
+    "options": [
+      "À TIN",
+      "Al-Baqarah",
+      "Al-Imran",
+      "Une-Nahl"
+    ],
+    "explanation": "Sourate At-Tin porte le nom du fruit de la figue."
+  },
+  {
+    "id": "quran_18",
+    "question": "Quelle sourate porte le nom d'un insecte ?",
+    "options": [
+      "Un-naml",
+      "Une-Nahl",
+      "Al-Fil",
+      "Al-Baqarah"
+    ],
+    "explanation": "La Sourate An-Naml porte le nom de la fourmi."
+  },
+  {
+    "id": "prophets_14",
+    "question": "Qui prophète a construit l'arche ?",
+    "options": [
+      "prophète NUH (AS)",
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Isa (AS)"
+    ],
+    "explanation": "prophète Nuh (AS) a construit l'arche pour survivre à la grande inondation."
+  },
+  {
+    "id": "prophets_15",
+    "question": "Qui prophète a été jeté dans le feu ?",
+    "options": [
+      "prophète M. Ibrahim (AS)",
+      "prophète Musa (AS)",
+      "prophète Isa (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Ibrahim (AS) a été mis au feu mais Allah l'a sauvé."
+  },
+  {
+    "id": "prophets_16",
+    "question": "Qui prophète Pourrait guérir les aveugles ?",
+    "options": [
+      "prophète Isa (AS)",
+      "prophète Musa (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète NUH (AS)"
+    ],
+    "explanation": "prophète Isa (AS) a reçu des miracles, y compris la guérison des aveugles."
+  },
+  {
+    "id": "places_1",
+    "question": "Comment s'appelle le cube noir de Makkah ?",
+    "options": [
+      "Kaaba",
+      "Masjid al-Haram",
+      "Masjid al-Nabawi",
+      "Dôme du Rocher"
+    ],
+    "explanation": "La Kaaba est le bâtiment cubique noir à Makkah que les musulmans affrontent pendant la prière."
+  },
+  {
+    "id": "places_2",
+    "question": "Qu'est-ce que prophète mosquée à Madinah a appelé ?",
+    "options": [
+      "Masjid al-Nabawi",
+      "Masjid al-Haram",
+      "Masjid al-Aqsa",
+      "Dôme du Rocher"
+    ],
+    "explanation": "Masjid al-Nabawi est le prophète mosquée à Madinah."
+  },
+  {
+    "id": "places_3",
+    "question": "Qu'est-ce que mosquée à Jérusalem a appelé ?",
+    "options": [
+      "Masjid al-Aqsa",
+      "Masjid al-Haram",
+      "Masjid al-Nabawi",
+      "Dôme du Rocher"
+    ],
+    "explanation": "Masjid al-Aqsa est le saint mosquée à Jérusalem."
+  },
+  {
+    "id": "names_1",
+    "question": "Que signifie \"Abdul\" en arabe ?",
+    "options": [
+      "Fonctionnaire",
+      "Fils de",
+      "Père de",
+      "Ami de"
+    ],
+    "explanation": "Abdul signifie \"serviteur de\" et est utilisé dans des noms comme Abdul Rahman (Servant du Miséricordieux)."
+  },
+  {
+    "id": "names_2",
+    "question": "Que signifie \"Ibn\" dans les noms arabes ?",
+    "options": [
+      "Fils de",
+      "Père de",
+      "Fonctionnaire",
+      "Ami de"
+    ],
+    "explanation": "Ibn signifie \"fils de\" dans les conventions de noms arabes."
+  },
+  {
+    "id": "beliefs_1",
+    "question": "Quelle est la croyance en la destinée divine?",
+    "options": [
+      "Qadar",
+      "Taqdir",
+      "Taqwa",
+      "Tawhid"
+    ],
+    "explanation": "Qadar est la croyance islamique dans le destin divin et la prédestination."
+  },
+  {
+    "id": "beliefs_2",
+    "question": "Quelle est la croyance en un Dieu appelé?",
+    "options": [
+      "Tawhid",
+      "Merde",
+      "Kufr",
+      "Iman"
+    ],
+    "explanation": "Tawhid est la croyance islamique fondamentale dans l'unité de Allah."
+  },
+  {
+    "id": "beliefs_3",
+    "question": "Quel est le contraire de Tawhid?",
+    "options": [
+      "Merde",
+      "Iman",
+      "Islam",
+      "Ihsan"
+    ],
+    "explanation": "Shirk est le péché d'associer des partenaires avec Allah, le contraire de Tawhid."
+  },
+  {
+    "id": "worship_1",
+    "question": "Quel est le lavage rituel avant l'appel de la prière?",
+    "options": [
+      "Wudu",
+      "Ghusl",
+      "Tayammum",
+      "Massah"
+    ],
+    "explanation": "Wudu est l'ablution ou le lavage rituel effectué avant la prière."
+  },
+  {
+    "id": "worship_2",
+    "question": "Comment s'appelle le lavage complet du corps?",
+    "options": [
+      "Ghusl",
+      "Wudu",
+      "Tayammum",
+      "Massah"
+    ],
+    "explanation": "Ghusl est le lavage complet requis après certains états d'impureté."
+  },
+  {
+    "id": "worship_3",
+    "question": "Comment s'appelle l'ablution sèche?",
+    "options": [
+      "Tayammum",
+      "Wudu",
+      "Ghusl",
+      "Massah"
+    ],
+    "explanation": "Tayammum est l'ablution sèche effectuée lorsque l'eau n'est pas disponible."
+  },
+  {
+    "id": "aqeedah_1",
+    "question": "Quelle est la signification de \"Aqeedah\"?",
+    "options": [
+      "Prière",
+      "Credo ou croyance",
+      "Organismes de bienfaisance",
+      "Jeûne"
+    ],
+    "explanation": "Aqeedah se réfère à la croyance islamique - les croyances fondamentales que chaque musulman détient."
+  },
+  {
+    "id": "aqeedah_2",
+    "question": "Combien de noms Allah (Asma ul-Husna) sont connus ?",
+    "options": [
+      "88",
+      "99",
+      "100",
+      "77"
+    ],
+    "explanation": "Allah a 99 beaux noms (Asma ul-Husna), comme mentionné dans le Coran et hadith."
+  },
+  {
+    "id": "aqeedah_3",
+    "question": "Quel est le plus grand péché de l'Islam selon Coran?",
+    "options": [
+      "Meurtre",
+      "Merde",
+      "Mensonges",
+      "Vol"
+    ],
+    "explanation": "Shirk (associés avec Allah) est le plus grand péché, comme Allah pardonne tous les péchés sauf le shirk."
+  },
+  {
+    "id": "aqeedah_4",
+    "question": "Qu'est-ce que Ihsan ?",
+    "options": [
+      "Jeûne",
+      "Adorez comme si vous voyez Allah",
+      "Donner de la charité",
+      "Lecture Coran"
+    ],
+    "explanation": "Ihsan signifie adorer Allah comme si vous le voyez, et si vous ne le voyez pas, sachant qu'Il vous voit."
+  },
+  {
+    "id": "aqeedah_5",
+    "question": "Quelle est la première obligation pour un musulman?",
+    "options": [
+      "Prière",
+      "Jeûne",
+      "La Shahada",
+      "Autres"
+    ],
+    "explanation": "La première obligation est la Shahada — témoigner qu'il n'y a pas de dieu mais Allah et Muhammad est Son Messager."
+  },
+  {
+    "id": "aqeedah_6",
+    "question": "Quels sont les six articles de foi en l'islam?",
+    "options": [
+      "5 piliers",
+      "6 articles",
+      "7 articles",
+      "4 articles"
+    ],
+    "explanation": "Les six articles sont: Allah, Ses anges, Ses livres, Ses messagers, le Jour du Jugement, et le décret divin."
+  },
+  {
+    "id": "aqeedah_7",
+    "question": "Que veut dire \"Ar-Rahman\" ?",
+    "options": [
+      "La connaissance",
+      "Les plus gracieuses",
+      "Le Tout-Puissant",
+      "Le juste"
+    ],
+    "explanation": "Ar-Rahman signifie \"Le Très Miséricordieux\" Allah les attributs les plus fréquents Coran."
+  },
+  {
+    "id": "aqeedah_8",
+    "question": "Lequel n'est PAS un des noms de Allah?",
+    "options": [
+      "Al-Hafiz",
+      "Al-Qahhar",
+      "Al-Mutakabbir",
+      "Al-Rauf"
+    ],
+    "explanation": "Al-Mutakabbir (Le Suprême/Le Majestic) est un nom de Allah. Tous les quatre sont en fait des noms valides — cette question teste une connaissance plus approfondie."
+  },
+  {
+    "id": "seerah_1",
+    "question": "L'année prophète Muhammad Née ?",
+    "options": [
+      "570 CE",
+      "571 CE",
+      "572 CE",
+      "569 CE"
+    ],
+    "explanation": "Les prophète est né dans l'année de l'éléphant, environ 570 CE à Makkah."
+  },
+  {
+    "id": "seerah_2",
+    "question": "Quelle était la profession de prophète Muhammad Avant la prophétie ?",
+    "options": [
+      "Éleveur",
+      "Shepherd et Merchant",
+      "Charpentier",
+      "Meurtres"
+    ],
+    "explanation": "Les prophète travailla comme berger dans sa jeunesse et plus tard comme marchand entre Makkah et la Syrie."
+  },
+  {
+    "id": "seerah_3",
+    "question": "Quel âge avait-il ? prophète Muhammad Quand il a reçu la première révélation ?",
+    "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "explanation": "Les prophète avait 40 ans quand ange Jibril est arrivé à lui pour la première fois dans la grotte de Hira."
+  },
+  {
+    "id": "seerah_4",
+    "question": "Combien d'années les prophète passer à appeler l'Islam à Makkah ?",
+    "options": [
+      "10 ans",
+      "13 ans",
+      "15 ans",
+      "20 ans"
+    ],
+    "explanation": "Les prophète a passé 13 ans à prêcher à Makkah avant de migrer vers Madina."
+  },
+  {
+    "id": "seerah_5",
+    "question": "Qui a été le premier homme à accepter l'islam?",
+    "options": [
+      "Umar ibn al-Khattab (RA)",
+      "Abu Bakr as-Siddiq (RA)",
+      "Ali ibn Abi Talib (RA)",
+      "Hamza (RA)"
+    ],
+    "explanation": "Ali ibn Abi Talib (RA) a été le premier homme à accepter l'islam à l'âge de 10 ans."
+  },
+  {
+    "id": "seerah_6",
+    "question": "Quel était le nom de la première migration des musulmans?",
+    "options": [
+      "Migration vers Madinah",
+      "Migration vers l'Abyssinie",
+      "Migration vers Ta'if",
+      "Migration vers la Syrie"
+    ],
+    "explanation": "La première migration (Hijra) a été vers Abyssinia (Éthiopie) où le roi chrétien Negus a accordé la protection."
+  },
+  {
+    "id": "seerah_7",
+    "question": "Quelle année a eu lieu la bataille de Badr ?",
+    "options": [
+      "622 CE",
+      "624 CE",
+      "625 CE",
+      "630 CE"
+    ],
+    "explanation": "La bataille de Badr a eu lieu en 2 AH (624 CE), la première bataille majeure en Islam."
+  },
+  {
+    "id": "seerah_8",
+    "question": "Quel traité a été signé entre les musulmans et les Quraysh en 628?",
+    "options": [
+      "Traité de Hudaibiya",
+      "Engagement de Aqaba",
+      "Engagement de Ridwan",
+      "Constitution de Madinah"
+    ],
+    "explanation": "Le traité de Hudaibiya était un accord de paix de 10 ans entre les musulmans et les Quraysh."
+  },
+  {
+    "id": "seerah_9",
+    "question": "Dans laquelle la bataille était la prophète Blessé ?",
+    "options": [
+      "Moins",
+      "Uhud",
+      "Khandaq",
+      "Châssis"
+    ],
+    "explanation": "Dans la bataille d'Uhud, prophète a été blessé quand une pierre a frappé son visage et sa dent a été cassée."
+  },
+  {
+    "id": "seerah_10",
+    "question": "Comment s'appelait le Sermon d'Adieu ?",
+    "options": [
+      "Khutbat al-Wada'",
+      "Khutbat al-Jumu'ah",
+      "Sermon du Mont",
+      "Adresse finale"
+    ],
+    "explanation": "Le Sermon d'Adieu (Khutbat al-Wada') a été livré par le prophète lors de son dernier Hajj en 632 CE."
+  },
+  {
+    "id": "sahabah_1",
+    "question": "Qui était connu comme \"As-Siddiq\" (Le Vrai) ?",
+    "options": [
+      "Umar (RA)",
+      "Abu Bakr (RA)",
+      "Uthman (RA)",
+      "Ali (RA)"
+    ],
+    "explanation": "Abu Bakr (RA) a reçu le titre \"As-Siddiq\" parce qu'il a affirmé l'Isra et Miraj sans hésitation."
+  },
+  {
+    "id": "sahabah_2",
+    "question": "Qui était le deuxième calife de l'Islam ?",
+    "options": [
+      "Abu Bakr (RA)",
+      "Umar ibn al-Khattab (RA)",
+      "Uthman ibn Affan (RA)",
+      "Ali ibn Abi Talib (RA)"
+    ],
+    "explanation": "Umar ibn al-Khattab (RA) a été le deuxième calife, de 634 à 644 CE."
+  },
+  {
+    "id": "sahabah_3",
+    "question": "Qui a compilé Coran dans un seul livre ?",
+    "options": [
+      "Abu Bakr (RA)",
+      "Umar (RA)",
+      "Uthman (RA)",
+      "Ali (RA)"
+    ],
+    "explanation": "Uthman ibn Affan (RA) a normalisé le texte coranique et a compilé le mushaf officiel."
+  },
+  {
+    "id": "sahabah_4",
+    "question": "Qui a été le premier enfant à accepter l'islam?",
+    "options": [
+      "Hasan ibn Ali",
+      "Ali ibn Abi Talib",
+      "Abdullah ibn Umar",
+      "Anas ibn Malik"
+    ],
+    "explanation": "Ali ibn Abi Talib (RA) a été le premier enfant à accepter l'islam, à l'âge de 10 ans."
+  },
+  {
+    "id": "sahabah_5",
+    "question": "Qui était connu comme \"L'Épée de Allah\"?",
+    "options": [
+      "Hamza (RA)",
+      "Khalid ibn al-Walid (RA)",
+      "Sa'd ibn Abi Waqqas (RA)",
+      "Abu Ubaidah (RA)"
+    ],
+    "explanation": "Khalid ibn al-Walid (RA) a reçu le titre \"Saifullah\" (Épée de Allah) par prophète."
+  },
+  {
+    "id": "sahabah_6",
+    "question": "Qui a été la première femme à accepter l'islam?",
+    "options": [
+      "Aisha (RA)",
+      "Khadija (RA)",
+      "Fatimah (RA)",
+      "Sumayyah (RA)"
+    ],
+    "explanation": "Khadija bint Khouwaylid (RA) a été la première personne à accepter l'islam, hommes et femmes."
+  },
+  {
+    "id": "sahabah_7",
+    "question": "Qui a été le premier martyr en Islam?",
+    "options": [
+      "Bilal (RA)",
+      "Sumayyah (RA)",
+      "Yasir (RA)",
+      "Khadija (RA)"
+    ],
+    "explanation": "Sumayyah bint Khayyat (RA) a été le premier martyr en Islam, tué par Abu Jahl pour sa foi."
+  },
+  {
+    "id": "sahabah_8",
+    "question": "Combien de personnes faisaient partie du groupe qui a migré en Abyssinie ?",
+    "options": [
+      "11 hommes et 4 femmes",
+      "15 hommes et 5 femmes",
+      "12 hommes et 4 femmes",
+      "10 hommes et 6 femmes"
+    ],
+    "explanation": "La première migration vers l'Abyssinie était composée de 11 hommes et 4 femmes, dirigés par Jafar ibn Abi Talib (RA)."
+  },
+  {
+    "id": "tafsir_1",
+    "question": "Que signifie littéralement \"Tafsir\" ?",
+    "options": [
+      "Pour lire",
+      "Expliquer ou interpréter",
+      "Mémoriser",
+      "Pour réciter"
+    ],
+    "explanation": "Tafsir signifie littéralement explication ou interprétation, se référant à l'exégèse coranique."
+  },
+  {
+    "id": "tafsir_2",
+    "question": "Quel est le Tafsir le plus célèbre des Coran?",
+    "options": [
+      "Tafsir al-Jalayn",
+      "Tafsir Ibn Kathir",
+      "Tafsir al-Tabari",
+      "Tafsir al-Qurtubi"
+    ],
+    "explanation": "Tafsir Ibn Kathir est l'un des commentaires coraniques les plus largement utilisés et respectés."
+  },
+  {
+    "id": "tafsir_3",
+    "question": "Quelles sont les sourates Makki et Madani classées par?",
+    "options": [
+      "Durée de la sourate",
+      "Temps et lieu de la révélation",
+      "Nombre de versets",
+      "Thème de la sourah"
+    ],
+    "explanation": "Les sourates de Makki ont été révélées avant les Hijra à Makka, et les sourates de Madani ont été révélées après à Madina."
+  },
+  {
+    "id": "tafsir_4",
+    "question": "Quelle est la signification littérale de « Sourate » ?",
+    "options": [
+      "Chapitre",
+      "Classement ou élévation",
+      "Livre",
+      "Chapitre"
+    ],
+    "explanation": "La sourate signifie littéralement « rang » ou « élévation » en arabe, en référence au statut élevé de chaque chapitre."
+  },
+  {
+    "id": "tafsir_5",
+    "question": "Que signifie \"Muhkam\" ayat ?",
+    "options": [
+      "Versets clairs et sans ambiguïté",
+      "Versets abrogés",
+      "Versets métaphoriques",
+      "Versets courts"
+    ],
+    "explanation": "Les versets de Muhkam sont clairs et sans ambiguïté, formant le fondement de la loi et de la croyance islamiques."
+  },
+  {
+    "id": "tafsir_6",
+    "question": "Qui a été le premier Mufassir (commentateur) Coran?",
+    "options": [
+      "Ibn Abbas (RA)",
+      "Ali ibn Abi Talib (RA)",
+      "Abdullah ibn Mas'ud (RA)",
+      "Les prophète Muhammad (PBUH)"
+    ],
+    "explanation": "Le premier et primaire Mufassir était le prophète Muhammad (PBUH) lui-même, comme il a expliqué Coran à ses compagnons."
+  },
+  {
+    "id": "fiqh_1",
+    "question": "Que signifie littéralement \"Fiqh\" ?",
+    "options": [
+      "Connaissance",
+      "Comprendre",
+      "Décision",
+      "L'adoration"
+    ],
+    "explanation": "Fiqh signifie littéralement \"comprendre\" et renvoie à la jurisprudence islamique dérivée de Coran et Sunnah."
+  },
+  {
+    "id": "fiqh_2",
+    "question": "Quelles sont les quatre sources principales de Fiqh?",
+    "options": [
+      "Coran, Sunnah, Ijma, Qiyas",
+      "Coran, hadith, Jeûne, Prière",
+      "Sunnah, Charité, Hajj, zakat",
+      "Coran, Tafsir, Fiqh, Iman"
+    ],
+    "explanation": "Les quatre sources sont les suivantes : Coran, Sunnah, Ijma (consensus) et Qiyas (raisonanalogie)."
+  },
+  {
+    "id": "fiqh_3",
+    "question": "Combien de jugements Fiqh y a-t-il en droit islamique ?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "explanation": "Les cinq arrêts (Ahkam al-Khamsa) sont les suivants : Fard (obligatoire), Sunna (recommandé), Moubah (recommandable), Makruh (détesté), Haram (interdit)."
+  },
+  {
+    "id": "fiqh_4",
+    "question": "Quel acte est considéré comme \"Fard Kifayah\" ?",
+    "options": [
+      "Jeûne au Ramadan",
+      "Prière de Janazah (funérail)",
+      "Cinq prières quotidiennes",
+      "zakat"
+    ],
+    "explanation": "Fard Kifayah est une obligation communautaire — si certains l'accomplissent, le reste est absolue. La prière de Janaza est un exemple."
+  },
+  {
+    "id": "fiqh_5",
+    "question": "Que signifie \"Qiyas\" dans Fiqh ?",
+    "options": [
+      "Consensus des universitaires",
+      "Déduction analogue",
+      "Opinion individuelle",
+      "Tradition"
+    ],
+    "explanation": "Qiyas est un raisonnement analogique: appliquer une décision établie à une nouvelle affaire ayant une cause similaire."
+  },
+  {
+    "id": "fiqh_6",
+    "question": "Combien d'écoles de Fiqh (Madhahib) sont largement suivies aujourd'hui?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "Quatre grandes écoles sunnites : Hanafi, Maliki, Shafi'i et Hanbali. Jafari est la principale école chiite."
+  },
+  {
+    "id": "arabic_1",
+    "question": "Combien de lettres sont en alphabet arabe ?",
+    "options": [
+      "26",
+      "28",
+      "30",
+      "24"
+    ],
+    "explanation": "L'alphabet arabe se compose de 28 lettres."
+  },
+  {
+    "id": "arabic_2",
+    "question": "Quelle direction est écrite en arabe?",
+    "options": [
+      "De gauche à droite",
+      "De droite à gauche",
+      "De haut en bas",
+      "Dans les deux sens"
+    ],
+    "explanation": "L'arabe est écrit et lu de droite à gauche."
+  },
+  {
+    "id": "arabic_3",
+    "question": "Que signifie \"Jazakallah Khair\" ?",
+    "options": [
+      "Allah est génial",
+      "Mai Allah vous récompenser avec bonté",
+      "Que la paix soit sur vous",
+      "Au nom de Allah"
+    ],
+    "explanation": "Jazakallah Khair signifie \"mai Allah Récompensez-vous avec bonté\" — une expression commune de remerciements."
+  },
+  {
+    "id": "arabic_4",
+    "question": "Quelle est la signification de \"Masha Allah\"?",
+    "options": [
+      "Si Allah volontés",
+      "Allah l'a voulu",
+      "Allah est génial",
+      "Grâce à Allah"
+    ],
+    "explanation": "Masha Allah signifie \"Allah a voulu » — a dit exprimer sa reconnaissance pour quelque chose de bon."
+  },
+  {
+    "id": "arabic_5",
+    "question": "Quel est le mot arabe pour \"cœur\" ?",
+    "options": [
+      "Aql",
+      "Qalb",
+      "La ruh",
+      "Nafs"
+    ],
+    "explanation": "Qalb signifie cœur en arabe."
+  },
+  {
+    "id": "arabic_6",
+    "question": "Qu'est-ce que \"Alhamdulillah\" traduit littéralement ?",
+    "options": [
+      "Allah est génial",
+      "Toute louange appartient à Allah",
+      "Il n'y a pas de dieu mais Allah",
+      "Allah est le meilleur"
+    ],
+    "explanation": "Alhamdulillah signifie littéralement \"Toute louange appartient à Allah.\""
+  },
+  {
+    "id": "hadith_1",
+    "question": "Quel est le livre le plus authentique de hadith?",
+    "options": [
+      "Sahih Musulman",
+      "Sahih Bukhari",
+      "Sunan Abu Dawud",
+      "Sunan Ibn Majah"
+    ],
+    "explanation": "Sahih Bukhari est considéré comme le livre le plus authentique après le Coran."
+  },
+  {
+    "id": "hadith_2",
+    "question": "Qu'est-ce qu'un Sahih ? hadith?",
+    "options": [
+      "Faible hadith",
+      "Authentique hadith",
+      "Fabriqué hadith",
+      "Bonne hadith"
+    ],
+    "explanation": "Un Sahih hadith est un avec une chaîne ininterrompue de narrateurs fiables et aucune contradiction."
+  },
+  {
+    "id": "hadith_3",
+    "question": "Qui a compilé Sahih Bukhari ?",
+    "options": [
+      "Islamique ibn al-Hajjaj",
+      "Muhammad Al-Bukhari",
+      "Abu Dawud",
+      "Al-Tirmidhi"
+    ],
+    "explanation": "Imam Muhammad ibn Ismail al-Bukhari a compilé la collection Sahih Bukhari."
+  },
+  {
+    "id": "hadith_4",
+    "question": "Combien hadith Vous êtes à Sahih Bukhari ?",
+    "options": [
+      "Environ 4 000",
+      "Environ 7 275",
+      "Environ 3 000",
+      "Environ 10 000"
+    ],
+    "explanation": "Sahih Bukhari contient environ 7 275 hadith (y compris les répétitions)."
+  },
+  {
+    "id": "quran_11",
+    "question": "Quelle sourate est connue comme la \"Mère du Livre\" (Umm al-Kitab)?",
+    "options": [
+      "Al-Baqarah",
+      "Al-Fatiha",
+      "Al-Ikhlas",
+      "Yassine"
+    ],
+    "explanation": "Sourate Al-Fatiha est appelé Umm al-Kitab (Mère du Livre) parce qu'il résume le Coran."
+  },
+  {
+    "id": "quran_12",
+    "question": "Combien de versets a Sourate Al-Fatiha ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "explanation": "Sourate Al-Fatiha contient 7 versets et est le chapitre le plus récité dans le Coran."
+  },
+  {
+    "id": "pillars_7",
+    "question": "Qu'est-ce que Shahada ?",
+    "options": [
+      "Prière",
+      "Déclaration de foi",
+      "Organismes de bienfaisance",
+      "Jeûne"
+    ],
+    "explanation": "Shahada est la déclaration: \"Je rends témoignage qu'il n'y a pas de dieu, mais Allah et Muhammad est son serviteur et son messager.\""
+  },
+  {
+    "id": "prayer_9",
+    "question": "Comment s'appelle la prière de nuit?",
+    "options": [
+      "Tarawih",
+      "Tahajjud",
+      "Witr",
+      "Isha"
+    ],
+    "explanation": "Tahajjud est la prière volontaire de nuit effectuée après le réveil du sommeil."
+  },
+  {
+    "id": "prophets_8",
+    "question": "Qui prophète a été avalé par une baleine ?",
+    "options": [
+      "prophète Musa (AS)",
+      "prophète Yunus (AS)",
+      "prophète NUH (AS)",
+      "prophète Yusuf (AS)"
+    ],
+    "explanation": "prophète Yunus (Jonah) (AS) a été avalé par une baleine et prié pour Allah de son ventre."
+  },
+  {
+    "id": "ramadan_8",
+    "question": "Qui est exempté du jeûne au Ramadan?",
+    "options": [
+      "Enfants seulement",
+      "Voyageurs, malades, personnes âgées et femmes enceintes",
+      "Seulement les personnes âgées",
+      "Seuls les voyageurs"
+    ],
+    "explanation": "Les voyageurs, les malades, les personnes âgées, les femmes enceintes ou allaitantes et les enfants sont exemptés du jeûne."
+  },
+  {
+    "id": "vq_quran_1",
+    "question": "Quelle sourate doit être récitée dans chaque rakat de chaque prière ?",
+    "options": [
+      "Sourate Al-Ikhlas",
+      "Sourate Al-Fatiha",
+      "Sourate Al-Baqarah",
+      "Sourate Al-Mulk"
+    ],
+    "explanation": "Les prophète (PBUH) a dit: «Il n'y a pas de prière pour celui qui ne récite pas Al-Fatiha» (Bukhari 756, Muslim 394)."
+  },
+  {
+    "id": "vq_quran_2",
+    "question": "Quelle sourate prophète (PBUH) dit égale un tiers du Coran?",
+    "options": [
+      "Sourate Ya-Sin",
+      "Sourate Al-Kafirun",
+      "Sourate Al-Ikhlas",
+      "Sourate An-Nas"
+    ],
+    "explanation": "Les prophète (PBUH) dit que Sourate Al-Ikhlas est égal à un tiers du Coran (Bukhari 5013), parce que ça résume Tawhid."
+  },
+  {
+    "id": "vq_quran_3",
+    "question": "Quelle sourate est connue pour protéger du châtiment de la tombe?",
+    "options": [
+      "Sourate Al-Mulk",
+      "Sourate Ar-Rahman",
+      "Sourate Al-Waqiah",
+      "Sourate Yasin"
+    ],
+    "explanation": "Les prophète (PBUH) dit Sourate Tabarak (Al-Mulk) est le protecteur du châtiment de la tombe (Tirmidhi 2891 - hasan)."
+  },
+  {
+    "id": "vq_quran_4",
+    "question": "Combien de sourates des Coran commencer par les lettres séparées (Muqatta'at) comme Alif-Lam-Mim?",
+    "options": [
+      "14",
+      "22",
+      "29",
+      "33"
+    ],
+    "explanation": "Exactement 29 sourates commencent par les lettres abrégées (Muqatta'at), d'Al-Baqarah (Alif-Lam-Mim) à Al-Qalam (Nun)."
+  },
+  {
+    "id": "vq_quran_5",
+    "question": "Quelle sourate parle de la conversation entre Sulaiman (AS) et une fourmi?",
+    "options": [
+      "Sourate An-Naml",
+      "Sourate Al-Ankabut",
+      "Sourate An-Nahl",
+      "Sourate Al-Fil"
+    ],
+    "explanation": "Sourate An-Naml (La fourmi) raconte comment Sulaiman (AS) sourit aux mots de la fourmi (Coran 27:18-19)."
+  },
+  {
+    "id": "vq_quran_6",
+    "question": "Dans quelle sourate est trouvé Ayat al-Kursi?",
+    "options": [
+      "Sourate Al-Imran",
+      "Sourate An-Nur",
+      "Sourate Al-Baqarah",
+      "Sourate Al-Araf"
+    ],
+    "explanation": "Ayat al-Kursi (le verset du Trône) est le verset 255 de Sourate Al-Baqara, le plus grand verset du Coran (musulmans 810)."
+  },
+  {
+    "id": "vq_quran_7",
+    "question": "Quel a été le premier mot du Coran être révélé?",
+    "options": [
+      "Sabbih (Glorifier)",
+      "Qul (Say)",
+      "Iqra (Lire)",
+      "Alhamdu (Lève-toi)"
+    ],
+    "explanation": "Les premiers versets révélés étaient \"Iqra bismi rabbinka...\" (Lire, au nom de votre Seigneur) - Sourate Al-Alaq 96:1 (Bukhari 3)."
+  },
+  {
+    "id": "vq_quran_8",
+    "question": "Sur environ combien d'années Coran révélé ?",
+    "options": [
+      "10 ans",
+      "13 ans",
+      "23 ans",
+      "40 ans"
+    ],
+    "explanation": "Les Coran a été révélé sur environ 23 ans: 13 ans à Makkah et 10 ans à Madinah."
+  },
+  {
+    "id": "vq_hadith_1",
+    "question": "Qui a compilé Sahih Muslim ?",
+    "options": [
+      "Imam Muslim ibn al-Hajjaj",
+      "Imam Malik ibn Anas",
+      "Imam Ahmad ibn Hanbal",
+      "Imam At-Tirmidhi"
+    ],
+    "explanation": "Sahih Muslim a été compilé par l'Imam Muslim ibn al-Hajjaj (d. 261 AH), considéré comme le deuxième plus authentique hadith recouvrement."
+  },
+  {
+    "id": "vq_hadith_2",
+    "question": "Que signifie littéralement le mot \"Sunnah\" ?",
+    "options": [
+      "Un chemin ou un chemin",
+      "Un livre sacré",
+      "Un ordre religieux",
+      "Un lieu saint"
+    ],
+    "explanation": "Sunnah signifie littéralement un chemin, chemin, ou cours de conduite - la pratique du prophète (PBUH)."
+  },
+  {
+    "id": "vq_hadith_3",
+    "question": "Combien de collections constituent le \"Kutub al-Sittah\" (les six livres de hadith) ?",
+    "options": [
+      "Quatre",
+      "Cinq",
+      "Six",
+      "Sept"
+    ],
+    "explanation": "Les six livres sont : Sahih Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami' At-Tirmidhi, Sunan An-Nasa'i et Sunan Ibn Majah."
+  },
+  {
+    "id": "vq_hadith_4",
+    "question": "Quel livre célèbre de hadith L'imam Malik a-t-il écrit ?",
+    "options": [
+      "Al-Mouwatta",
+      "Musnad Ahmad",
+      "Sunan Abu Dawud",
+      "Riyad comme-Salihine"
+    ],
+    "explanation": "Al-Muwatta est la première collection écrite d'Imam Malik hadith et la loi islamique, loué comme \"le livre le plus sain sur la terre après le Coran\"par Imam Ash-Shafi'i."
+  },
+  {
+    "id": "vq_hadith_5",
+    "question": "Qu'est-ce qu'un \"Da'if\" hadith Sérieusement ?",
+    "options": [
+      "Une authentique hadith",
+      "Un faible hadith",
+      "Une fabrication hadith",
+      "Un arrêt hadith"
+    ],
+    "explanation": "Da'if signifie faible - un hadith dont la chaîne de narrateurs ou de texte ne remplit pas les conditions d'authenticité."
+  },
+  {
+    "id": "vq_prayer_1",
+    "question": "Combien de rakats obligatoires dans la prière de Maghrib?",
+    "options": [
+      "Deux",
+      "Trois",
+      "Quatre",
+      "Cinq"
+    ],
+    "explanation": "Maghrib se compose de trois rakats obligatoires, prié immédiatement après le coucher du soleil."
+  },
+  {
+    "id": "vq_prayer_2",
+    "question": "Quelle prière volontaire a un nombre impair de rakats et est effectuée après Isha?",
+    "options": [
+      "Duha",
+      "Witr",
+      "Tahajjud",
+      "Tasbeeh"
+    ],
+    "explanation": "Witr signifie littéralement \"nombre od\" - il est exécuté après la prière d'Isha avec un, trois, cinq, ou plus de rakats étranges."
+  },
+  {
+    "id": "vq_prayer_3",
+    "question": "Combien de takbirs (Allahu Akbar) sont dits dans la prière des funérailles (Janazah)?",
+    "options": [
+      "Deux",
+      "Trois",
+      "Quatre",
+      "Cinq"
+    ],
+    "explanation": "La prière de Janazah a quatre takkirs: après avoir loué Allah, salawat, dua pour le défunt, et le salam final."
+  },
+  {
+    "id": "vq_prayer_4",
+    "question": "Quelle est la prostration accomplie pour compenser une erreur ou l'oubli dans la prière appelée?",
+    "options": [
+      "Sujud Ash-Shukr",
+      "Sujud comme Sahw",
+      "Sujud at-Tilawah",
+      "Sujud al-Farah"
+    ],
+    "explanation": "Sujud as-Sahw (prostration d'oubli) compense les erreurs de prière (Bukhari 1224, Muslim 571)."
+  },
+  {
+    "id": "vq_prayer_5",
+    "question": "Combien de fois une personne se prosterne-t-elle (sujud) dans un rakat de prière?",
+    "options": [
+      "Une fois",
+      "Deux fois",
+      "Trois fois",
+      "Quatre fois"
+    ],
+    "explanation": "Chaque rakat contient deux prostrations (sujud) - une après récitation et debout, et une après être assis entre les deux."
+  },
+  {
+    "id": "vq_prayer_6",
+    "question": "Quelle prière quotidienne Jumu'ah remplace - t - elle vendredi?",
+    "options": [
+      "Fajr",
+      "Sans objet",
+      "Dhuhr",
+      "Isha"
+    ],
+    "explanation": "La prière du vendredi (Jumu'ah) remplace la prière de Dhuhr le vendredi, accomplie dans la congrégation avec une khutbah (Coran 62:9)."
+  },
+  {
+    "id": "vq_prayer_7",
+    "question": "Combien y a - t - il de rakats dans les cinq prières quotidiennes?",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "20"
+    ],
+    "explanation": "Fajr 2 + Dhuhr 4 + Asr 4 + Maghrib 3 + Isha 4 = 17 rakats obligatoires par jour."
+  },
+  {
+    "id": "vq_pillars_1",
+    "question": "Combien de fois Hajj est obligatoire pour un musulman capable?",
+    "options": [
+      "Une fois dans une vie",
+      "Chaque année",
+      "Une fois tous les cinq ans",
+      "Deux fois dans une vie"
+    ],
+    "explanation": "Hajj est obligatoire une fois dans la vie pour ceux qui sont capables (Coran 3:97); le faire plus est volontaire."
+  },
+  {
+    "id": "vq_pillars_2",
+    "question": "Que commémore la lapidation du Jamarat pendant le Hajj?",
+    "options": [
+      "Le bâtiment de la Kaaba",
+      "Ibrahim (AS) rejetant les tentations de Satan",
+      "Le sermon d'adieu",
+      "Le premier appel à la prière"
+    ],
+    "explanation": "La lapidation réinvente Ibrahim (AS) en jetant des pierres sur Satan quand il a essayé de le dissuader d'obéir Allah commande."
+  },
+  {
+    "id": "vq_ramadan_1",
+    "question": "Quelle porte du Paradis est réservée à ceux qui jeûnent?",
+    "options": [
+      "Bébé comme...prière",
+      "Bab Ar-Rayyan",
+      "Bab As-Sadaqah",
+      "Bab Al-Jihad"
+    ],
+    "explanation": "\"Au Paradis il y a une porte appelée Ar-Rayyan par laquelle ceux qui jeûnent entreront\" (Bukhari 1896, Muslim 1152)."
+  },
+  {
+    "id": "vq_ramadan_2",
+    "question": "Quelle est la charité obligatoire payée avant l'appel de l'Aïd al-Fitr?",
+    "options": [
+      "zakat Al-Mal",
+      "zakat Al-Fitr (Fitrana)",
+      "Sadaqah Jariyah",
+      "Kaffarah"
+    ],
+    "explanation": "zakat al-Fitr purifie le jeûne et nourrit les pauvres; prophète (PBUH) a ordonné qu'elle soit payée avant la prière de l'Aïd (Bukhari 1503)."
+  },
+  {
+    "id": "vq_ramadan_3",
+    "question": "Quel jour du calendrier islamique l'Aïd al-Fitr tombe-t-il ?",
+    "options": [
+      "1er de Shawwal",
+      "10ème de Dhoul Hijjah",
+      "1er de Muharram",
+      "12ème de Rabi' al-Awwal"
+    ],
+    "explanation": "Aid al-Fitr est le 1er de Shawwal, le lendemain du dernier jeûne du Ramadan. (10ème Dhoul Hijjah est Aïd al-Adha.)"
+  },
+  {
+    "id": "vq_prophets_1",
+    "question": "Qui prophète est connu comme \"Abu al-Anbiya\" (Père des Prophètes)?",
+    "options": [
+      "prophète NUH (AS)",
+      "prophète M. Ibrahim (AS)",
+      "prophète Musa (AS)",
+      "prophète Adam (AS)"
+    ],
+    "explanation": "Ibrahim (AS) est appelé le Père des Prophètes parce que beaucoup de prophètes descendaient de lui, et il est le père d'Ismail et d'Ishak (AS)."
+  },
+  {
+    "id": "vq_prophets_2",
+    "question": "Qui prophète a été envoyé aux gens de 'Ad?",
+    "options": [
+      "prophète Autres",
+      "prophète Salih (AS)",
+      "prophète Lut (AS)",
+      "prophète Chou'ayb (AS)"
+    ],
+    "explanation": "prophète Hud (AS) a été envoyé au peuple d'Ad, qui a été détruit par un vent furieux pour leur incrédulité.Coran 11 h 50 à 60)."
+  },
+  {
+    "id": "vq_prophets_3",
+    "question": "Qui prophète a été envoyé au peuple de Thamud avec le miracle de la camel ?",
+    "options": [
+      "prophète Salih (AS)",
+      "prophète Autres",
+      "prophète M. Ibrahim (AS)",
+      "prophète Yunus (AS)"
+    ],
+    "explanation": "prophète Salih (AS) a été envoyé à Thamud; la chamelle était son signe, et ils l'ont frappé.Coran 11:61-68)."
+  },
+  {
+    "id": "vq_prophets_4",
+    "question": "Qui prophète a été envoyé au peuple de Ninive?",
+    "options": [
+      "prophète Yunus (AS)",
+      "prophète Aïub (AS)",
+      "prophète Ilyas (AS)",
+      "prophète Zakariyya (AS)"
+    ],
+    "explanation": "prophète Yunus (AS) a été envoyé à Ninive; quand il est parti, son peuple a cru et a été épargné (Coran 10:98)."
+  },
+  {
+    "id": "vq_seerah_1",
+    "question": "Quel était le nom de la mère de prophète Muhammad (PBUH) ?",
+    "options": [
+      "Halimah Sa'diyah",
+      "Amina bint Wahb",
+      "Fatimah bint Amr",
+      "Baraka (Umm Ayman)"
+    ],
+    "explanation": "Sa mère était Aminah bint Wahb, qui est mort quand il avait six ans; Halimah était sa nourrice humide."
+  },
+  {
+    "id": "vq_seerah_2",
+    "question": "Dans quelle ville est la prophète Muhammad (PBUH) enterré ?",
+    "options": [
+      "Makkah",
+      "Madinah",
+      "Jérusalem",
+      "Taïf"
+    ],
+    "explanation": "Il (PBUH) est enterré à Madinah, dans la chambre d'Aisha (RA) à l'intérieur de Masjid an-Nabawi, près d'Abu Bakr et d'Umar (RA)."
+  },
+  {
+    "id": "vq_seerah_3",
+    "question": "Quel oncle de la prophète (PBUH) l'a élevé et protégé à Makkah ?",
+    "options": [
+      "Abu Lahab",
+      "Abu Talib",
+      "Abbas (RA)",
+      "Hamzah (RA)"
+    ],
+    "explanation": "Abu Talib, le chef de Banu Hashim, l'a élevé après la mort d'Abdul-Muttalib et l'a protégé pendant plus de 40 ans."
+  },
+  {
+    "id": "vq_seerah_4",
+    "question": "Pendant Mi'raj, combien de prières quotidiennes ont été prescrites avant Allah les réduit à cinq ?",
+    "options": [
+      "Dix",
+      "Vingt",
+      "Trente",
+      "Cinquante"
+    ],
+    "explanation": "Sur le voyage de nuit, cinquante prières ont été prescrites pour la première fois; sur les conseils de Musa (AS) prophète (PBUH) est revenu à plusieurs reprises jusqu'à Allah a fait cinq (Bukhari 349, Muslim 162)."
+  },
+  {
+    "id": "vq_seerah_5",
+    "question": "Dans quelle année a eu lieu la conquête de Makkah?",
+    "options": [
+      "2 heures",
+      "5 heures",
+      "8 heures",
+      "10 heures"
+    ],
+    "explanation": "Makkah a été conquis pacifiquement au Ramadan 8 AH (630 CE), après que les Quraysh ont rompu le Traité de Hudaybiyyah."
+  },
+  {
+    "id": "vq_sahabah_1",
+    "question": "Quel compagnon a été appelé \"Dhun-Nurayn\" (posseur de deux lumières) ?",
+    "options": [
+      "Uthman ibn Affan (RA)",
+      "Umar ibn al-Khattab (RA)",
+      "Talhah ibn Ubaydullah (RA)",
+      "Zubayr ibn al-Awwam (RA)"
+    ],
+    "explanation": "Uthman (RA) a gagné ce titre parce qu'il a épousé deux filles du prophète (PBUH), l'un après l'autre."
+  },
+  {
+    "id": "vq_sahabah_2",
+    "question": "Quel compagnon était à la fois le cousin et le gendre du prophète (PBUH) ?",
+    "options": [
+      "Ali ibn Abi Talib (RA)",
+      "Abu Bakr as-Siddiq (RA)",
+      "Sa'd ibn Abi Waqqas (RA)",
+      "Bilal ibn Rabah (RA)"
+    ],
+    "explanation": "Ali (RA) était le fils d'Abou Talib prophète oncle) et a épousé sa fille Fatimah (RA)."
+  },
+  {
+    "id": "vq_sahabah_3",
+    "question": "Qui était le premier muezzin (appel à la prière) en Islam ?",
+    "options": [
+      "Bilal ibn Rabah (RA)",
+      "Abdullah ibn Zayd (RA)",
+      "Umar ibn al-Khattab (RA)",
+      "Salman al-Farisi (RA)"
+    ],
+    "explanation": "Bilal ibn Rabah (RA), un esclave abyssinien libéré, a été choisi par le prophète (PBUH) comme le premier muezzin."
+  },
+  {
+    "id": "vq_sahabah_4",
+    "question": "Quel jeune compagnon était intitulé \"Hibr al-Ummah\" (le plus instruit de la Oummah) pour sa connaissance profonde de la Coran?",
+    "options": [
+      "Abdullah ibn Abbas (RA)",
+      "Anas ibn Malik (RA)",
+      "Usamah ibn Zayd (RA)",
+      "Zayd ibn Thabit (RA)"
+    ],
+    "explanation": "Abdullah ibn Abbas (RA), prophète cousin, est devenu l'un des plus grands érudits du tafsir et du fiqh."
+  },
+  {
+    "id": "vq_fiqh_1",
+    "question": "Que signifie la décision \"Makruh\" ?",
+    "options": [
+      "Obligation",
+      "Recommandation",
+      "Détesté mais pas pécheur",
+      "Permis"
+    ],
+    "explanation": "Makruh est une action qui n'est pas aimée; l'éviter est récompensé mais le faire n'est pas puni."
+  },
+  {
+    "id": "vq_fiqh_2",
+    "question": "Qu'est-ce que \"Ijma\" fait référence dans la loi islamique?",
+    "options": [
+      "Analogie",
+      "Consensus des universitaires qualifiés",
+      "Personnalisé",
+      "Une maxime juridique"
+    ],
+    "explanation": "Ijma est l'accord unanime d'universitaires qualifiés d'une génération sur un pouvoir - la troisième source de droit islamique après le Coran et Sunnah."
+  },
+  {
+    "id": "vq_fiqh_3",
+    "question": "Pour combien de temps la richesse doit-elle être détenue (la \"chauve\") avant zakat est dû ?",
+    "options": [
+      "Six mois",
+      "Une année lunaire",
+      "Une année solaire",
+      "Deux ans"
+    ],
+    "explanation": "zakat sur la richesse devient due après avoir été possédé pendant une année lunaire complète (hawl), au-dessus du nisab."
+  },
+  {
+    "id": "vq_worship_1",
+    "question": "Laquelle des pauses suivantes wudu (ablution) ?",
+    "options": [
+      "Parler pendant le wudu",
+      "Dormez profondément",
+      "Eau potable",
+      "Entendre l'adhan"
+    ],
+    "explanation": "Le sommeil profond invalide wudu parce que l'on perd conscience (Bukhari 236, Muslim 362) ; la lumière qui s'endort en étant assis ne le fait pas."
+  },
+  {
+    "id": "vq_worship_2",
+    "question": "Quel est l'utilisation pour effectuer Tayammum?",
+    "options": [
+      "Terre propre ou poussière",
+      "Eau de mer seulement",
+      "Un chiffon sec",
+      "Neige seulement"
+    ],
+    "explanation": "\"alors essuyez vos visages et vos mains avec une terre pure\" (Coran 4:43) - Tayammum utilise de la terre/poussière propre lorsque l'eau n'est pas disponible."
+  },
+  {
+    "id": "vq_calendar_1",
+    "question": "Lequel est l'un des quatre mois sacrés de l'Islam?",
+    "options": [
+      "Châssis",
+      "Dhul-Qa'dah",
+      "Rabi' al-Awwal",
+      "Sha'ban"
+    ],
+    "explanation": "Les quatre mois sacrés (Coran 9:36) sont Dhul-Qa'da, Dhul-Hijja, Muharram et Rajab."
+  },
+  {
+    "id": "vq_calendar_2",
+    "question": "Quel jour commence la nouvelle année islamique (Hijri)?",
+    "options": [
+      "1er de Muharram",
+      "1er du Ramadan",
+      "1er de Shawwal",
+      "1er de Safar"
+    ],
+    "explanation": "Le calendrier Hijri commence avec Muharram, le premier mois, et sa nouvelle année commence sur 1 Muharram."
+  },
+  {
+    "id": "vq_angels_1",
+    "question": "Qui ange est responsable de la pluie et de la subsistance par Allah commande ?",
+    "options": [
+      "Jibril (AS)",
+      "Mika'il (AS)",
+      "Israfil (AS)",
+      "Malik (AS)"
+    ],
+    "explanation": "Mika'il (AS) est chargé de la pluie et de la végétation qui soutiennent la vie, tandis que Jibril (AS) apporte la révélation."
+  },
+  {
+    "id": "vq_aqeedah_1",
+    "question": "Quel titre coranique (33:40) établit que prophète Muhammad Le dernier messager ?",
+    "options": [
+      "Rasul Karim",
+      "Khatam an-Nabiyin (Sceau des Prophètes)",
+      "Siraj Munir",
+      "Bashir Nadhir"
+    ],
+    "explanation": "\"Muhammad n'est le père d'aucun de vos hommes, mais il est le Messager de Allah et le sceau (Khatam) des prophètes\" (Coran 33:40)."
+  },
+  {
+    "id": "vq_places_1",
+    "question": "Quelle est la marche entre les collines de Safa et Marwah pendant Hajj/Umrah?",
+    "options": [
+      "Tawaf",
+      "Sa'i",
+      "WUQUF",
+      "Rami"
+    ],
+    "explanation": "Sa'i est les sept circuits de marche entre Safa et Marwah, commémorant la recherche d'eau par Hajar (Coran 2:158)."
+  },
+  {
+    "id": "vq_places_2",
+    "question": "Quel est le nom de la pierre noire sacrée dans le coin de la Kaaba?",
+    "options": [
+      "Al-Hajar al-Aswad",
+      "Al-Maqam Ibrahim",
+      "Al-Hatim",
+      "Al-Mizab"
+    ],
+    "explanation": "Al-Hajar al-Aswad (la Pierre Noire) est embrassé ou gestes au début de chaque circuit de Tawaf ; il a été placé par Ibrahim (AS)."
+  },
+  {
+    "id": "vq_arabic_1",
+    "question": "Que fait \"Subhan Allah\" moyenne ?",
+    "options": [
+      "Allah est plus grand",
+      "Gloire à Allah",
+      "Loué soit Allah",
+      "Allah volontaires"
+    ],
+    "explanation": "Sous-han Allah déclare Allah perfection - bien au-dessus de toute imperfection ou ce que les injustes lui attribuent."
+  },
+  {
+    "id": "vq_arabic_2",
+    "question": "Quelle est la signification de \"Astaghfirullah\"?",
+    "options": [
+      "Allah est le plus grand",
+      "Je cherche Allah pardon",
+      "Allah l'a voulu",
+      "Dans Allah nous avons confiance"
+    ],
+    "explanation": "Astaghfirullah signifie \"Je cherche pardon de Allah\" - un shikr prophète (PBUH) dit plus de 70 fois par jour (Bukhari 6307)."
+  },
+  {
+    "id": "vq_ethics_1",
+    "question": "Selon les Coran, dont le devoir mondain est commandé immédiatement à côté du culte de Allah?",
+    "options": [
+      "La bonté envers les parents",
+      "Commerce",
+      "Voyages",
+      "Jeûne"
+    ],
+    "explanation": "\"L'adoration Allah et n'associez rien à Lui, et soyez gentils avec les parents\" (Coran 4:36; aussi 17:23, 31:14)."
+  },
+  {
+    "id": "vq_ethics_2",
+    "question": "Qu'est-ce que l'appel en arabe ?",
+    "options": [
+      "Ghibah",
+      "Nomemah",
+      "Bouhtan",
+      "Riya"
+    ],
+    "explanation": "Ghibah est condamné en Coran 49:12: \"Ne vous méprenez pas. Voulez-vous manger la chair de son frère mort ? »"
+  },
+  {
+    "id": "vq_tafsir_1",
+    "question": "Qu'est-ce que « Asbab al-Nuzul » fait référence dans les études coraniques?",
+    "options": [
+      "Les sept lectures du Coran",
+      "Les occasions et les raisons de la révélation",
+      "La collecte des Coran",
+      "Les versets abrogés"
+    ],
+    "explanation": "Asbab al-Nuzul est le domaine qui étudie les événements/circonstances spécifiques qui ont incité à révéler des versets particuliers."
+  }
+]

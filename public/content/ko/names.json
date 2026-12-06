@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "meaning": "가장 큰",
+    "description": "믿음과 이 세상에서 믿음을 갖게 한 분."
+  },
+  {
+    "id": 2,
+    "meaning": "가장 자비로운",
+    "description": "믿는자들을 위한 자비를 많이 가지고 있는 사람."
+  },
+  {
+    "id": 3,
+    "meaning": "왕",
+    "description": "힘과 모든 것들에 대한 명령을 가진 사람."
+  },
+  {
+    "id": 4,
+    "meaning": "가장 성",
+    "description": "어떤 불완전에서 순수한 사람."
+  },
+  {
+    "id": 5,
+    "meaning": "평화의 근원",
+    "description": "모든 불완전에서 무료입니다."
+  },
+  {
+    "id": 6,
+    "meaning": "보안의 부여자",
+    "description": "하나님은 누구도 하나님이 아니라 그분이시라"
+  },
+  {
+    "id": 7,
+    "meaning": "더 가디언",
+    "description": "그의 생물의 말을 목격 한 사람."
+  },
+  {
+    "id": 8,
+    "meaning": "알미티",
+    "description": "결코 패배하지 않는 Defeater."
+  },
+  {
+    "id": 9,
+    "meaning": "컴펠러",
+    "description": "그분은 그분을 제외하고 그분의 지배에 어떤 일이 있었노라"
+  },
+  {
+    "id": 10,
+    "meaning": "최극",
+    "description": "생물의 속성에서 분명 한 사람."
+  },
+  {
+    "id": 11,
+    "meaning": "창조자",
+    "description": "비영향에서 모든 것을 얻은 사람은 존재한다."
+  },
+  {
+    "id": 12,
+    "meaning": "회사 소개",
+    "description": "힘을 갖는 창조자."
+  },
+  {
+    "id": 13,
+    "meaning": "더 패션",
+    "description": "한 사람 다른 그림에서 그의 생물."
+  },
+  {
+    "id": 14,
+    "meaning": "위대한 포경",
+    "description": "그의 노예 시간과 시간의 죄를 용서하는 사람."
+  },
+  {
+    "id": 15,
+    "meaning": "모든 경고",
+    "description": "완벽한 힘이 있는 Dominant 하나."
+  },
+  {
+    "id": 16,
+    "meaning": "가장 좋은",
+    "description": "어떤 반환없이 많은 것을주는 관대 한 사람."
+  },
+  {
+    "id": 17,
+    "meaning": "회사 소개",
+    "description": "모든 창조에 sustenance를 주는 사람."
+  },
+  {
+    "id": 18,
+    "meaning": "오시는 길",
+    "description": "그의 노예를 위해 열한 사람은 닫히는 세계적으로 및 종교적인 사정."
+  },
+  {
+    "id": 19,
+    "meaning": "전체보기",
+    "description": "그의 지식에서 어떤 것도 부패하지 않습니다."
+  },
+  {
+    "id": 20,
+    "meaning": "회사연혁",
+    "description": "스텐레스를 제한하는 사람."
+  },
+  {
+    "id": 21,
+    "meaning": "익스텐더",
+    "description": "확장하고 풍부한 것을 준다."
+  },
+  {
+    "id": 22,
+    "meaning": "감속기",
+    "description": "그분은 그분의 멸망을 얻게 하시니라"
+  },
+  {
+    "id": 23,
+    "meaning": "엑살터",
+    "description": "그분은 그분의 멸망에 의욕을 베푸라"
+  },
+  {
+    "id": 24,
+    "meaning": "오시는 길",
+    "description": "누구에게도 esteem를 주는 사람."
+  },
+  {
+    "id": 25,
+    "meaning": "회사 소개",
+    "description": "누구든지 그를 굴욕시키는 한."
+  },
+  {
+    "id": 26,
+    "meaning": "전체보기",
+    "description": "그의 영원한 숭배에 의해 듣는 모든 것을 숭배하는 사람."
+  },
+  {
+    "id": 27,
+    "meaning": "전체보기",
+    "description": "그의 영원한 보고에 의해 본 모든 것을 본 사람은 누구."
+  },
+  {
+    "id": 28,
+    "meaning": "주 메뉴",
+    "description": "그는 통치자이며 그의 판단은 그의 말씀입니다."
+  },
+  {
+    "id": 29,
+    "meaning": "더 보기",
+    "description": "그가 행하는 것을 할 수 있는 분"
+  },
+  {
+    "id": 30,
+    "meaning": "한국어",
+    "description": "그의 노예와 그들을 멸망 한 사람."
+  },
+  {
+    "id": 31,
+    "meaning": "모든 상품",
+    "description": "일의 진실을 아는 사람."
+  },
+  {
+    "id": 32,
+    "meaning": "관련 기사",
+    "description": "불신자들을 위한 벌을 지연시키는 분"
+  },
+  {
+    "id": 33,
+    "meaning": "더 Magnificent",
+    "description": "Exaltment, Glory, Extolement의 속성을 보존합니다."
+  },
+  {
+    "id": 34,
+    "meaning": "관련 기사",
+    "description": "많은 것을 용서하는 사람."
+  },
+  {
+    "id": 35,
+    "meaning": "감사의 말씀",
+    "description": "작은 비만에 대한 많은 보상을 제공하는 사람."
+  },
+  {
+    "id": 36,
+    "meaning": "가장 높은",
+    "description": "생물의 속성에서 분명 한 사람."
+  },
+  {
+    "id": 37,
+    "meaning": "가장 큰",
+    "description": "상태에 있는 모든 것 보다는 더 중대한 한 사람."
+  },
+  {
+    "id": 38,
+    "meaning": "이전 서버",
+    "description": "그가 보호하는 모든 것을 보호하는 사람."
+  },
+  {
+    "id": 39,
+    "meaning": "노우리셔",
+    "description": "힘이 있는 사람."
+  },
+  {
+    "id": 40,
+    "meaning": "레코더",
+    "description": "만족을 주는 사람."
+  },
+  {
+    "id": 41,
+    "meaning": "마제스틱",
+    "description": "힘과 영광의 중대함을 지닌 사람."
+  },
+  {
+    "id": 42,
+    "meaning": "관능적 인",
+    "description": "힘과 영광의 중대함을 지닌 사람."
+  },
+  {
+    "id": 43,
+    "meaning": "전체장편",
+    "description": "그대는 그대가 그분으로부터 의욕을 받노라"
+  },
+  {
+    "id": 44,
+    "meaning": "책임감",
+    "description": "그가 그분을 요청한 경우 하나에 대한 답변을 얻은 분"
+  },
+  {
+    "id": 45,
+    "meaning": "모든 계정",
+    "description": "지식."
+  },
+  {
+    "id": 46,
+    "meaning": "더 와이즈",
+    "description": "그의 일에서 올바른 한 사람."
+  },
+  {
+    "id": 47,
+    "meaning": "더 러빙",
+    "description": "그의 믿음을 얻은 노예와 그의 믿음을 얻은 노예는 그를 사랑한다."
+  },
+  {
+    "id": 48,
+    "meaning": "영광의",
+    "description": "완벽한 힘, 높은 상태, 나침반과 가진 사람."
+  },
+  {
+    "id": 49,
+    "meaning": "부활절",
+    "description": "부활하는 한 그의 노예 후 죽음에 대한 보상 또는 처벌."
+  },
+  {
+    "id": 50,
+    "meaning": "더 위트니스",
+    "description": "그분의 은혜가 없는 분"
+  },
+  {
+    "id": 51,
+    "meaning": "더 진실",
+    "description": "진정한 존재 한 것."
+  },
+  {
+    "id": 52,
+    "meaning": "믿음",
+    "description": "만족을 주는 사람, 의지하고 있습니다."
+  },
+  {
+    "id": 53,
+    "meaning": "더 강한",
+    "description": "완전한 힘으로 하나."
+  },
+  {
+    "id": 54,
+    "meaning": "회사연혁",
+    "description": "불분명한 극단적인 힘을 가진 사람."
+  },
+  {
+    "id": 55,
+    "meaning": "보호 친구",
+    "description": "지원자."
+  },
+  {
+    "id": 56,
+    "meaning": "가장 좋은",
+    "description": "칭찬을받을 자격이있는 사람."
+  },
+  {
+    "id": 57,
+    "meaning": "카운터",
+    "description": "것들의 개수가 그에게 알려져있다."
+  },
+  {
+    "id": 58,
+    "meaning": "회사 소개",
+    "description": "인간을 시작 한 사람."
+  },
+  {
+    "id": 59,
+    "meaning": "더 레더",
+    "description": "죽은 후 생물을 뒤덮는 사람."
+  },
+  {
+    "id": 60,
+    "meaning": "삶의 주자",
+    "description": "인간이 영혼을 가지고 있지 않는 정액에서 살았던 한 사람."
+  },
+  {
+    "id": 61,
+    "meaning": "죽음의 출현",
+    "description": "죽은 생활을 렌더링 한 사람."
+  },
+  {
+    "id": 62,
+    "meaning": "에버 생활",
+    "description": "우리의 삶과는 달리는 삶의 한 속성."
+  },
+  {
+    "id": 63,
+    "meaning": "자기 소개",
+    "description": "남아있는 사람은 끝나지 않습니다."
+  },
+  {
+    "id": 64,
+    "meaning": "더 찾기",
+    "description": "결코 가난한 자."
+  },
+  {
+    "id": 65,
+    "meaning": "노블",
+    "description": "Majid는 누구입니다."
+  },
+  {
+    "id": 66,
+    "meaning": "한국어",
+    "description": "파트너없이 하나."
+  },
+  {
+    "id": 67,
+    "meaning": "더 보기",
+    "description": "한국어"
+  },
+  {
+    "id": 68,
+    "meaning": "영원한",
+    "description": "에 의존하는 주인."
+  },
+  {
+    "id": 69,
+    "meaning": "제품정보",
+    "description": "힘으로 한 속성."
+  },
+  {
+    "id": 70,
+    "meaning": "강력한",
+    "description": "그분은 누구도 숭배하지 않는 완벽한 힘으로 하나"
+  },
+  {
+    "id": 71,
+    "meaning": "비밀번호",
+    "description": "그들의 권리 장소에 물건을 넣어 한 사람."
+  },
+  {
+    "id": 72,
+    "meaning": "연락처",
+    "description": "그는 올바른 장소에 물건을 넣어."
+  },
+  {
+    "id": 73,
+    "meaning": "첫 번째",
+    "description": "그 존재가 시작되지 않는 한."
+  },
+  {
+    "id": 74,
+    "meaning": "한국어",
+    "description": "그 존재는 끝없이."
+  },
+  {
+    "id": 75,
+    "meaning": "가장 큰",
+    "description": "그분 외에는 아무것도 없느니라 그분 외에는 아무것도 없노라"
+  },
+  {
+    "id": 76,
+    "meaning": "인기있는",
+    "description": "그분 외에는 아무것도 없느니라 그분 외에는 아무것도 없노라"
+  },
+  {
+    "id": 77,
+    "meaning": "회사 소개",
+    "description": "일을 소유하고 관리 한 사람."
+  },
+  {
+    "id": 78,
+    "meaning": "가장 많이",
+    "description": "창조의 속성에서 분명한 사람."
+  },
+  {
+    "id": 79,
+    "meaning": "Goodness의 근원",
+    "description": "그의 생물에 대한 일종."
+  },
+  {
+    "id": 80,
+    "meaning": "회개의 수락자",
+    "description": "그분을 숭배하는 자에게 회개하는 분"
+  },
+  {
+    "id": 81,
+    "meaning": "더 분노",
+    "description": "그의 적들을 비난하는 분들."
+  },
+  {
+    "id": 82,
+    "meaning": "파리",
+    "description": "넓은 용서를 가진 사람."
+  },
+  {
+    "id": 83,
+    "meaning": "자주 묻는 질문",
+    "description": "극단적 인 자비와 한."
+  },
+  {
+    "id": 84,
+    "meaning": "대한민국",
+    "description": "Dominion을 제어하고 누구에게도 도밍을 제공합니다."
+  },
+  {
+    "id": 85,
+    "meaning": "주 의 majesty 과 bounty",
+    "description": "예언자가 될 자격이있는 사람"
+  },
+  {
+    "id": 86,
+    "meaning": "견적 요청",
+    "description": "그의 판단에서 단지 한 사람."
+  },
+  {
+    "id": 87,
+    "meaning": "더 가더",
+    "description": "하루의 생물을 수집 한 사람은 의심이 없습니다."
+  },
+  {
+    "id": 88,
+    "meaning": "자기 탄력",
+    "description": "창조를 필요로 하지 않는 한."
+  },
+  {
+    "id": 89,
+    "meaning": "리뷰 쓰기",
+    "description": "생물의 필요성을 만족시키는 사람."
+  },
+  {
+    "id": 90,
+    "meaning": "회사연혁",
+    "description": "누가 보류."
+  },
+  {
+    "id": 91,
+    "meaning": "디스트리뷰터",
+    "description": "그분은 그분의 은혜를 베푸시니라"
+  },
+  {
+    "id": 92,
+    "meaning": "베네 요인",
+    "description": "그가 누구에게도 이익을주는 사람."
+  },
+  {
+    "id": 93,
+    "meaning": "빛의",
+    "description": "자주 묻는 질문"
+  },
+  {
+    "id": 94,
+    "meaning": "자주 묻는 질문",
+    "description": "자주 묻는 질문"
+  },
+  {
+    "id": 95,
+    "meaning": "회사 소개",
+    "description": "창조를 창조한 분들은 예언없이 형성했습니다."
+  },
+  {
+    "id": 96,
+    "meaning": "에베레스트",
+    "description": "비유의 상태는 그분을 위해 불가능하다."
+  },
+  {
+    "id": 97,
+    "meaning": "Inheritor에 대하여",
+    "description": "존재가 남아있는 한."
+  },
+  {
+    "id": 98,
+    "meaning": "오른쪽 길 안내",
+    "description": "자주 묻는 질문"
+  },
+  {
+    "id": 99,
+    "meaning": "환자",
+    "description": "빨리 죄를 처벌하지 않는 한."
+  }
+]
