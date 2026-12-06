@@ -49,3 +49,6 @@ src-tauri/target/
 
 # Translation cache
 scripts/content-cache.json
+
+__pycache__/
+*.pyc
