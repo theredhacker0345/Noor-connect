@@ -6,6 +6,7 @@
  */
 
 import { useEffect, useRef, useState, useCallback } from 'react';
+import { useI18n } from '@/hooks/useI18n';
 import Hls from 'hls.js';
 import { Capacitor } from '@capacitor/core';
 import {
@@ -37,12 +38,13 @@ interface StreamState {
   isRetrying: boolean;
 }
 
-const LOCATION_META: Record<StreamLocation, { label: string; arabic: string; color: string }> = {
-  makkah: { label: 'Makkah', arabic: 'مكة المكرمة', color: '#10b981' },
-  madinah: { label: 'Madinah', arabic: 'المدينة المنورة', color: '#6366f1' },
+const LOCATION_META: Record<StreamLocation, { labelKey: string; arabic: string; color: string }> = {
+  makkah: { labelKey: 'makkah', arabic: 'مكة المكرمة', color: '#10b981' },
+  madinah: { labelKey: 'madinah', arabic: 'المدينة المنورة', color: '#6366f1' },
 };
 
 export default function IslamicStreamPlayer() {
+  const { t } = useI18n();
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const hlsRef = useRef<Hls | null>(null);
@@ -129,7 +131,7 @@ export default function IslamicStreamPlayer() {
       const elapsed = Math.floor((Date.now() - playStartRef.current) / 1000);
       if (elapsed > 10) {
         const tab = activeTabRef.current;
-        recordListeningTime(`live_${tab}`, `Live ${LOCATION_META[tab].label}`, elapsed);
+        recordListeningTime(`live_${tab}`, `${t('liveBadge')} ${t(LOCATION_META[tab].labelKey)}`, elapsed);
       }
       playStartRef.current = 0;
     }
@@ -348,7 +350,7 @@ export default function IslamicStreamPlayer() {
     } else {
       setStreams(prev => ({
         ...prev,
-        [tab]: { ...prev[tab], error: 'HLS not supported in this browser.', isLoading: false },
+        [tab]: { ...prev[tab], error: String(t('hlsNotSupported')), isLoading: false },
       }));
     }
   }, [destroyHLS, scheduleRetry, lowEnd]);
@@ -365,7 +367,7 @@ export default function IslamicStreamPlayer() {
       flushListenTime();
       setStreams(prev => ({
         ...prev,
-        [tab]: { ...prev[tab], error: 'Stream temporarily unavailable. Please try again later.', isLoading: false, isBuffering: false, isPlaying: false, isRetrying: false },
+        [tab]: { ...prev[tab], error: String(t('streamTempUnavailable')), isLoading: false, isBuffering: false, isPlaying: false, isRetrying: false },
       }));
       destroyHLS();
       scheduleRetry(tab);
@@ -626,7 +628,7 @@ export default function IslamicStreamPlayer() {
                 }`}
                 style={active ? { background: `linear-gradient(135deg, ${m.color}cc, ${m.color}88)` } : {}}
               >
-                <span className="text-xs font-black tracking-wide uppercase">{m.label}</span>
+                <span className="text-xs font-black tracking-wide uppercase">{t(m.labelKey)}</span>
                 <span className="text-xs font-normal opacity-80 font-arabic">{m.arabic}</span>
               </button>
             );
@@ -640,12 +642,12 @@ export default function IslamicStreamPlayer() {
             : 'bg-white/6 border-white/10 text-white/40'
         }`}>
           <span className={`w-2 h-2 rounded-full ${current.isPlaying ? 'bg-red-500 animate-pulse' : 'bg-white/20'}`} />
-          LIVE
+          {t('liveBadge')}
         </div>
         {!isOnline && (
           <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border ml-1 bg-amber-500/20 border-amber-500/40 text-amber-400 shrink-0">
             <WifiOff className="w-3.5 h-3.5" />
-            OFFLINE
+            {t('offlineBadge')}
           </div>
         )}
       </div>
@@ -676,7 +678,7 @@ export default function IslamicStreamPlayer() {
               <div className="absolute inset-0 rounded-full border-[3px] border-t-emerald-400 animate-spin" />
               <Radio className="absolute inset-0 m-auto w-6 h-6 text-emerald-400 animate-pulse" />
             </div>
-            <p className="text-white/60 text-sm font-medium">Connecting to sacred stream…</p>
+            <p className="text-white/60 text-sm font-medium">{t('connectingStream')}</p>
           </div>
         )}
 
@@ -685,7 +687,7 @@ export default function IslamicStreamPlayer() {
           <div className="absolute top-3 right-3">
             <div className="bg-black/70 backdrop-blur-md rounded-full px-3 py-1.5 flex items-center gap-2 border border-white/10">
               <Loader2 className="w-3.5 h-3.5 text-emerald-400 animate-spin" />
-              <span className="text-xs text-white/70 font-medium">Buffering</span>
+              <span className="text-xs text-white/70 font-medium">{t('buffering')}</span>
             </div>
           </div>
         )}
@@ -700,16 +702,16 @@ export default function IslamicStreamPlayer() {
                   <Loader2 className="w-8 h-8 text-emerald-400 animate-spin" />
                 </div>
                 <div className="text-center space-y-1.5">
-                  <p className="text-white font-semibold">Reconnecting…</p>
+                  <p className="text-white font-semibold">{t('reconnecting')}</p>
                   <p className="text-white/50 text-sm max-w-xs">{current.error}</p>
-                  <p className="text-white/40 text-xs">The stream resumes automatically — no need to tap anything.</p>
+                  <p className="text-white/40 text-xs">{t('resumeHint')}</p>
                 </div>
                 <button
                   onClick={e => { e.stopPropagation(); handleRetry(); }}
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors border border-white/15"
                 >
                   <RefreshCw className="w-4 h-4" />
-                  Try now
+                  {t('tryNow')}
                 </button>
               </>
             ) : (
@@ -718,7 +720,7 @@ export default function IslamicStreamPlayer() {
                   <WifiOff className="w-8 h-8 text-red-400" />
                 </div>
                 <div className="text-center space-y-1.5">
-                  <p className="text-white font-semibold">Stream Unavailable</p>
+                  <p className="text-white font-semibold">{t('streamUnavailable')}</p>
                   <p className="text-white/50 text-sm max-w-xs">{current.error}</p>
                 </div>
                 <button
@@ -726,7 +728,7 @@ export default function IslamicStreamPlayer() {
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-sm transition-colors"
                 >
                   <RefreshCw className="w-4 h-4" />
-                  Retry
+                  {t('retry')}
                 </button>
               </>
             )}
@@ -805,7 +807,7 @@ export default function IslamicStreamPlayer() {
                           onClick={e => { e.stopPropagation(); handleQualityChange(-1); }}
                           className={`px-3 py-2 text-xs font-semibold text-left hover:bg-white/10 transition-colors ${currentLevel === -1 ? 'text-emerald-400' : 'text-white'}`}
                         >
-                          Auto
+                          {t('autoLabel')}
                         </button>
                         {levels.map(l => (
                           <button
@@ -826,8 +828,8 @@ export default function IslamicStreamPlayer() {
                         const activeHeight = currentLevel >= 0
                           ? levels.find(l => l.id === currentLevel)?.height
                           : undefined;
-                        if (currentLevel === -1) return activeHeight ? `AUTO · ${activeHeight}p` : 'AUTO';
-                        return activeHeight ? `${activeHeight}P` : 'HQ';
+                        if (currentLevel === -1) return activeHeight ? `${t('autoLabel')} · ${activeHeight}p` : t('autoLabel');
+                        return activeHeight ? `${activeHeight}P` : t('hqLabel');
                       })()}
                     </button>
                   </div>

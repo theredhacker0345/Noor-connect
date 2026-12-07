@@ -2,8 +2,10 @@
 import { Radio, Wifi, Shield, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
+import { useI18n } from '@/hooks/useI18n';
 
 export default function LiveStreams() {
+  const { t } = useI18n();
   const navigate = useNavigate();
 
   return (
@@ -16,8 +18,8 @@ export default function LiveStreams() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-2xl font-black text-foreground tracking-tight">Live Transmission</h1>
-            <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest">Makkah · Madinah</p>
+            <h1 className="text-2xl font-black text-foreground tracking-tight">{t('liveTransmission')}</h1>
+            <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest">{t('makkahMadinah')}</p>
           </div>
         </div>
 
@@ -30,10 +32,9 @@ export default function LiveStreams() {
             <div className="w-8 h-8 rounded-xl bg-emerald-500/10 flex items-center justify-center">
               <Wifi className="w-4 h-4 text-emerald-600" />
             </div>
-            <p className="text-xs font-bold text-foreground">Live Sources</p>
+            <p className="text-xs font-bold text-foreground">{t('liveSources')}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Live from the Two Holy Mosques — Makkah (Al-Quran Al-Kareem) &amp; Madinah (As-Sunnah).
-              Source: SBA via Globecast/Akamai CDN (HTTPS, global, CORS-enabled).
+              {t('liveSourcesDesc')}
             </p>
           </div>
 
@@ -41,16 +42,15 @@ export default function LiveStreams() {
             <div className="w-8 h-8 rounded-xl bg-indigo-500/10 flex items-center justify-center">
               <Shield className="w-4 h-4 text-indigo-600" />
             </div>
-            <p className="text-xs font-bold text-foreground">Auto Fallback</p>
+            <p className="text-xs font-bold text-foreground">{t('autoFallback')}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              If the primary stream fails, it switches to a secondary source once (Makkah only),
-              then shows a friendly error with Retry.
+              {t('autoFallbackDesc')}
             </p>
           </div>
         </div>
 
         <p className="text-center text-xs text-muted-foreground/50 leading-relaxed">
-          If a stream fails, tap Retry. Switch locations using the Makkah / Madinah tabs.
+          {t('streamFailHint')}
         </p>
 
       </div>

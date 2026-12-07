@@ -6,8 +6,10 @@ import { Card } from '@/components/ui/card';
 import { getSortedStationStats, getTotalListeningTime, resetRadioStats, formatDuration, type StationStats } from '@/lib/radio-stats';
 import { getAllAchievements, getCurrentStreak } from '@/lib/radio-achievements';
 import { useToast } from '@/hooks/use-toast';
+import { useI18n } from '@/hooks/useI18n';
 
 export default function RadioStats() {
+  const { t } = useI18n();
   const navigate = useNavigate();
   const { toast } = useToast();
   const [stats, setStats] = useState<StationStats[]>([]);
@@ -37,7 +39,7 @@ export default function RadioStats() {
       console.error('Failed to load stats:', error);
       toast({
         title: 'Error',
-        description: 'Failed to load listening statistics',
+        description: t('failedLoadListeningStats'),
         variant: 'destructive',
       });
     } finally {
@@ -46,7 +48,7 @@ export default function RadioStats() {
   };
 
   const handleReset = async () => {
-    if (!confirm('Are you sure you want to reset all listening statistics?')) {
+    if (!confirm(t('confirmResetStats'))) {
       return;
     }
 
@@ -54,14 +56,14 @@ export default function RadioStats() {
       await resetRadioStats();
       await loadStats();
       toast({
-        title: 'Statistics Reset',
-        description: 'All listening statistics have been cleared',
+        title: t('statsReset'),
+        description: t('allStatsCleared'),
       });
     } catch (error) {
       console.error('Failed to reset stats:', error);
       toast({
         title: 'Error',
-        description: 'Failed to reset statistics',
+        description: t('failedResetStats'),
         variant: 'destructive',
       });
     }
@@ -91,13 +93,13 @@ export default function RadioStats() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-2xl font-black text-foreground tracking-tight">Media Statistics</h1>
-            <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest">Listen & Watch Habits</p>
+            <h1 className="text-2xl font-black text-foreground tracking-tight">{t('mediaStatistics')}</h1>
+            <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest">{t('listenWatchHabits')}</p>
           </div>
           {streak > 0 && (
             <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20">
               <Flame className="w-4 h-4 text-orange-500" />
-              <span className="text-sm font-bold text-orange-500">{streak} day streak</span>
+              <span className="text-sm font-bold text-orange-500">{streak} {t('dayStreak')}</span>
             </div>
           )}
         </div>
@@ -108,7 +110,7 @@ export default function RadioStats() {
           <Card className="p-4 bg-gradient-to-br from-purple-500/10 to-pink-500/10 border-purple-500/20">
             <div className="flex items-center gap-2 mb-2">
               <Clock className="w-4 h-4 text-purple-600" />
-              <p className="text-xs font-medium text-muted-foreground">Total Time</p>
+              <p className="text-xs font-medium text-muted-foreground">{t('totalTime')}</p>
             </div>
             <p className="text-2xl font-black text-foreground">{formatDuration(totalTime)}</p>
           </Card>
@@ -117,16 +119,16 @@ export default function RadioStats() {
           <Card className="p-4 bg-gradient-to-br from-orange-500/10 to-red-500/10 border-orange-500/20">
             <div className="flex items-center gap-2 mb-2">
               <Flame className="w-4 h-4 text-orange-600" />
-              <p className="text-xs font-medium text-muted-foreground">Current Streak</p>
+              <p className="text-xs font-medium text-muted-foreground">{t('currentStreakLabel')}</p>
             </div>
-            <p className="text-2xl font-black text-foreground">{streak} days</p>
+            <p className="text-2xl font-black text-foreground">{streak} {t('days')}</p>
           </Card>
 
           {/* Total Sessions */}
           <Card className="p-4 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 border-blue-500/20">
             <div className="flex items-center gap-2 mb-2">
               <Target className="w-4 h-4 text-blue-600" />
-              <p className="text-xs font-medium text-muted-foreground">Total Sessions</p>
+              <p className="text-xs font-medium text-muted-foreground">{t('totalSessions')}</p>
             </div>
             <p className="text-2xl font-black text-foreground">{totalSessions}</p>
           </Card>
@@ -135,7 +137,7 @@ export default function RadioStats() {
           <Card className="p-4 bg-gradient-to-br from-green-500/10 to-emerald-500/10 border-green-500/20">
             <div className="flex items-center gap-2 mb-2">
               <TrendingUp className="w-4 h-4 text-green-600" />
-              <p className="text-xs font-medium text-muted-foreground">Avg Session</p>
+              <p className="text-xs font-medium text-muted-foreground">{t('avgSession')}</p>
             </div>
             <p className="text-2xl font-black text-foreground">{formatDuration(avgSessionDuration)}</p>
           </Card>
@@ -153,7 +155,7 @@ export default function RadioStats() {
                 )}
               </div>
               <div className="flex-1 min-w-0">
-                <p className="text-xs font-medium text-muted-foreground">Top Station / Stream</p>
+                <p className="text-xs font-medium text-muted-foreground">{t('topStation')}</p>
                 <p className="text-sm font-bold text-foreground truncate">{mostListened.stationName}</p>
               </div>
               <div className="text-right">
@@ -171,10 +173,10 @@ export default function RadioStats() {
           <div className="flex items-center justify-between mb-3">
             <h2 className="text-lg font-bold text-foreground flex items-center gap-2">
               <Trophy className="w-5 h-5 text-yellow-500" />
-              Achievements
+              {t('achievements')}
             </h2>
             <span className="text-xs font-medium text-muted-foreground">
-              {unlockedCount}/{achievements.length} unlocked
+              {unlockedCount}/{achievements.length} {t('unlockedLabel')}
             </span>
           </div>
           <div className="grid grid-cols-3 gap-2">
@@ -208,12 +210,12 @@ export default function RadioStats() {
 
         {/* Station List */}
         <div>
-          <h2 className="text-lg font-bold text-foreground mb-3">Media Breakdown</h2>
+          <h2 className="text-lg font-bold text-foreground mb-3">{t('mediaBreakdown')}</h2>
           {stats.length === 0 ? (
             <Card className="p-8 text-center">
               <MonitorPlay className="w-12 h-12 mx-auto mb-4 text-muted-foreground/50" />
-              <p className="text-sm font-medium text-muted-foreground">No media data yet</p>
-              <p className="text-xs text-muted-foreground/50 mt-1">Start listening to radio or watching streams to see statistics</p>
+              <p className="text-sm font-medium text-muted-foreground">{t('noMediaData')}</p>
+              <p className="text-xs text-muted-foreground/50 mt-1">{t('startListeningHint')}</p>
             </Card>
           ) : (
             <div className="space-y-3">
@@ -234,7 +236,7 @@ export default function RadioStats() {
                         <div>
                           <p className="text-sm font-bold text-foreground">{station.stationName}</p>
                           <p className="text-xs text-muted-foreground">
-                            {station.sessionCount} session{station.sessionCount !== 1 ? 's' : ''}
+                            {station.sessionCount} {t('sessionLabel')}
                           </p>
                         </div>
                       </div>
@@ -269,7 +271,7 @@ export default function RadioStats() {
             className="flex-1 text-destructive hover:text-destructive"
           >
             <Trash2 className="w-4 h-4 mr-2" />
-            Reset
+            {t('resetLabel')}
           </Button>
         </div>
       </div>
