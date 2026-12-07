@@ -177,7 +177,7 @@ export default function ZakatCalculator() {
       setMetalPrices(prices);
     } catch (error) {
       console.error('Failed to load metal prices:', error);
-      setPriceError('Failed to load current metal prices');
+      setPriceError(t('failedLoadPrices'));
     } finally {
       setIsLoadingPrices(false);
     }
@@ -191,7 +191,7 @@ export default function ZakatCalculator() {
       setMetalPrices(prices);
     } catch (error) {
       console.error('Failed to refresh metal prices:', error);
-      setPriceError('Failed to refresh metal prices');
+      setPriceError(t('failedRefreshPrices'));
     } finally {
       setIsLoadingPrices(false);
     }
@@ -395,14 +395,14 @@ export default function ZakatCalculator() {
               <div className="flex items-start gap-3">
                 <Info className="w-5 h-5 text-primary mt-0.5" />
                 <div className="space-y-1">
-                  <p className="text-sm font-medium">About Zakat</p>
+                  <p className="text-sm font-medium">{t('aboutZakat')}</p>
                   <p className="text-xs text-muted-foreground">
-                    Zakat is 2.5% of your total wealth that exceeds the Nisab threshold for one lunar year.
-                    Current Nisab ({nisabStandard}): Gold {formatMoney(nisabGold)} | Silver {formatMoney(nisabSilver)}
+                    {t('zakatIntro')}
+                    {t('nisabStandardShort')} {nisabStandard}: {t('goldPriceLabel')} {formatMoney(nisabGold)} | {t('silverPriceLabel')} {formatMoney(nisabSilver)}
                   </p>
                   {metalPrices?.nisabData && (
                     <p className="text-xs text-green-600 font-medium">
-                      ✓ Nisab computed on-device ({metalPrices.nisabData.calculation_standard} standard)
+                      ✓ {t('nisabComputed')} ({metalPrices.nisabData.calculation_standard})
                     </p>
                   )}
                 </div>
@@ -415,15 +415,15 @@ export default function ZakatCalculator() {
             <CardHeader className="pb-3 border-b border-border/40 bg-muted/20">
               <CardTitle className="text-xs uppercase tracking-[0.2em] font-bold flex items-center gap-2 text-muted-foreground">
                 <DollarSign className="w-3.5 h-3.5 text-[#C9860A]" />
-                Currency & Standard
+                {t('currencyStandard')}
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="space-y-2">
-                <Label className="text-xs">Select currency</Label>
+                <Label className="text-xs">{t('selectCurrency')}</Label>
                 <Select value={currency} onValueChange={setCurrency}>
                   <SelectTrigger>
-                    <SelectValue placeholder="Select currency" />
+                    <SelectValue placeholder={t('selectCurrency')} />
                   </SelectTrigger>
                   <SelectContent>
                     {currencyOptions.map((code) => (
@@ -434,29 +434,29 @@ export default function ZakatCalculator() {
                   </SelectContent>
                 </Select>
                 <p className="text-xs text-muted-foreground">
-                  Display: {currencySymbol} ({currency})
+                  {t('displayLabel')} {currencySymbol} ({currency})
                 </p>
               </div>
               
               <div className="space-y-2">
-                <Label className="text-xs">Nisab Calculation Standard</Label>
+                <Label className="text-xs">{t('nisabStandardLabel')}</Label>
                 <Select value={nisabStandard} onValueChange={(value: 'classical' | 'common') => setNisabStandard(value)}>
                   <SelectTrigger>
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="classical">
-                      Classical (Gold: 87.48g, Silver: 612.36g)
+                      {t('classicalStandard')}
                     </SelectItem>
                     <SelectItem value="common">
-                      Common (Gold: 85g, Silver: 595g)
+                      {t('commonStandard')}
                     </SelectItem>
                   </SelectContent>
                 </Select>
                 <p className="text-xs text-muted-foreground">
                   {nisabStandard === 'classical' 
-                    ? 'Traditional calculation standard with precise weights'
-                    : 'Simplified calculation standard with rounded weights'
+                    ? t('classicalDesc')
+                    : t('commonDesc')
                   }
                 </p>
               </div>
@@ -468,7 +468,7 @@ export default function ZakatCalculator() {
             <CardHeader className="pb-3 border-b border-border/40 bg-muted/20">
               <CardTitle className="text-xs uppercase tracking-[0.2em] font-bold flex items-center gap-2 text-muted-foreground">
                 <Coins className="w-3.5 h-3.5 text-[#C9860A]" />
-                Metal Prices (per gram)
+                {t('metalPrices')}
                 <Button
                   variant="ghost"
                   size="sm"
@@ -490,7 +490,7 @@ export default function ZakatCalculator() {
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <Label className="text-xs">Gold Price ({currency})</Label>
+                  <Label className="text-xs">{t('goldPriceLabel')} ({currency})</Label>
                   <div className="flex items-center gap-2">
                     <Input
                       type="number"
@@ -499,12 +499,12 @@ export default function ZakatCalculator() {
                       className="bg-muted"
                     />
                     {metalPrices?.source === 'api' && (
-                      <div className="w-2 h-2 bg-green-500 rounded-full" title="Live price" />
+                      <div className="w-2 h-2 bg-green-500 rounded-full" title={t('livePrice')} />
                     )}
                   </div>
                 </div>
                 <div>
-                  <Label className="text-xs">Silver Price ({currency})</Label>
+                  <Label className="text-xs">{t('silverPriceLabel')} ({currency})</Label>
                   <div className="flex items-center gap-2">
                     <Input
                       type="number"
@@ -513,7 +513,7 @@ export default function ZakatCalculator() {
                       className="bg-muted"
                     />
                     {metalPrices?.source === 'api' && (
-                      <div className="w-2 h-2 bg-green-500 rounded-full" title="Live price" />
+                      <div className="w-2 h-2 bg-green-500 rounded-full" title={t('livePrice')} />
                     )}
                   </div>
                 </div>
@@ -523,7 +523,7 @@ export default function ZakatCalculator() {
                 <div className="text-xs text-muted-foreground space-y-1">
                   {currency !== 'USD' && exchangeRateData && (
                     <div className="flex justify-between items-center bg-primary/5 p-2 rounded-md">
-                      <span className="font-medium">Exchange Rate:</span>
+                      <span className="font-medium">{t('exchangeRateLabel')}</span>
                       <div className="text-right">
                         <span className="font-bold text-primary">
                           1 {currency} = {ExchangeRateFallbackService.getInverseRate(exchangeRateData.rate).toFixed(6)} USD
@@ -542,38 +542,38 @@ export default function ZakatCalculator() {
                     </div>
                   )}
                   <div className="flex justify-between">
-                    <span>Price Source:</span>
+                    <span>{t('priceSource')}</span>
                     <span className={`capitalize ${metalPrices.source === 'fallback' ? 'text-orange-500 font-medium' : 'text-green-500'}`}>
-                      {metalPrices.source === 'api' ? 'Live Market' : 'Market Fallback'}
+                      {metalPrices.source === 'api' ? t('liveMarket') : t('marketFallback')}
                     </span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Last Updated:</span>
+                    <span>{t('lastUpdated')}</span>
                     <span>{new Date(metalPrices.lastUpdated).toLocaleTimeString()}</span>
                   </div>
                   {metalPrices.goldToSilverRatio && (
                     <div className="flex justify-between">
-                      <span>Gold/Silver Ratio:</span>
+                      <span>{t('goldSilverRatio')}</span>
                       <span>{metalPrices.goldToSilverRatio.toFixed(1)}:1</span>
                     </div>
                   )}
                   {metalPrices.nisabData && (
                     <>
                       <div className="flex justify-between">
-                        <span>Nisab Standard:</span>
+                        <span>{t('nisabStandardShort')}</span>
                         <span className="text-green-600 capitalize">{metalPrices.nisabData.calculation_standard}</span>
                       </div>
                       <div className="flex justify-between">
-                        <span>Nisab Updated:</span>
+                        <span>{t('nisabUpdated')}</span>
                         <span>{new Date(metalPrices.nisabData.updated_at).toLocaleTimeString()}</span>
                       </div>
                     </>
                   )}
                   {currency !== 'USD' && (
                     <div className="flex justify-between">
-                      <span>Exchange Rate (USD/{currency}):</span>
+                      <span>{t('exchangeRateLabel')} (USD/{currency})</span>
                       <span className={!metalPrices.exchangeRate || metalPrices.exchangeRate === 1 ? 'text-orange-500' : ''}>
-                        {metalPrices.exchangeRate?.toFixed(4) || '1.0000 (Local)'}
+                        {metalPrices.exchangeRate?.toFixed(4) || t('localLabel')}
                       </span>
                     </div>
                   )}
@@ -582,7 +582,7 @@ export default function ZakatCalculator() {
 
               {/* Disclaimer */}
               <div className="text-xs text-muted-foreground italic border-t pt-2">
-                Prices are based on global spot rates; local market premiums may apply.
+                {t('priceDisclaimer')}
               </div>
             </CardContent>
           </Card>
@@ -593,13 +593,13 @@ export default function ZakatCalculator() {
               <AccordionTrigger className="text-xs uppercase tracking-[0.2em] font-bold hover:no-underline py-4">
                 <div className="flex items-center gap-2 text-muted-foreground">
                   <Banknote className="w-4 h-4 text-[#C9860A]" />
-                  Assets <span className="font-serif italic text-sm tracking-normal text-foreground ml-2">{formatMoney(totalAssets)}</span>
+                  {t('assetsLabel')} <span className="font-serif italic text-sm tracking-normal text-foreground ml-2">{formatMoney(totalAssets)}</span>
                 </div>
               </AccordionTrigger>
               <AccordionContent>
                 <div className="space-y-3 pt-2">
                   <div>
-                    <Label className="text-xs">Cash on Hand</Label>
+                    <Label className="text-xs">{t('cashOnHand')}</Label>
                     <Input
                       type="number"
                       value={assets.cash || ''}
@@ -608,7 +608,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Bank Balance</Label>
+                    <Label className="text-xs">{t('bankBalance')}</Label>
                     <Input
                       type="number"
                       value={assets.bankBalance || ''}
@@ -617,12 +617,12 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Gold Calculator</Label>
+                    <Label className="text-xs">{t('goldCalculator')}</Label>
                     <div className="space-y-3 p-3 bg-muted/30 rounded-lg">
                       {/* Amount and Unit Row */}
                       <div className="grid grid-cols-2 gap-2">
                         <div>
-                          <Label className="text-xs text-muted-foreground">Amount</Label>
+                          <Label className="text-xs text-muted-foreground">{t('amountLabel')}</Label>
                           <Input
                             type="number"
                             value={goldCalculator.amount || ''}
@@ -632,15 +632,15 @@ export default function ZakatCalculator() {
                           />
                         </div>
                         <div>
-                          <Label className="text-xs text-muted-foreground">Unit</Label>
+                          <Label className="text-xs text-muted-foreground">{t('unitLabel')}</Label>
                           <Select value={goldCalculator.unit} onValueChange={(value) => updateGoldCalculator('unit', value as 'grams' | 'tolas' | 'ounces')}>
                             <SelectTrigger>
                               <SelectValue />
                             </SelectTrigger>
                             <SelectContent>
-                              <SelectItem value="grams">Grams</SelectItem>
-                              <SelectItem value="tolas">Tolas</SelectItem>
-                              <SelectItem value="ounces">Ounces</SelectItem>
+                              <SelectItem value="grams">{t('grams')}</SelectItem>
+                              <SelectItem value="tolas">{t('tolas')}</SelectItem>
+                              <SelectItem value="ounces">{t('ounces')}</SelectItem>
                             </SelectContent>
                           </Select>
                         </div>
@@ -648,7 +648,7 @@ export default function ZakatCalculator() {
 
                       {/* Karat Selection */}
                       <div>
-                        <Label className="text-xs text-muted-foreground">Gold Karat</Label>
+                        <Label className="text-xs text-muted-foreground">{t('goldKarat')}</Label>
                         <Select value={goldCalculator.karat.toString()} onValueChange={(value) => updateGoldCalculator('karat', parseInt(value))}>
                           <SelectTrigger>
                             <SelectValue />
@@ -656,7 +656,7 @@ export default function ZakatCalculator() {
                           <SelectContent>
                             {GOLD_KARAT_OPTIONS.map((karat) => (
                               <SelectItem key={karat.value} value={karat.value.toString()}>
-                                {karat.label} ({Math.round(karat.purity * 100)}% pure)
+                                {karat.label} ({Math.round(karat.purity * 100)}%)
                               </SelectItem>
                             ))}
                           </SelectContent>
@@ -667,14 +667,14 @@ export default function ZakatCalculator() {
                       <div className="space-y-1 pt-2 border-t">
                         <div className="text-xs text-muted-foreground">
                           <div className="flex justify-between">
-                            <span>Pure Gold Content:</span>
+                            <span>{t('pureGoldContent')}</span>
                             <span>
                               {(goldCalculator.amount * UNIT_CONVERSIONS[goldCalculator.unit] *
-                                GOLD_KARAT_OPTIONS.find(k => k.value === goldCalculator.karat)?.purity || 0).toFixed(2)} grams
+                                GOLD_KARAT_OPTIONS.find(k => k.value === goldCalculator.karat)?.purity || 0).toFixed(2)} {t('grams')}
                             </span>
                           </div>
                           <div className="flex justify-between">
-                            <span>Current Gold Price:</span>
+                            <span>{t('currentGoldPrice')}</span>
                             <span>{goldPrice.toFixed(2)} {currency}/gram</span>
                           </div>
                         </div>
@@ -683,7 +683,7 @@ export default function ZakatCalculator() {
                       {/* Calculated Value */}
                       <div className="bg-[#C9860A]/5 border border-[#C9860A]/20 p-3 rounded-lg mt-2">
                         <div className="flex justify-between items-center">
-                          <span className="text-xs font-semibold uppercase tracking-wider text-[#C9860A]">Total Gold Value</span>
+                          <span className="text-xs font-semibold uppercase tracking-wider text-[#C9860A]">{t('totalGoldValue')}</span>
                           <span className="text-lg font-bold text-foreground font-serif italic">
                             {formatMoney(calculateGoldValue)}
                           </span>
@@ -692,12 +692,12 @@ export default function ZakatCalculator() {
                     </div>
                   </div>
                   <div>
-                    <Label className="text-xs">Silver Calculator</Label>
+                    <Label className="text-xs">{t('silverCalculator')}</Label>
                     <div className="space-y-3 p-3 bg-muted/30 rounded-lg">
                       {/* Amount and Unit Row */}
                       <div className="grid grid-cols-2 gap-2">
                         <div>
-                          <Label className="text-xs text-muted-foreground">Amount</Label>
+                          <Label className="text-xs text-muted-foreground">{t('amountLabel')}</Label>
                           <Input
                             type="number"
                             value={silverCalculator.amount || ''}
@@ -707,15 +707,15 @@ export default function ZakatCalculator() {
                           />
                         </div>
                         <div>
-                          <Label className="text-xs text-muted-foreground">Unit</Label>
+                          <Label className="text-xs text-muted-foreground">{t('unitLabel')}</Label>
                           <Select value={silverCalculator.unit} onValueChange={(value) => updateSilverCalculator('unit', value as 'grams' | 'tolas' | 'ounces')}>
                             <SelectTrigger>
                               <SelectValue />
                             </SelectTrigger>
                             <SelectContent>
-                              <SelectItem value="grams">Grams</SelectItem>
-                              <SelectItem value="tolas">Tolas</SelectItem>
-                              <SelectItem value="ounces">Ounces</SelectItem>
+                              <SelectItem value="grams">{t('grams')}</SelectItem>
+                              <SelectItem value="tolas">{t('tolas')}</SelectItem>
+                              <SelectItem value="ounces">{t('ounces')}</SelectItem>
                             </SelectContent>
                           </Select>
                         </div>
@@ -723,7 +723,7 @@ export default function ZakatCalculator() {
 
                       {/* Purity Selection */}
                       <div>
-                        <Label className="text-xs text-muted-foreground">Silver Purity</Label>
+                        <Label className="text-xs text-muted-foreground">{t('silverPurity')}</Label>
                         <Select value={silverCalculator.purity.toString()} onValueChange={(value) => updateSilverCalculator('purity', parseInt(value))}>
                           <SelectTrigger>
                             <SelectValue />
@@ -731,7 +731,7 @@ export default function ZakatCalculator() {
                           <SelectContent>
                             {SILVER_PURITY_OPTIONS.map((purity) => (
                               <SelectItem key={purity.value} value={purity.value.toString()}>
-                                {purity.label} ({Math.round(purity.purity * 1000)/10}% pure)
+                                {purity.label} ({Math.round(purity.purity * 1000)/10}%)
                               </SelectItem>
                             ))}
                           </SelectContent>
@@ -742,14 +742,14 @@ export default function ZakatCalculator() {
                       <div className="space-y-1 pt-2 border-t">
                         <div className="text-xs text-muted-foreground">
                           <div className="flex justify-between">
-                            <span>Pure Silver Content:</span>
+                            <span>{t('pureSilverContent')}</span>
                             <span>
                               {(silverCalculator.amount * UNIT_CONVERSIONS[silverCalculator.unit] *
-                                SILVER_PURITY_OPTIONS.find(p => p.value === silverCalculator.purity)?.purity || 0).toFixed(2)} grams
+                                SILVER_PURITY_OPTIONS.find(p => p.value === silverCalculator.purity)?.purity || 0).toFixed(2)} {t('grams')}
                             </span>
                           </div>
                           <div className="flex justify-between">
-                            <span>Current Silver Price:</span>
+                            <span>{t('currentSilverPrice')}</span>
                             <span>{silverPrice.toFixed(2)} {currency}/gram</span>
                           </div>
                         </div>
@@ -758,7 +758,7 @@ export default function ZakatCalculator() {
                       {/* Calculated Value */}
                       <div className="bg-[#C9860A]/5 border border-[#C9860A]/20 p-3 rounded-lg mt-2">
                         <div className="flex justify-between items-center">
-                          <span className="text-xs font-semibold uppercase tracking-wider text-[#C9860A]">Total Silver Value</span>
+                          <span className="text-xs font-semibold uppercase tracking-wider text-[#C9860A]">{t('totalSilverValue')}</span>
                           <span className="text-lg font-bold text-foreground font-serif italic">
                             {formatMoney(calculateSilverValue)}
                           </span>
@@ -767,7 +767,7 @@ export default function ZakatCalculator() {
                     </div>
                   </div>
                   <div>
-                    <Label className="text-xs">Stocks & Investments</Label>
+                    <Label className="text-xs">{t('stocksInvestments')}</Label>
                     <Input
                       type="number"
                       value={assets.stocks || ''}
@@ -776,7 +776,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Business Assets</Label>
+                    <Label className="text-xs">{t('businessAssets')}</Label>
                     <Input
                       type="number"
                       value={assets.businessAssets || ''}
@@ -785,7 +785,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Money Owed to You</Label>
+                    <Label className="text-xs">{t('moneyOwed')}</Label>
                     <Input
                       type="number"
                       value={assets.receivables || ''}
@@ -794,7 +794,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Other Assets</Label>
+                    <Label className="text-xs">{t('otherAssets')}</Label>
                     <Input
                       type="number"
                       value={assets.otherAssets || ''}
@@ -813,13 +813,13 @@ export default function ZakatCalculator() {
               <AccordionTrigger className="text-xs uppercase tracking-[0.2em] font-bold hover:no-underline py-4">
                 <div className="flex items-center gap-2 text-muted-foreground">
                   <Building className="w-4 h-4 text-destructive" />
-                  Liabilities <span className="font-serif italic text-sm tracking-normal text-destructive ml-2">{formatMoney(totalLiabilities)}</span>
+                  {t('liabilitiesLabel')} <span className="font-serif italic text-sm tracking-normal text-destructive ml-2">{formatMoney(totalLiabilities)}</span>
                 </div>
               </AccordionTrigger>
               <AccordionContent>
                 <div className="space-y-3 pt-2">
                   <div>
-                    <Label className="text-xs">Personal Debts</Label>
+                    <Label className="text-xs">{t('personalDebts')}</Label>
                     <Input
                       type="number"
                       value={liabilities.debts || ''}
@@ -828,7 +828,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Loans</Label>
+                    <Label className="text-xs">{t('loansLabel')}</Label>
                     <Input
                       type="number"
                       value={liabilities.loans || ''}
@@ -837,7 +837,7 @@ export default function ZakatCalculator() {
                     />
                   </div>
                   <div>
-                    <Label className="text-xs">Due Bills & Payments</Label>
+                    <Label className="text-xs">{t('dueBills')}</Label>
                     <Input
                       type="number"
                       value={liabilities.bills || ''}
@@ -856,25 +856,25 @@ export default function ZakatCalculator() {
             <CardHeader className="pb-3 border-b border-white/5 relative z-10">
               <CardTitle className="text-xs uppercase tracking-[0.2em] font-bold flex items-center gap-2 text-[#C9860A]">
                 <Calculator className="w-3.5 h-3.5" />
-                Zakat Calculation
+                {t('zakatCalculation')}
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="space-y-2 text-sm">
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Total Assets:</span>
+                  <span className="text-muted-foreground">{t('totalAssetsLabel')}</span>
                   <span className="font-medium">{formatMoney(totalAssets)}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Total Liabilities:</span>
+                  <span className="text-muted-foreground">{t('totalLiabilitiesLabel')}</span>
                   <span className="font-medium text-destructive">- {formatMoney(totalLiabilities)}</span>
                 </div>
                 <div className="border-t pt-2 flex justify-between">
-                  <span className="font-medium">Net Worth:</span>
+                  <span className="font-medium">{t('netWorth')}</span>
                   <span className="font-bold">{formatMoney(netWorth)}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Nisab Threshold:</span>
+                  <span className="text-muted-foreground">{t('nisabThreshold')}</span>
                   <span className="font-medium">{formatMoney(nisab)}</span>
                 </div>
               </div>
@@ -884,17 +884,17 @@ export default function ZakatCalculator() {
                 <div className="text-center relative z-10">
                   {isZakatDue ? (
                     <>
-                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-[#C9860A] mb-2">Your Zakat Due (2.5%)</p>
+                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-[#C9860A] mb-2">{t('zakatDue')}</p>
                       <p className="text-4xl font-bold text-white font-serif italic tracking-tight">{formatMoney(zakatAmount)}</p>
                       <p className="text-xs text-white/50 mt-3 font-medium">
-                        May Allah accept your Zakat and bless your wealth
+                        {t('zakatAccept')}
                       </p>
                     </>
                   ) : (
                     <>
-                      <p className="text-sm font-semibold">Zakat Not Due</p>
+                      <p className="text-sm font-semibold">{t('zakatNotDue')}</p>
                       <p className="text-xs text-muted-foreground mt-1">
-                        Your net worth is below the Nisab threshold
+                        {t('belowNisab')}
                       </p>
                     </>
                   )}
@@ -902,7 +902,7 @@ export default function ZakatCalculator() {
               </div>
 
               <Button variant="outline" onClick={resetCalculator} className="w-full">
-                Reset Calculator
+                {t('resetCalculator')}
               </Button>
             </CardContent>
           </Card>
@@ -910,18 +910,18 @@ export default function ZakatCalculator() {
           {/* Zakat Info */}
           <Card className="border-border/40 shadow-sm overflow-hidden">
             <CardHeader className="pb-3 border-b border-border/40 bg-muted/20">
-              <CardTitle className="text-xs uppercase tracking-[0.2em] font-bold text-muted-foreground">Who Can Receive Zakat?</CardTitle>
+              <CardTitle className="text-xs uppercase tracking-[0.2em] font-bold text-muted-foreground">{t('whoReceives')}</CardTitle>
             </CardHeader>
             <CardContent>
               <ul className="text-xs text-muted-foreground space-y-1">
-                <li>• The poor (Al-Fuqara)</li>
-                <li>• The needy (Al-Masakin)</li>
-                <li>• Zakat administrators (Al-Amilina Alayha)</li>
-                <li>• Those whose hearts are to be reconciled (Al-Mu'allafah Qulubuhum)</li>
-                <li>• Those in bondage (Fir-Riqab)</li>
-                <li>• Those in debt (Al-Gharimun)</li>
-                <li>• In the cause of Allah (Fi Sabilillah)</li>
-                <li>• The wayfarer (Ibn As-Sabil)</li>
+                <li>• {t('zakatRecipient1')}</li>
+                <li>• {t('zakatRecipient2')}</li>
+                <li>• {t('zakatRecipient3')}</li>
+                <li>• {t('zakatRecipient4')}</li>
+                <li>• {t('zakatRecipient5')}</li>
+                <li>• {t('zakatRecipient6')}</li>
+                <li>• {t('zakatRecipient7')}</li>
+                <li>• {t('zakatRecipient8')}</li>
               </ul>
             </CardContent>
           </Card>
