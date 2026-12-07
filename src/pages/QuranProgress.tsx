@@ -41,7 +41,7 @@ export default function QuranProgress() {
         console.error('Error loading progress data:', error);
         toast({
           title: 'Error',
-          description: 'Failed to load progress data',
+          description: t('failedLoadProgress'),
           variant: 'destructive'
         });
       } finally {
@@ -92,7 +92,7 @@ export default function QuranProgress() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BarChart3 className="w-5 h-5" />
-                Overall Progress
+                {t('overallProgressLabel')}
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-6">
@@ -126,7 +126,7 @@ export default function QuranProgress() {
                     <div className="absolute inset-0 flex items-center justify-center">
                       <div>
                         <div className="text-2xl font-bold">{Math.round(overallProgress?.percentage || 0)}%</div>
-                        <div className="text-xs text-muted-foreground">Complete</div>
+                        <div className="text-xs text-muted-foreground">{t('completeLabel')}</div>
                       </div>
                     </div>
                   </div>
@@ -134,7 +134,7 @@ export default function QuranProgress() {
                     <p className="text-3xl font-bold text-primary">
                       {overallProgress?.completedSurahs || 0} / {overallProgress?.totalSurahs || 114}
                     </p>
-                    <p className="text-sm text-muted-foreground">Surahs</p>
+                    <p className="text-sm text-muted-foreground">{t('surahs')}</p>
                   </div>
                 </div>
 
@@ -147,9 +147,9 @@ export default function QuranProgress() {
                     <p className="text-3xl font-bold text-orange-600">
                       {streak?.currentStreak || 0}
                     </p>
-                    <p className="text-sm text-muted-foreground">Day Streak</p>
+                    <p className="text-sm text-muted-foreground">{t('dayStreak')}</p>
                     <p className="text-xs text-muted-foreground">
-                      Longest: {streak?.longestStreak || 0} days
+                      {t('longestLabel')} {streak?.longestStreak || 0} {t('days')}
                     </p>
                   </div>
                 </div>
@@ -161,9 +161,9 @@ export default function QuranProgress() {
                     <p className="text-3xl font-bold text-blue-600">
                       {(overallProgress?.completedAyahs || 0).toLocaleString()}
                     </p>
-                    <p className="text-sm text-muted-foreground">Ayahs Read</p>
+                    <p className="text-sm text-muted-foreground">{t('ayahsRead')}</p>
                     <p className="text-xs text-muted-foreground">
-                      of {(overallProgress?.totalAyahs || 6236).toLocaleString()} total
+                      {t('ofLabel')} {(overallProgress?.totalAyahs || 6236).toLocaleString()} {t('total')}
                     </p>
                   </div>
                 </div>
@@ -173,7 +173,7 @@ export default function QuranProgress() {
               <div className="space-y-2">
                 <Progress value={overallProgress?.percentage || 0} className="h-4" />
                 <p className="text-center text-sm text-muted-foreground">
-                  {overallProgress?.completedAyahs?.toLocaleString() || 0} / {overallProgress?.totalAyahs?.toLocaleString() || 6236} ayahs completed
+                  {overallProgress?.completedAyahs?.toLocaleString() || 0} / {overallProgress?.totalAyahs?.toLocaleString() || 6236} {t('ayahsCompleted')}
                 </p>
               </div>
             </CardContent>
@@ -184,28 +184,28 @@ export default function QuranProgress() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Clock className="w-5 h-5" />
-                Reading Statistics
+                {t('readingStats')}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="text-center p-4 bg-muted/30 rounded-lg">
                   <p className="text-2xl font-bold text-green-600">{streak?.totalDaysRead || 0}</p>
-                  <p className="text-sm text-muted-foreground">Total Days Read</p>
+                  <p className="text-sm text-muted-foreground">{t('totalDaysRead')}</p>
                 </div>
                 <div className="text-center p-4 bg-muted/30 rounded-lg">
                   <p className="text-2xl font-bold text-blue-600">{overallProgress?.completedSurahs || 0}</p>
-                  <p className="text-sm text-muted-foreground">Surahs Completed</p>
+                  <p className="text-sm text-muted-foreground">{t('surahsCompleted')}</p>
                 </div>
                 <div className="text-center p-4 bg-muted/30 rounded-lg">
                   <p className="text-2xl font-bold text-purple-600">
                     {streak?.currentStreak || 0}
                   </p>
-                  <p className="text-sm text-muted-foreground">Current Streak</p>
+                  <p className="text-sm text-muted-foreground">{t('currentStreakLabel')}</p>
                 </div>
                 <div className="text-center p-4 bg-muted/30 rounded-lg">
                   <p className="text-2xl font-bold text-orange-600">{streak?.longestStreak || 0}</p>
-                  <p className="text-sm text-muted-foreground">Longest Streak</p>
+                  <p className="text-sm text-muted-foreground">{t('longestStreak')}</p>
                 </div>
               </div>
             </CardContent>
@@ -216,7 +216,7 @@ export default function QuranProgress() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Award className="w-5 h-5" />
-                Achievements
+                {t('achievements')}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -232,7 +232,7 @@ export default function QuranProgress() {
                         <h3 className="font-semibold text-sm">{achievement.title}</h3>
                         <p className="text-xs text-muted-foreground">{achievement.description}</p>
                         <p className="text-xs text-muted-foreground mt-1">
-                          Unlocked {formatDate(achievement.unlockedAt)}
+                          {t('unlockedLabel')} {formatDate(achievement.unlockedAt)}
                         </p>
                       </div>
                     </div>
@@ -241,7 +241,7 @@ export default function QuranProgress() {
               ) : (
                 <div className="text-center py-8">
                   <div className="text-6xl mb-4">🏆</div>
-                  <p className="text-muted-foreground">No achievements yet. Start reading to unlock them!</p>
+                  <p className="text-muted-foreground">{t('noAchievementsYet')}</p>
                 </div>
               )}
             </CardContent>
@@ -254,7 +254,7 @@ export default function QuranProgress() {
               className="gap-2"
             >
               <BookOpen className="w-4 h-4" />
-              Continue Reading
+              {t('continueReading')}
             </Button>
             <Button 
               variant="outline"
@@ -262,7 +262,7 @@ export default function QuranProgress() {
               className="gap-2"
             >
               <ChevronLeft className="w-4 h-4" />
-              Back to Dashboard
+              {t('backToDashboard')}
             </Button>
           </div>
         </div>

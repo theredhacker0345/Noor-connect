@@ -128,10 +128,10 @@ export default function PrayerStats() {
           <div className="bg-gradient-to-br from-[#C9860A]/20 via-[#C9860A]/5 to-transparent p-6 relative">
             <div className="absolute top-0 right-0 w-32 h-32 bg-[#C9860A]/20 rounded-full blur-[20px] pointer-events-none" />
             <div className="text-center relative z-10">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C9860A] mb-2">30-Day Completion Rate</p>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C9860A] mb-2">{t('completionRate30')}</p>
               <p className="text-6xl font-bold text-white font-serif italic mb-2 drop-shadow-md">{completionRate}%</p>
               <p className="text-xs font-medium text-white/60">
-                {stats.completedPrayers} of {stats.totalPrayers} prayers
+                {stats.completedPrayers} {t('ofLabel')} {stats.totalPrayers} {t('notifHistoryPrayers')}
               </p>
             </div>
           </div>
@@ -145,28 +145,28 @@ export default function PrayerStats() {
           <Card className="p-5 bg-card border-border/40 shadow-sm">
             <div className="flex items-center gap-2 text-[#C9860A] mb-3">
               <TrendingUp className="w-4 h-4" />
-              <span className="text-xs font-bold uppercase tracking-[0.2em]">Current Streak</span>
+              <span className="text-xs font-bold uppercase tracking-[0.2em]">{t('currentStreakLabel')}</span>
             </div>
-            <p className="text-3xl font-bold font-serif italic text-foreground">{stats.currentStreak} <span className="text-sm not-italic text-muted-foreground">days</span></p>
+            <p className="text-3xl font-bold font-serif italic text-foreground">{stats.currentStreak} <span className="text-sm not-italic text-muted-foreground">{t('days')}</span></p>
           </Card>
           <Card className="p-5 bg-card border-border/40 shadow-sm">
             <div className="flex items-center gap-2 text-[#C9860A] mb-3">
               <Award className="w-4 h-4" />
-              <span className="text-xs font-bold uppercase tracking-[0.2em]">Best Streak</span>
+              <span className="text-xs font-bold uppercase tracking-[0.2em]">{t('bestStreak')}</span>
             </div>
-            <p className="text-3xl font-bold font-serif italic text-foreground">{stats.longestStreak} <span className="text-sm not-italic text-muted-foreground">days</span></p>
+            <p className="text-3xl font-bold font-serif italic text-foreground">{stats.longestStreak} <span className="text-sm not-italic text-muted-foreground">{t('days')}</span></p>
           </Card>
           <Card className="p-5 bg-card border-border/40 shadow-sm">
             <div className="flex items-center gap-2 text-[#C9860A] mb-3">
               <Target className="w-4 h-4" />
-              <span className="text-xs font-bold uppercase tracking-[0.2em]">Weekly Average</span>
+              <span className="text-xs font-bold uppercase tracking-[0.2em]">{t('weeklyAverage')}</span>
             </div>
             <p className="text-3xl font-bold font-serif italic text-foreground">{stats.weeklyAverage}<span className="text-sm not-italic text-muted-foreground">/5</span></p>
           </Card>
           <Card className="p-5 bg-card border-border/40 shadow-sm">
             <div className="flex items-center gap-2 text-[#C9860A] mb-3">
               <Calendar className="w-4 h-4" />
-              <span className="text-xs font-bold uppercase tracking-[0.2em]">Days Tracked</span>
+              <span className="text-xs font-bold uppercase tracking-[0.2em]">{t('daysTracked')}</span>
             </div>
             <p className="text-3xl font-bold font-serif italic text-foreground">{history.length}</p>
           </Card>
@@ -175,7 +175,7 @@ export default function PrayerStats() {
         {/* Weekly Chart */}
         <Card className="bg-card border-border/40 shadow-sm">
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">Weekly Progress</CardTitle>
+            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">{t('weeklyProgress')}</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="h-48">
@@ -201,7 +201,7 @@ export default function PrayerStats() {
         {/* Prayer Breakdown */}
         <Card className="bg-card border-border/40 shadow-sm">
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">Prayer Breakdown</CardTitle>
+            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">{t('prayerBreakdown')}</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex gap-4">
@@ -245,7 +245,7 @@ export default function PrayerStats() {
         {/* Recent History */}
         <Card className="bg-card border-border/40 shadow-sm pb-8">
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">Recent History</CardTitle>
+            <CardTitle className="text-sm font-bold uppercase tracking-[0.2em]">{t('recentHistory')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-2">
             {history.slice(0, 7).map(day => (
