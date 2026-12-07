@@ -7,8 +7,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { getCollectionByName, HadithCollection, HadithBook } from "@/data/hadith-collections";
 import { getHadithCollectionMetadata } from "@/lib/hadith";
+import { useI18n } from "@/hooks/useI18n";
 
 export function HadithBookView() {
+  const { t } = useI18n();
   const { collection } = useParams<{ collection: string }>();
   const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
@@ -88,6 +90,7 @@ export function HadithBookView() {
 }
 
 const BookCard = memo(function BookCard({ book, collection, navigate }: BookCardProps) {
+  const { t } = useI18n();
   return (
     <Card
       className="group cursor-pointer transition-all duration-300 hover:shadow-lg hover:scale-[1.02] border-border/50 hover:border-primary/30"
@@ -115,7 +118,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
           <div className="flex items-center gap-2">
             <Users className="w-3 h-3 text-muted-foreground" />
             <span className="text-xs text-muted-foreground">
-              {book.hadithCount} hadith
+              {book.hadithCount} {t('hadithUnit')}
             </span>
           </div>
         )}
@@ -136,7 +139,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="flex flex-col items-center gap-4 text-muted-foreground">
           <Loader2 className="w-8 h-8 animate-spin" />
-          <span className="text-lg">Loading collection...</span>
+          <span className="text-lg">{t('loadingCollection')}</span>
         </div>
       </div>
     );
@@ -147,16 +150,16 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center">
           <h2 className="text-xl font-semibold text-foreground mb-2">
-            Collection Not Found
+            {t('collectionNotFound')}
           </h2>
           <p className="text-muted-foreground">
-            The requested Hadith collection could not be found.
+            {t('collectionNotFoundDesc')}
           </p>
           <Button
             onClick={() => navigate("/hadith-collections")}
             className="mt-4"
           >
-            Browse Collections
+            {t('browseCollections')}
           </Button>
         </div>
       </div>
@@ -192,23 +195,23 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
           <CardContent className="p-6">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div>
-                <h3 className="font-semibold text-foreground mb-2">Compiler</h3>
+                <h3 className="font-semibold text-foreground mb-2">{t('compilerLabel')}</h3>
                 <p className="text-sm text-muted-foreground">{collectionData.author}</p>
                 <p className="text-xs text-muted-foreground">{collectionData.compilerPeriod}</p>
               </div>
               <div>
-                <h3 className="font-semibold text-foreground mb-2">Statistics</h3>
+                <h3 className="font-semibold text-foreground mb-2">{t('statisticsLabel')}</h3>
                 <div className="space-y-1">
                   <p className="text-sm">
-                    <span className="font-medium">{collectionData.totalBooks}</span> Books
+                    <span className="font-medium">{collectionData.totalBooks}</span> {t('statBooks')}
                   </p>
                   <p className="text-sm">
-                    <span className="font-medium">{collectionData.totalHadith.toLocaleString()}</span> Hadith
+                    <span className="font-medium">{collectionData.totalHadith.toLocaleString()}</span> {t('hadithUnit')}
                   </p>
                 </div>
               </div>
               <div>
-                <h3 className="font-semibold text-foreground mb-2">Description</h3>
+                <h3 className="font-semibold text-foreground mb-2">{t('descriptionLabel')}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {collectionData.description}
                 </p>
@@ -221,7 +224,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
         <div className="relative max-w-md mx-auto mb-6">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
-            placeholder="Search books..."
+            placeholder={t('searchBooks')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="pl-10 rounded-xl border-border/50 focus:border-primary/50"
@@ -234,14 +237,14 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             <div className="max-w-md mx-auto">
               <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                Couldn't load the book list
+                {t('loadBooksFailed')}
               </h3>
               <p className="text-muted-foreground mb-4">
-                Check your connection and try again.
+                {t('verifyErrorDesc')}
               </p>
               <Button onClick={() => setRetryCount(c => c + 1)} className="rounded-xl">
                 <RefreshCw className="w-4 h-4 mr-2" />
-                Retry
+                {t('retry')}
               </Button>
             </div>
           </div>
@@ -265,10 +268,10 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             <div className="max-w-md mx-auto">
               <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                Books Not Imported Yet
+                {t('booksNotImported')}
               </h3>
               <p className="text-muted-foreground">
-                This collection is configured, but its books are not available locally yet.
+                {t('booksNotImportedDesc')}
               </p>
             </div>
           </div>
@@ -279,10 +282,10 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             <div className="max-w-md mx-auto">
               <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                No Chapters Found
+                {t('noChaptersFound')}
               </h3>
               <p className="text-muted-foreground">
-                Try adjusting your search terms to find what you're looking for.
+                {t('adjustSearchHint')}
               </p>
             </div>
           </div>

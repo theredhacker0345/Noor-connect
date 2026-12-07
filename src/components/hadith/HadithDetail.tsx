@@ -14,7 +14,7 @@ import { useI18n } from "@/hooks/useI18n";
 import { useHadithBookmarks } from "@/hooks/useHadithBookmarks";
 
 export function HadithDetail() {
-  useI18n(); // subscribe to language changes
+  const { t } = useI18n(); // subscribe to language changes
   const { collection, book, hadithNumber } = useParams<{ collection: string; book: string; hadithNumber: string }>();
   const navigate = useNavigate();
   const location = useLocation();
@@ -67,10 +67,10 @@ export function HadithDetail() {
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
-      toast({ title: "Copied to clipboard" });
+      toast({ title: t('copiedToClipboard') });
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      toast({ title: "Failed to copy", variant: "destructive" });
+      toast({ title: t('failedToCopy'), variant: "destructive" });
     }
   };
 
@@ -101,9 +101,9 @@ export function HadithDetail() {
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center max-w-md mx-auto px-4">
           <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
-          <h2 className="text-xl font-semibold mb-2">Hadith Not Found</h2>
-          <p className="text-muted-foreground mb-4">The requested hadith could not be found.</p>
-          <Button onClick={() => navigate(`/hadith-book/${collection}/${book}`)}>Back to Book</Button>
+          <h2 className="text-xl font-semibold mb-2">{t('hadithNotFound')}</h2>
+          <p className="text-muted-foreground mb-4">{t('hadithNotFoundDesc')}</p>
+          <Button onClick={() => navigate(`/hadith-book/${collection}/${book}`)}>{t('backToBook')}</Button>
         </div>
       </div>
     );
@@ -120,16 +120,16 @@ export function HadithDetail() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-lg font-bold text-foreground">Hadith Detail</h1>
+            <h1 className="text-lg font-bold text-foreground">{t('hadithDetail')}</h1>
             <p className="text-sm text-muted-foreground">
-              {getCollectionByName(hadith.collection ?? collection)?.title ?? hadith.collection ?? collection} — {hadith.bookName ?? `Book ${book}`} (#{hadith.hadithNumber})
+              {getCollectionByName(hadith.collection ?? collection)?.title ?? hadith.collection ?? collection} — {hadith.bookName ?? t('verifyBookNum', { book })} (#{hadith.hadithNumber})
             </p>
           </div>
           <div className="flex gap-2">
             <Button
               variant="ghost"
               size="icon"
-              title={bookmarked ? "Remove bookmark" : "Bookmark this hadith"}
+              title={bookmarked ? t('removeBookmark') : t('bookmarkThisHadith')}
               onClick={() => toggleBookmark({
                 collection: collection!,
                 bookNumber: book!,
@@ -142,10 +142,10 @@ export function HadithDetail() {
             >
               <Bookmark className={`w-4 h-4 ${bookmarked ? "fill-primary text-primary" : "text-muted-foreground"}`} />
             </Button>
-            <Button variant="ghost" size="icon" title="Copy hadith text" onClick={handleCopy} className="rounded-xl">
+            <Button variant="ghost" size="icon" title={t('copyHadithText')} onClick={handleCopy} className="rounded-xl">
               {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
             </Button>
-            <Button variant="ghost" size="icon" title="Share hadith" onClick={handleShare} className="rounded-xl">
+            <Button variant="ghost" size="icon" title={t('shareHadith')} onClick={handleShare} className="rounded-xl">
               <Share2 className="w-4 h-4" />
             </Button>
           </div>
@@ -161,7 +161,7 @@ export function HadithDetail() {
             className="flex-1 rounded-xl"
           >
             <ChevronLeft className="w-4 h-4 mr-1" />
-            Previous
+            {t('previous')}
           </Button>
           <Button
             variant="outline"
@@ -170,7 +170,7 @@ export function HadithDetail() {
             onClick={() => nextHadith && navigateToHadith(nextHadith)}
             className="flex-1 rounded-xl"
           >
-            Next
+            {t('next')}
             <ChevronRight className="w-4 h-4 ml-1" />
           </Button>
         </div>
@@ -186,7 +186,7 @@ export function HadithDetail() {
               )}
               {bookmarked && (
                 <Badge variant="outline" className="ml-auto text-xs bg-primary/10 text-primary border-primary/20">
-                  Bookmarked
+                  {t('bookmarked')}
                 </Badge>
               )}
             </div>
@@ -199,7 +199,7 @@ export function HadithDetail() {
 
             {!i18n.language?.startsWith("ar") && hadith.englishTranslation && (
               <div>
-                <h3 className="text-sm font-semibold text-muted-foreground mb-2 uppercase tracking-wider">Translation</h3>
+                <h3 className="text-sm font-semibold text-muted-foreground mb-2 uppercase tracking-wider">{t('translation')}</h3>
                 <p className="text-base text-foreground leading-relaxed whitespace-pre-wrap">
                   {hadith.englishTranslation}
                 </p>
@@ -207,7 +207,7 @@ export function HadithDetail() {
             )}
 
             {hadith.narrator && (
-              <p className="text-sm font-semibold text-primary">Narrated by: {hadith.narrator}</p>
+              <p className="text-sm font-semibold text-primary">{t('narratedBy')} {hadith.narrator}</p>
             )}
 
             {tags.length > 0 && (
@@ -219,10 +219,10 @@ export function HadithDetail() {
             )}
 
             <div className="pt-4 border-t border-border/50 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-muted-foreground">
-              <div><span className="font-medium text-foreground">Collection:</span> {getCollectionByName(hadith.collection ?? collection)?.title ?? hadith.collection ?? collection}</div>
-              {hadith.chapterName && <div><span className="font-medium text-foreground">Chapter:</span> {hadith.chapterName}</div>}
-              {hadith.bookName && <div><span className="font-medium text-foreground">Book:</span> {hadith.bookName}</div>}
-              <div><span className="font-medium text-foreground">Hadith Number:</span> {hadith.hadithNumber}</div>
+              <div><span className="font-medium text-foreground">{t('collectionLabel')}</span> {getCollectionByName(hadith.collection ?? collection)?.title ?? hadith.collection ?? collection}</div>
+              {hadith.chapterName && <div><span className="font-medium text-foreground">{t('chapterLabel')}</span> {hadith.chapterName}</div>}
+              {hadith.bookName && <div><span className="font-medium text-foreground">{t('bookLabel')}</span> {hadith.bookName}</div>}
+              <div><span className="font-medium text-foreground">{t('hadithNumberLabel')}</span> {hadith.hadithNumber}</div>
             </div>
           </CardContent>
         </Card>
@@ -237,7 +237,7 @@ export function HadithDetail() {
             className="flex-1 rounded-xl"
           >
             <ChevronLeft className="w-4 h-4 mr-1" />
-            Previous
+            {t('previous')}
           </Button>
           <Button
             variant="outline"
@@ -246,7 +246,7 @@ export function HadithDetail() {
             onClick={() => nextHadith && navigateToHadith(nextHadith)}
             className="flex-1 rounded-xl"
           >
-            Next
+            {t('next')}
             <ChevronRight className="w-4 h-4 ml-1" />
           </Button>
         </div>

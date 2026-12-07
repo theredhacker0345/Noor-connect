@@ -2,6 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { BookIcon, Users, Calendar } from "lucide-react";
 import { HadithCollection } from "@/data/hadith-collections";
+import { useI18n } from "@/hooks/useI18n";
 
 interface CollectionCardProps {
   collection: HadithCollection;
@@ -9,6 +10,7 @@ interface CollectionCardProps {
 }
 
 export function CollectionCard({ collection, onClick }: CollectionCardProps) {
+  const { t } = useI18n();
   return (
     <Card 
       className="group cursor-pointer transition-all duration-300 hover:shadow-lg hover:scale-[1.02] border-border/50 hover:border-primary/30"
@@ -46,7 +48,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
             <BookIcon className="w-4 h-4 text-muted-foreground" />
             <div>
               <p className="text-xs font-semibold text-foreground">{collection.totalBooks}</p>
-              <p className="text-xs text-muted-foreground">Books</p>
+              <p className="text-xs text-muted-foreground">{t('statBooks')}</p>
             </div>
           </div>
           
@@ -54,7 +56,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
             <Users className="w-4 h-4 text-muted-foreground" />
             <div>
               <p className="text-xs font-semibold text-foreground">{collection.totalHadith.toLocaleString()}</p>
-              <p className="text-xs text-muted-foreground">Hadith</p>
+              <p className="text-xs text-muted-foreground">{t('hadithUnit')}</p>
             </div>
           </div>
           
@@ -62,7 +64,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
             <Calendar className="w-4 h-4 text-muted-foreground" />
             <div>
               <p className="text-xs font-semibold text-foreground">{collection.death}</p>
-              <p className="text-xs text-muted-foreground">Died</p>
+              <p className="text-xs text-muted-foreground">{t('diedLabel')}</p>
             </div>
           </div>
         </div>
@@ -75,7 +77,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
               <p className="text-xs text-muted-foreground">{collection.compilerPeriod}</p>
             </div>
             <div className="text-right">
-              <p className="text-xs text-primary font-medium">Explore Collection</p>
+              <p className="text-xs text-primary font-medium">{t('exploreCollection')}</p>
             </div>
           </div>
         </div>

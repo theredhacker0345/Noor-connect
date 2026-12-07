@@ -4,8 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { PageTransition } from "@/components/PageTransition";
 import { useHadithBookmarks } from "@/hooks/useHadithBookmarks";
+import { useI18n } from "@/hooks/useI18n";
 
 export function HadithBookmarksPage() {
+  const { t, tp } = useI18n();
   const navigate = useNavigate();
   const { bookmarks, removeBookmark, clearBookmarks } = useHadithBookmarks();
 
@@ -23,9 +25,9 @@ export function HadithBookmarksPage() {
               <ArrowLeft className="w-5 h-5" />
             </Button>
             <div className="flex-1">
-              <h1 className="text-2xl font-bold text-foreground">Bookmarked Hadith</h1>
+              <h1 className="text-2xl font-bold text-foreground">{t('bookmarkedHadith')}</h1>
               <p className="text-sm text-muted-foreground">
-                {bookmarks.length} {bookmarks.length === 1 ? "hadith" : "hadiths"} saved
+                {String(tp('hadithsSaved', bookmarks.length))}
               </p>
             </div>
             {bookmarks.length > 0 && (
@@ -36,7 +38,7 @@ export function HadithBookmarksPage() {
                 className="text-destructive border-destructive/30 hover:bg-destructive/10"
               >
                 <Trash2 className="w-4 h-4 me-2" />
-                Clear All
+                {t('clearAll')}
               </Button>
             )}
           </div>
@@ -46,13 +48,13 @@ export function HadithBookmarksPage() {
               <div className="w-16 h-16 mx-auto rounded-full bg-muted flex items-center justify-center">
                 <Bookmark className="w-8 h-8 text-muted-foreground" />
               </div>
-              <h2 className="text-xl font-semibold">No bookmarks yet</h2>
+              <h2 className="text-xl font-semibold">{t('noBookmarksYet')}</h2>
               <p className="text-muted-foreground max-w-sm mx-auto">
-                Start browsing hadith collections and bookmark your favorites for quick access.
+                {t('noBookmarksDesc')}
               </p>
               <Button onClick={() => navigate("/hadith-collections")}>
                 <BookOpen className="w-4 h-4 me-2" />
-                Browse Collections
+                {t('browseCollections')}
               </Button>
             </Card>
           ) : (

@@ -28,7 +28,7 @@ interface HadithCardProps {
 
 const HadithCard = memo(function HadithCard({ hadith, index, collection, book, bookmarked, navigate, toast, toggleBookmark }: HadithCardProps) {
   // Subscribes this memoized card to language changes
-  useI18n();
+  const { t } = useI18n();
   // Arabic UI: the authentic Arabic matn IS the content — hide the English translation
   const isArabicUi = i18n.language?.startsWith("ar");
   return (
@@ -85,7 +85,7 @@ const HadithCard = memo(function HadithCard({ hadith, index, collection, book, b
             {/* Narrator */}
             {hadith.narrator && (
               <p className="text-sm font-semibold text-primary mt-3">
-                Narrated by: {hadith.narrator}
+                {t('narratedBy')} {hadith.narrator}
               </p>
             )}
 
@@ -99,12 +99,12 @@ const HadithCard = memo(function HadithCard({ hadith, index, collection, book, b
                   e.stopPropagation();
                   const text = `${hadith.arabic}\n\n${hadith.englishTranslation || ""}\n\n— ${collection} (${hadith.hadithNumber})`;
                   navigator.clipboard.writeText(text).then(() => {
-                    toast({ title: "Copied to clipboard" });
+                    toast({ title: t('copiedToClipboard') });
                   });
                 }}
               >
                 <Copy className="w-3.5 h-3.5 mr-1" />
-                Copy
+                {t('copyHadithText')}
               </Button>
             </div>
 
@@ -126,6 +126,7 @@ export function HadithBookContent() {
   const { collection, book } = useParams<{ collection: string; book: string }>();
   const navigate = useNavigate();
   const { toast } = useToast();
+  const { t } = useI18n();
   const [searchTerm, setSearchTerm] = useState("");
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
@@ -301,16 +302,16 @@ export function HadithBookContent() {
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center">
           <h2 className="text-xl font-semibold text-foreground mb-2">
-            Collection Not Found
+            {t('collectionNotFound')}
           </h2>
           <p className="text-muted-foreground">
-            The requested Hadith collection could not be found.
+            {t('collectionNotFoundDesc')}
           </p>
           <Button
             onClick={() => navigate("/hadith-collections")}
             className="mt-4"
           >
-            Browse Collections
+            {t('browseCollections')}
           </Button>
         </div>
       </div>
@@ -323,22 +324,22 @@ export function HadithBookContent() {
         <div className="text-center max-w-md mx-auto">
           <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
           <h2 className="text-xl font-semibold text-foreground mb-2">
-            Couldn't load this book
+            {t('loadBookFailed')}
           </h2>
           <p className="text-muted-foreground mb-4">
-            Check your connection and try again.
+            {t('verifyErrorDesc')}
           </p>
           <div className="flex items-center justify-center gap-2">
             <Button onClick={() => setRetryCount(c => c + 1)} className="rounded-xl">
               <RefreshCw className="w-4 h-4 mr-2" />
-              Retry
+              {t('retry')}
             </Button>
             <Button
               variant="outline"
               onClick={() => navigate(`/hadith-collection/${collection}`)}
               className="rounded-xl"
             >
-              Back to Collection
+              {t('backToCollection')}
             </Button>
           </div>
         </div>
@@ -351,16 +352,16 @@ export function HadithBookContent() {
       <div className="min-h-screen bg-background flex items-center justify-center">
         <div className="text-center">
           <h2 className="text-xl font-semibold text-foreground mb-2">
-            Book Not Found
+            {t('bookNotFound')}
           </h2>
           <p className="text-muted-foreground">
-            The requested Hadith book could not be found.
+            {t('bookNotFoundDesc')}
           </p>
           <Button
             onClick={() => navigate(`/hadith-collection/${collection}`)}
             className="mt-4"
           >
-            Back to Collection
+            {t('backToCollection')}
           </Button>
         </div>
       </div>
@@ -389,7 +390,7 @@ export function HadithBookContent() {
             )}
           </div>
           <Badge variant="secondary" className="text-xs">
-            {loading ? "Loading..." : `${filteredHadith.length} Hadith`}
+            {loading ? t('loading') : `${filteredHadith.length} ${t('hadithUnit')}`}
           </Badge>
         </div>
 
@@ -398,23 +399,23 @@ export function HadithBookContent() {
           <CardContent className="p-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <h3 className="font-semibold text-foreground mb-2">Book Information</h3>
+                <h3 className="font-semibold text-foreground mb-2">{t('bookInformation')}</h3>
                 <div className="space-y-2">
                   <p className="text-sm">
-                    <span className="font-medium">Collection:</span> {collectionData.title}
+                    <span className="font-medium">{t('collectionLabel')}</span> {collectionData.title}
                   </p>
                   <p className="text-sm">
-                    <span className="font-medium">Book Number:</span> {bookInfo?.number ?? book}
+                    <span className="font-medium">{t('bookNumberLabel')}</span> {bookInfo?.number ?? book}
                   </p>
                   <p className="text-sm">
-                    <span className="font-medium">Total Hadith:</span> {hadithData.length}
+                    <span className="font-medium">{t('totalHadithLabel')}</span> {hadithData.length}
                   </p>
                 </div>
               </div>
               <div>
-                <h3 className="font-semibold text-foreground mb-2">Description</h3>
+                <h3 className="font-semibold text-foreground mb-2">{t('descriptionLabel')}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  {bookInfo?.description || "Description is not available for this book."}
+                  {bookInfo?.description || t('descriptionUnavailable')}
                 </p>
               </div>
             </div>
@@ -425,7 +426,7 @@ export function HadithBookContent() {
         <div className="relative max-w-md mx-auto mb-6">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
-            placeholder="Search hadith in this book..."
+            placeholder={t('searchHadithInBook')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="pl-10 rounded-xl border-border/50 focus:border-primary/50"
@@ -474,7 +475,7 @@ export function HadithBookContent() {
             {filteredHadith.length > displayCount && (
               <div className="pt-4 pb-8 flex flex-col items-center gap-3">
                 <p className="text-sm text-muted-foreground">
-                  Showing {displayCount} of {filteredHadith.length} hadith
+                  {t('showingHadith', { shown: displayCount, total: filteredHadith.length })}
                 </p>
                 <div className="flex gap-2 w-full max-w-sm">
                   <Button
@@ -482,14 +483,14 @@ export function HadithBookContent() {
                     variant="outline"
                     className="flex-1 rounded-xl border-primary/20 hover:bg-primary/5"
                   >
-                    Load More ({filteredHadith.length - displayCount} remaining)
+                    {t('loadMoreRemaining', { count: filteredHadith.length - displayCount })}
                   </Button>
                   <Button
                     onClick={() => setDisplayCount(Math.min(filteredHadith.length, SHOW_ALL_PAGE_SIZE))}
                     variant="outline"
                     className="flex-1 rounded-xl border-primary/20 hover:bg-primary/5"
                   >
-                    Show All
+                    {t('showAll')}
                   </Button>
                 </div>
               </div>
@@ -503,12 +504,12 @@ export function HadithBookContent() {
             <div className="max-w-md mx-auto">
               <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                {hadithData.length === 0 ? "No Hadith Imported Yet" : "No Hadith Found"}
+                {hadithData.length === 0 ? t('noHadithImported') : t('noHadithFound')}
               </h3>
               <p className="text-muted-foreground">
                 {hadithData.length === 0
-                  ? "This book is configured but has no local hadith data files yet."
-                  : "Try adjusting your search terms to find what you're looking for."}
+                  ? t('noHadithImportedDesc')
+                  : t('adjustSearchHint')}
               </p>
             </div>
           </div>

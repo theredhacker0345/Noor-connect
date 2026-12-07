@@ -8,8 +8,10 @@ import { Badge } from "@/components/ui/badge";
 import { CollectionCard } from "./CollectionCard";
 import { getAllCollections, HadithCollection } from "@/data/hadith-collections";
 import { goBackOrFallback } from "@/lib/navigation";
+import { useI18n } from "@/hooks/useI18n";
 
 export function HadithCollections() {
+  const { t } = useI18n();
   const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
   const allCollections = useMemo(() => getAllCollections(), []);
@@ -44,9 +46,9 @@ export function HadithCollections() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-2xl font-bold text-foreground">Hadith Collections</h1>
+            <h1 className="text-2xl font-bold text-foreground">{t('hadithCollections')}</h1>
             <p className="text-muted-foreground">
-              Explore authentic Hadith from available collections
+              {t('exploreHadithCollections')}
             </p>
           </div>
           <Button
@@ -54,7 +56,7 @@ export function HadithCollections() {
             size="icon"
             onClick={() => navigate("/hadith-bookmarks")}
             className="rounded-xl"
-            title="View bookmarked hadith"
+            title={t('viewBookmarkedHadith')}
           >
             <Bookmark className="w-5 h-5" />
           </Button>
@@ -64,7 +66,7 @@ export function HadithCollections() {
         <div className="relative max-w-md mx-auto mb-8">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
-            placeholder="Search collections..."
+            placeholder={t('searchCollections')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="pl-10 rounded-xl border-border/50 focus:border-primary/50"
@@ -88,10 +90,10 @@ export function HadithCollections() {
             <div className="max-w-md mx-auto">
               <BookOpen className="w-12 h-12 mx-auto text-muted-foreground mb-4" />
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                No Collections Found
+                {t('noCollectionsFound')}
               </h3>
               <p className="text-muted-foreground">
-                Try adjusting your search terms to find what you're looking for.
+                {t('adjustSearchHint')}
               </p>
             </div>
           </div>
@@ -101,30 +103,30 @@ export function HadithCollections() {
         <Card className="mt-8 border-border/50">
           <CardContent className="p-6">
             <h2 className="text-lg font-bold text-foreground mb-4">
-              Collection Overview
+              {t('collectionOverview')}
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="text-center">
                 <p className="text-2xl font-bold text-primary">{allCollections.length}</p>
-                <p className="text-sm text-muted-foreground">Collections</p>
+                <p className="text-sm text-muted-foreground">{t('statCollections')}</p>
               </div>
               <div className="text-center">
                 <p className="text-2xl font-bold text-primary">
                   {allCollections.reduce((sum, c) => sum + c.totalBooks, 0)}
                 </p>
-                <p className="text-sm text-muted-foreground">Books</p>
+                <p className="text-sm text-muted-foreground">{t('statBooks')}</p>
               </div>
               <div className="text-center">
                 <p className="text-2xl font-bold text-primary">
                   {allCollections.reduce((sum, c) => sum + c.totalHadith, 0).toLocaleString()}
                 </p>
-                <p className="text-sm text-muted-foreground">Total Hadith</p>
+                <p className="text-sm text-muted-foreground">{t('statTotalHadith')}</p>
               </div>
               <div className="text-center">
                 <Badge variant="outline" className="text-xs">
-                  Authentic Sources
+                  {t('authenticSources')}
                 </Badge>
-                <p className="text-sm text-muted-foreground">Verified</p>
+                <p className="text-sm text-muted-foreground">{t('statVerified')}</p>
               </div>
             </div>
           </CardContent>
