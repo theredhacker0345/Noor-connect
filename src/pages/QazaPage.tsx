@@ -10,6 +10,7 @@ import { LayoutManager } from "@/components/LayoutManager";
 import { useToast } from "@/hooks/use-toast";
 import { goBackOrFallback } from "@/lib/navigation";
 import { useLanguage } from "@/contexts/LanguageContext-new";
+import { useI18n } from "@/hooks/useI18n";
 import { 
   getQazaPrayers, 
   addQazaPrayer, 
@@ -24,12 +25,12 @@ import {
   type PrayerName 
 } from "@/lib/qaza-tracker";
 
-const PRAYERS: { name: PrayerName; label: string; arabicLabel: string }[] = [
-  { name: "fajr", label: "Fajr", arabicLabel: "الفجر" },
-  { name: "dhuhr", label: "Dhuhr", arabicLabel: "الظهر" },
-  { name: "asr", label: "Asr", arabicLabel: "العصر" },
-  { name: "maghrib", label: "Maghrib", arabicLabel: "المغرب" },
-  { name: "isha", label: "Isha", arabicLabel: "العشاء" },
+const PRAYERS: { name: PrayerName; labelKey: string; arabicLabel: string }[] = [
+  { name: "fajr", labelKey: "fajr", arabicLabel: "الفجر" },
+  { name: "dhuhr", labelKey: "dhuhr", arabicLabel: "الظهر" },
+  { name: "asr", labelKey: "asr", arabicLabel: "العصر" },
+  { name: "maghrib", labelKey: "maghrib", arabicLabel: "المغرب" },
+  { name: "isha", labelKey: "isha", arabicLabel: "العشاء" },
 ];
 
 interface QazaHistory {
@@ -40,6 +41,7 @@ interface QazaHistory {
 
 export default function QazaPage() {
   const { t } = useLanguage();
+  const { t: ti } = useI18n();
   const navigate = useNavigate();
   const { toast } = useToast();
   const [qazaCounts, setQazaCounts] = useState<Record<PrayerName, number>>(getQazaPrayers());
@@ -72,7 +74,7 @@ export default function QazaPage() {
   const handleAdd = (prayer: PrayerName, count: number = 1) => {
     addQazaPrayer(prayer, count);
     setQazaCounts(getQazaPrayers());
-    toast({ title: `Added ${count} ${prayer} Qaza` });
+    toast({ title: String(ti('addedQaza', { count, prayer: t(prayer) })) });
   };
 
   const handleComplete = (prayer: PrayerName) => {
@@ -83,20 +85,20 @@ export default function QazaPage() {
     setQazaCounts(getQazaPrayers());
     setHistory(getQazaHistory() as QazaHistory[]);
     setTodayCompleted(getTodayQazaCompleted());
-    toast({ title: `Completed 1 ${prayer} Qaza`, description: "Keep up the good work!" });
+    toast({ title: String(ti('completedQaza', { prayer: t(prayer) })), description: t('keepUpGoodWork') });
   };
 
   const handleSetCount = (prayer: PrayerName) => {
     const count = parseInt(editValue);
     if (isNaN(count) || count < 0) {
-      toast({ title: "Invalid number", variant: "destructive" });
+      toast({ title: t('invalidNumber'), variant: "destructive" });
       return;
     }
     setQazaCount(prayer, count);
     setQazaCounts(getQazaPrayers());
     setEditingPrayer(null);
     setEditValue("");
-    toast({ title: `Set ${prayer} Qaza to ${count}` });
+    toast({ title: String(ti('setQazaTo', { prayer: t(prayer), count })) });
   };
 
   const handleGoalChange = (goal: number) => {
@@ -109,7 +111,7 @@ export default function QazaPage() {
     setQazaCounts(getQazaPrayers());
     setHistory([]);
     setTodayCompleted(0);
-    toast({ title: "All Qaza reset", description: "Starting fresh" });
+    toast({ title: t('allQazaReset'), description: t('startingFresh') });
   };
 
   // Calculate stats
@@ -133,8 +135,8 @@ export default function QazaPage() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-xl font-bold">Qaza Management</h1>
-            <p className="text-sm text-muted-foreground">Track and make up missed prayers</p>
+            <h1 className="text-xl font-bold">{t('qazaManagement')}</h1>
+            <p className="text-sm text-muted-foreground">{t('trackMissedPrayersDesc')}</p>
           </div>
         </div>
 
@@ -142,15 +144,15 @@ export default function QazaPage() {
         <div className="grid grid-cols-3 gap-3">
           <Card className="p-3 text-center">
             <div className="text-2xl font-bold text-primary">{totalQaza}</div>
-            <div className="text-xs text-muted-foreground">Total Qaza</div>
+            <div className="text-xs text-muted-foreground">{t('totalQaza')}</div>
           </Card>
           <Card className="p-3 text-center">
             <div className="text-2xl font-bold text-green-500">{todayCompleted}</div>
-            <div className="text-xs text-muted-foreground">Today</div>
+            <div className="text-xs text-muted-foreground">{t('today')}</div>
           </Card>
           <Card className="p-3 text-center">
             <div className="text-2xl font-bold text-blue-500">{weeklyTotal}</div>
-            <div className="text-xs text-muted-foreground">This Week</div>
+            <div className="text-xs text-muted-foreground">{t('thisWeek')}</div>
           </Card>
         </div>
 
@@ -159,7 +161,7 @@ export default function QazaPage() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Target className="w-5 h-5 text-primary" />
-              <span className="font-medium">Daily Goal</span>
+              <span className="font-medium">{t('dailyGoal')}</span>
             </div>
             <div className="flex items-center gap-2">
               <Button 
@@ -183,7 +185,7 @@ export default function QazaPage() {
           </div>
           <Progress value={goalProgress} className="h-2" />
           <p className="text-xs text-muted-foreground text-center">
-            {todayCompleted} of {dailyGoal} prayers made up today
+            {String(ti('prayersMadeUpToday', { done: todayCompleted, goal: dailyGoal }))}
           </p>
         </Card>
 
@@ -191,7 +193,7 @@ export default function QazaPage() {
         <div className="space-y-2">
           <h2 className="font-semibold flex items-center gap-2">
             <Calendar className="w-4 h-4" />
-            Prayers to Make Up
+            {t('prayersToMakeUp')}
           </h2>
           
           {PRAYERS.map(prayer => (
@@ -201,7 +203,7 @@ export default function QazaPage() {
                   <span className="font-arabic text-lg">{prayer.arabicLabel}</span>
                 </div>
                 <div className="flex-1">
-                  <p className="font-medium">{prayer.label}</p>
+                  <p className="font-medium">{t(prayer.labelKey)}</p>
                   {editingPrayer === prayer.name ? (
                     <div className="flex items-center gap-2 mt-1">
                       <Input
@@ -211,8 +213,8 @@ export default function QazaPage() {
                         className="h-8 w-20"
                         placeholder="0"
                       />
-                      <Button size="sm" onClick={() => handleSetCount(prayer.name)}>Set</Button>
-                      <Button size="sm" variant="ghost" onClick={() => setEditingPrayer(null)}>Cancel</Button>
+                      <Button size="sm" onClick={() => handleSetCount(prayer.name)}>{t('setLabel')}</Button>
+                      <Button size="sm" variant="ghost" onClick={() => setEditingPrayer(null)}>{t('cancel')}</Button>
                     </div>
                   ) : (
                     <p 
@@ -254,7 +256,7 @@ export default function QazaPage() {
         <Card className="p-4 space-y-3">
           <h3 className="font-medium flex items-center gap-2">
             <TrendingUp className="w-4 h-4" />
-            Quick Add (Bulk)
+            {t('quickAddBulk')}
           </h3>
           <div className="grid grid-cols-3 gap-2">
             {[1, 5, 10].map(count => (
@@ -265,18 +267,18 @@ export default function QazaPage() {
                   PRAYERS.forEach(p => handleAdd(p.name, count));
                 }}
               >
-                +{count} All
+                +{count} {t('all')}
               </Button>
             ))}
           </div>
           <p className="text-xs text-muted-foreground text-center">
-            Add {"{count}"} to each prayer at once
+            {String(ti('addToEachPrayer', { count: '{count}' }))}
           </p>
         </Card>
 
         {/* History Summary */}
         <Card className="p-4 space-y-3">
-          <h3 className="font-medium">Last 7 Days</h3>
+          <h3 className="font-medium">{t('last7Days')}</h3>
           <div className="grid grid-cols-7 gap-1">
             {Array.from({ length: 7 }).map((_, i) => {
               const date = new Date();
@@ -313,7 +315,7 @@ export default function QazaPage() {
           onClick={handleReset}
         >
           <RotateCcw className="w-4 h-4 ms-2" />
-          Reset All Qaza
+          {t('resetAllQaza')}
         </Button>
       </div>
     </div>
