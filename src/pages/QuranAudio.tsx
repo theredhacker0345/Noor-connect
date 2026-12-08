@@ -8,6 +8,7 @@ import {
   ListMusic, SearchX, Download, CheckCircle2, Loader2, Heart,
 } from "lucide-react";
 import { useGlobalQuran } from "@/lib/global-quran";
+import { useI18n } from "@/hooks/useI18n";
 import { useReciters } from "@/hooks/useReciters";
 import { quranService, type SurahInfo } from "@/lib/quran-service";
 import { downloadManager } from "@/lib/download-manager";
@@ -63,6 +64,7 @@ interface ReciterAvatarProps {
 }
 
 const ReciterAvatar = memo<ReciterAvatarProps>(({ id, name, active, fav, onSelect, onToggleFav }) => {
+  const { t } = useI18n();
   const gradient = AVATAR_GRADIENTS[hashString(id) % AVATAR_GRADIENTS.length];
   const displayName = name.replace(/\s*\([^)]*\)\s*/g, " ").trim();
 
@@ -96,7 +98,7 @@ const ReciterAvatar = memo<ReciterAvatarProps>(({ id, name, active, fav, onSelec
           onClick={handleToggleFav}
           aria-pressed={fav}
           aria-label={fav ? `Remove ${displayName} from favourites` : `Add ${displayName} to favourites`}
-          title={fav ? "Remove from favourites" : "Add to favourites"}
+          title={fav ? t('removeFromFavorites') : t('addToFavorites')}
           className={`absolute -top-1 -end-1 w-6 h-6 rounded-full flex items-center justify-center border shadow-sm transition-colors duration-150 outline-none focus-visible:ring-2 focus-visible:ring-[#C9860A] ${
             fav
               ? "bg-[#C9860A] border-[#C9860A] text-white"
@@ -133,6 +135,7 @@ interface SurahRowProps {
 }
 
 const SurahRow = memo<SurahRowProps>(({ surah, index, isCurrent, isPlaying, available, downloaded, downloading, downloadProgress, onPlay, onDownload }) => {
+  const { t } = useI18n();
   const handleClick = useCallback(() => {
     if (available) onPlay(surah);
   }, [available, onPlay, surah]);
@@ -169,7 +172,7 @@ const SurahRow = memo<SurahRowProps>(({ surah, index, isCurrent, isPlaying, avai
         <div className="flex-1 min-w-0">
           <p className="text-sm font-bold text-foreground truncate">{surah.englishName}</p>
           <p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground truncate mt-0.5">
-            {surah.revelationType} • {surah.numberOfAyahs} Ayahs
+            {surah.revelationType} • {surah.numberOfAyahs} {t('ayahs')}
           </p>
         </div>
 
@@ -181,7 +184,7 @@ const SurahRow = memo<SurahRowProps>(({ surah, index, isCurrent, isPlaying, avai
         onClick={handleDownloadClick}
         disabled={!available || downloading || downloaded}
         aria-label={downloaded ? `${surah.englishName} saved offline` : `Download ${surah.englishName} for offline listening`}
-        title={downloaded ? "Saved offline" : "Download for offline"}
+        title={downloaded ? t('savedOffline') : t('downloadForOffline')}
         className={`shrink-0 w-8 h-8 rounded-full flex items-center justify-center transition-colors duration-150 outline-none focus-visible:ring-2 focus-visible:ring-[#C9860A] ${
           downloaded
             ? "text-[#C9860A]"
@@ -249,6 +252,7 @@ const RecitersSkeleton = () => (
 /* ── Page ────────────────────────────────────────────────────── */
 
 export default function QuranAudio() {
+  const { t } = useI18n();
   const { reciters, isLoading: recitersLoading, error: recitersError } = useReciters();
   const globalQuran = useGlobalQuran();
   const { reciter, surahNumber, isPlaying, progress, duration, updateState, playSurah, pause, resume } = globalQuran;
@@ -339,7 +343,7 @@ export default function QuranAudio() {
         await downloadManager.saveSurah(reciter.id, surah.number, blob);
         setDownloadedNums((prev) => new Set(prev).add(surah.number));
         toast({
-          title: "Saved for offline listening",
+          title: t('savedForOfflineListening'),
           description: `${surah.englishName} • ${(blob.size / (1024 * 1024)).toFixed(1)} MB`,
         });
       } catch {
@@ -455,7 +459,7 @@ export default function QuranAudio() {
   return (
     <PageTransition>
       <div className="min-h-screen bg-background pb-32">
-        <AppBar title="Quran Audio" showBack />
+        <AppBar title={t('quranAudio')} showBack />
 
         <div className="max-w-lg mx-auto px-5 py-4 space-y-6">
           {/* ── Dark hero card ── */}
@@ -466,23 +470,23 @@ export default function QuranAudio() {
             <div className="relative z-10 p-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-4">
                 <Sparkles className="w-3.5 h-3.5 text-[#C9860A]" />
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C9860A]">Premium Audio</span>
+                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C9860A]">{t('premiumAudio')}</span>
               </div>
 
-              <h1 className="text-3xl font-bold text-white tracking-tight">Divine Recitations</h1>
+              <h1 className="text-3xl font-bold text-white tracking-tight">{t('divineRecitations')}</h1>
 
               <div className="flex items-center gap-4 mt-3 text-white/50">
                 <span className="flex items-center gap-1.5 text-xs font-medium">
                   <Mic className="w-3.5 h-3.5 text-[#C9860A]" />
-                  {recitersLoading ? "—" : `${reciters.length}`} Reciters
+                  {recitersLoading ? "—" : `${reciters.length}`} {t('catReciters')}
                 </span>
                 <span className="flex items-center gap-1.5 text-xs font-medium">
                   <ListMusic className="w-3.5 h-3.5 text-[#C9860A]" />
-                  114 Surahs
+                  114 {t('surahs')}
                 </span>
                 <span className="flex items-center gap-1.5 text-xs font-medium">
                   <Headphones className="w-3.5 h-3.5 text-[#C9860A]" />
-                  HD Audio
+                  {t('hdAudio')}
                 </span>
               </div>
 
@@ -500,7 +504,7 @@ export default function QuranAudio() {
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-bold text-white truncate">{currentSurah.englishName}</p>
                       <p className="text-[11px] text-[#E8A020] font-semibold uppercase tracking-wider truncate mt-0.5">
-                        {isPlaying ? "Now Playing" : "Paused"}{currentReciterName ? ` • ${currentReciterName}` : ""}
+                        {isPlaying ? t('nowPlaying') : t('pausedLabel')}{currentReciterName ? ` • ${currentReciterName}` : ""}
                       </p>
                     </div>
                     <Equalizer className={`text-[#C9860A] shrink-0 ${isPlaying ? "" : "opacity-40 [&>span]:!animate-none"}`} />
@@ -516,7 +520,7 @@ export default function QuranAudio() {
                   className="mt-5 w-full h-12 rounded-xl bg-[#C9860A] hover:bg-[#B8780A] text-white font-bold text-sm tracking-wide shadow-lg"
                 >
                   <Play className="w-4 h-4 fill-current me-2 ms-0.5" />
-                  Start Listening
+                  {t('startListening')}
                 </Button>
               )}
             </div>
@@ -529,7 +533,7 @@ export default function QuranAudio() {
               <Input
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Search surah by name or number…"
+                placeholder={t('searchSurah')}
                 aria-label="Search surah by name or number"
                 className="ps-11 pe-10 h-11 bg-card border-border rounded-xl text-foreground placeholder:text-muted-foreground focus:border-[#C9860A]/50 focus:ring-1 focus:ring-[#C9860A]/50 transition-all shadow-sm"
               />
@@ -549,7 +553,7 @@ export default function QuranAudio() {
           <section aria-label="Reciters">
             <div className="flex items-center gap-2 mb-3">
               <Mic className="w-4 h-4 text-[#C9860A]" aria-hidden="true" />
-              <h2 className="text-base font-bold text-foreground">Reciters</h2>
+              <h2 className="text-base font-bold text-foreground">{t('catReciters')}</h2>
               {favReciters.length > 0 && (
                 <span className="px-2 py-0.5 rounded-full bg-[#C9860A]/10 text-[11px] font-semibold text-[#C9860A] flex items-center gap-1">
                   <Heart className="w-3 h-3 fill-current" aria-hidden="true" />
@@ -568,7 +572,7 @@ export default function QuranAudio() {
               <Input
                 value={reciterSearch}
                 onChange={(e) => setReciterSearch(e.target.value)}
-                placeholder="Search reciters…"
+                placeholder={t('searchReciters')}
                 aria-label="Search reciters"
                 className="ps-9 pe-9 h-10 rounded-xl bg-card"
               />
@@ -610,7 +614,7 @@ export default function QuranAudio() {
           <section aria-label="Surahs">
             <div className="flex items-center gap-2 mb-3">
               <Star className="w-4 h-4 text-[#C9860A]" aria-hidden="true" />
-              <h2 className="text-base font-bold text-foreground">All Surahs</h2>
+              <h2 className="text-base font-bold text-foreground">{t('allSurahs')}</h2>
               <span className="px-2 py-0.5 rounded-full bg-muted text-[11px] font-semibold text-muted-foreground">
                 {filteredSurahs.length}
               </span>
@@ -621,7 +625,7 @@ export default function QuranAudio() {
                 <div className="w-14 h-14 mx-auto mb-3 rounded-full bg-muted flex items-center justify-center">
                   <SearchX className="w-6 h-6 text-muted-foreground/70" aria-hidden="true" />
                 </div>
-                <p className="font-semibold text-foreground">No surahs found</p>
+                <p className="font-semibold text-foreground">{t('noSurahsFoundSimple')}</p>
                 <p className="text-sm text-muted-foreground mt-1">Try a different name or number.</p>
               </div>
             ) : (

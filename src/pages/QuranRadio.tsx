@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input";
 import { radioStations, type RadioStation } from "@/data/radio-stations";
 import { extraRadioStations, type RadioCategory } from "@/data/radio-stations-extra";
 import { useGlobalRadio } from "@/lib/global-radio";
+import { useI18n } from "@/hooks/useI18n";
 
 // A unified station view: base stations + extra API stations.
 interface StationView {
@@ -49,16 +50,16 @@ const featuredStations = allStations.filter((s) =>
   FEATURED_SLUGS.has(s.url.split("/").filter(Boolean).pop() ?? "")
 );
 
-const CATEGORY_LABELS: Record<RadioCategory, string> = {
-  reciter: "Reciters",
-  translation: "Translations",
-  tafsir: "Tafsir",
-  hadith: "Hadith",
-  surah: "Surahs",
-  adhkar: "Adhkar",
-  stories: "Stories",
-  mosque: "Main / Mix",
-  fatwa: "Fatwa",
+const CATEGORY_KEYS: Record<RadioCategory, string> = {
+  reciter: 'catReciters',
+  translation: 'catTranslations',
+  tafsir: 'tafsir',
+  hadith: 'hadith',
+  surah: 'surahs',
+  adhkar: 'catAdhkar',
+  stories: 'catStories',
+  mosque: 'catMainMix',
+  fatwa: 'catFatwa',
 };
 
 const loadPinned = (): Set<string> => {
@@ -115,6 +116,7 @@ function avatarGradientSafe(i: number): string {
 /* ── Page ────────────────────────────────────────────────────── */
 
 const QuranRadio = () => {
+  const { t } = useI18n();
   const navigate = useNavigate();
   const globalRadio = useGlobalRadio();
   const [isLoading, setIsLoading] = useState(true);
@@ -177,7 +179,7 @@ const QuranRadio = () => {
     [pinned]
   );
   const categories = useMemo(
-    () => Object.keys(CATEGORY_LABELS) as RadioCategory[],
+    () => Object.keys(CATEGORY_KEYS) as RadioCategory[],
     []
   );
 
@@ -231,8 +233,8 @@ const QuranRadio = () => {
               <ArrowLeft className="w-5 h-5" />
             </Button>
             <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-foreground leading-tight">Quran Radio</h1>
-              <p className="text-xs text-muted-foreground">Live Quran recitation 24/7</p>
+              <h1 className="text-lg font-bold text-foreground leading-tight">{t('quranRadioTitle')}</h1>
+              <p className="text-xs text-muted-foreground">{t('liveQuranRecitation')}</p>
             </div>
             <Button variant="ghost" size="icon" onClick={() => navigate("/radio-stats")} className="rounded-full">
               <BarChart3 className="w-5 h-5" />
@@ -245,7 +247,7 @@ const QuranRadio = () => {
             <Input
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search reciter or station…"
+              placeholder={t('searchReciter')}
               className="ps-9 pe-9 h-10 rounded-full"
               aria-label="Search reciter or station"
             />
@@ -262,10 +264,10 @@ const QuranRadio = () => {
 
           {/* Category chips */}
           <div className="mt-2.5 flex gap-2 overflow-x-auto pb-1.5 -mx-4 px-4" role="tablist" aria-label="Station categories">
-            <Chip active={activeCategory === "all"} onClick={() => setActiveCategory("all")}>All</Chip>
+            <Chip active={activeCategory === "all"} onClick={() => setActiveCategory("all")}>{t('all')}</Chip>
             {categories.map((cat) => (
               <Chip key={cat} active={activeCategory === cat} onClick={() => setActiveCategory(cat)}>
-                {CATEGORY_LABELS[cat]}
+                {t(CATEGORY_KEYS[cat])}
               </Chip>
             ))}
           </div>
@@ -289,9 +291,9 @@ const QuranRadio = () => {
                      Live
                    </span>
                    <h2 className="mt-2.5 text-2xl md:text-3xl font-extrabold tracking-tight leading-tight text-white">
-                     Listen to the Quran,
+                     {t('listenQuranHero')}
                      <br />
-                     <span className="text-[#C9860A]">anytime.</span>
+                     <span className="text-[#C9860A]"></span>
                    </h2>
                    <p className="mt-1.5 text-sm text-white/70" lang="ar" dir="rtl">
                      بث مباشر على مدار الساعة
@@ -339,7 +341,7 @@ const QuranRadio = () => {
             )}
 
             {/* ── Featured carousel ── */}
-            <SectionHeader icon={Star} title="Featured Reciters" count={featuredStations.length} />
+            <SectionHeader icon={Star} title={t('featuredReciters')} count={featuredStations.length} />
             <div
               className="-mx-4 px-4 pb-2 flex gap-3 overflow-x-auto"
               style={{ scrollSnapType: "x mandatory" }}
@@ -360,7 +362,7 @@ const QuranRadio = () => {
             {/* ── Pinned rows ── */}
             {pinnedStations.length > 0 && (
               <>
-                <SectionHeader icon={Pin} title="Pinned" count={pinnedStations.length} />
+                <SectionHeader icon={Pin} title={t('pinned')} count={pinnedStations.length} />
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
                   {pinnedStations.map((station) => (
                     <PinnedRow
@@ -377,7 +379,7 @@ const QuranRadio = () => {
             )}
 
             {/* ── All stations ── */}
-            <SectionHeader icon={Radio} title="All Stations" count={filtered.length} />
+            <SectionHeader icon={Radio} title={t('allStations')} count={filtered.length} />
             {filtered.length === 0 ? (
               <EmptyState
                 hasFilters={!!search || activeCategory !== "all"}
@@ -721,20 +723,23 @@ const StationTile = memo<GridTileProps>(({ station, isPlaying, isPending, onSele
 
 /* ── Empty state ─────────────────────────────────────────────── */
 
-const EmptyState = ({ hasFilters, onClear }: { hasFilters: boolean; onClear: () => void }) => (
+const EmptyState = ({ hasFilters, onClear }: { hasFilters: boolean; onClear: () => void }) => {
+  const { t } = useI18n();
+  return (
   <div className="text-center py-14 rounded-3xl border border-dashed border-border">
     <div className="w-14 h-14 mx-auto mb-3 rounded-full bg-muted flex items-center justify-center">
       <Radio className="w-6 h-6 text-muted-foreground/70" aria-hidden="true" />
     </div>
-    <p className="text-lg font-semibold text-foreground">No stations found</p>
-    <p className="text-sm text-muted-foreground mt-1">Try a different search or category.</p>
+    <p className="text-lg font-semibold text-foreground">{t('noStationsFound')}</p>
+    <p className="text-sm text-muted-foreground mt-1">{t('tryDifferentSearch')}</p>
     {hasFilters && (
       <Button variant="outline" size="sm" className="mt-4 rounded-full" onClick={onClear}>
-        Clear filters
+        {t('clearFilters')}
       </Button>
     )}
   </div>
-);
+  );
+};
 
 /* ── Skeleton matching the new layout ────────────────────────── */
 

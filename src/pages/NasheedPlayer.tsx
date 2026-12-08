@@ -229,9 +229,9 @@ export default function NasheedPlayer() {
     }, [filteredAll, playTrack]);
 
     const tabs: { id: Tab; label: string; icon: typeof Music2; count: number }[] = [
-        { id: 'all', label: 'All', icon: ListMusic, count: allTracks.length },
-        { id: 'favorites', label: 'Favorites', icon: Heart, count: favorites.length },
-        { id: 'recent', label: 'Recent', icon: Clock, count: recentlyPlayed.length },
+        { id: 'all', label: t('all'), icon: ListMusic, count: allTracks.length },
+        { id: 'favorites', label: t('favoritesTab'), icon: Heart, count: favorites.length },
+        { id: 'recent', label: t('recentTab'), icon: Clock, count: recentlyPlayed.length },
     ];
 
     return (
@@ -253,13 +253,13 @@ export default function NasheedPlayer() {
                                 </div>
                                 <div className="flex items-center gap-1.5 bg-emerald-500/20 px-3 py-1 rounded-full border border-emerald-500/30">
                                     <div className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
-                                    <span className="text-xs font-bold text-emerald-300">{allTracks.length} Tracks</span>
+                                    <span className="text-xs font-bold text-emerald-300">{allTracks.length} {t('nasheedTracks')}</span>
                                 </div>
                             </div>
 
-                            <h2 className="text-xl font-extrabold mb-1 tracking-tight">Copyright Free Nasheeds</h2>
+                            <h2 className="text-xl font-extrabold mb-1 tracking-tight">{t('nasheedCopyright')}</h2>
                             <p className="text-emerald-200/60 text-sm mb-4 leading-relaxed max-w-[260px]">
-                                Beautiful vocals-only nasheeds for your spiritual journey
+                                {t('nasheedDesc')}
                             </p>
 
                             <div className="flex items-center gap-2">
@@ -268,7 +268,7 @@ export default function NasheedPlayer() {
                                     className="flex-1 flex items-center justify-center gap-2 bg-emerald-500 active:bg-emerald-600 text-white font-bold rounded-full h-10 text-sm transition-colors"
                                 >
                                     <Play className="w-4 h-4 fill-current" />
-                                    Play All
+                                    {t('playAll')}
                                 </button>
                                 <button
                                     onClick={toggleShuffle}
@@ -287,7 +287,7 @@ export default function NasheedPlayer() {
                     {/* ── Attribution ──────────────────────────────────────── */}
                     <div className="flex items-center justify-between bg-emerald-50 dark:bg-emerald-950/40 px-3 py-2.5 rounded-xl border border-emerald-200 dark:border-emerald-900">
                         <p className="text-[11px] text-emerald-700 dark:text-emerald-400 leading-tight">
-                            Licensed from <strong>NoCopyrightNasheeds</strong><br />
+                            {t('licensedFrom')} <strong>NoCopyrightNasheeds</strong><br />
                             <span className="opacity-70">NCN Community License</span>
                         </p>
                         <a
@@ -296,7 +296,7 @@ export default function NasheedPlayer() {
                             rel="noopener noreferrer"
                             className="flex items-center gap-1.5 text-xs bg-emerald-600 active:bg-emerald-700 px-3 py-1.5 rounded-full text-white font-medium shrink-0 transition-colors"
                         >
-                            Visit <ExternalLink className="w-3 h-3" />
+                            {t('visitLabel')} <ExternalLink className="w-3 h-3" />
                         </a>
                     </div>
 
@@ -304,7 +304,7 @@ export default function NasheedPlayer() {
                     <div className="relative">
                         <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                         <Input
-                            placeholder="Search nasheeds or artists..."
+                            placeholder={t('searchNasheeds')}
                             className="pl-10 h-11 bg-card border-border rounded-xl text-[15px]"
                             value={inputValue}
                             onChange={handleSearchChange}
@@ -395,7 +395,7 @@ export default function NasheedPlayer() {
                     {/* ── Track List Header ─────────────────────────────────── */}
                     <div className="flex items-center justify-between px-1">
                         <h3 className="font-semibold text-xs text-muted-foreground uppercase tracking-wider">
-                            {activeTab === 'all' ? 'Library' : activeTab === 'favorites' ? 'Your Favorites' : 'Recently Played'}
+                            {activeTab === 'all' ? t('libraryTab') : activeTab === 'favorites' ? t('favoritesTab') : t('recentTab')}
                         </h3>
                         <span className="text-xs text-muted-foreground font-medium">{displayedTracks.length}</span>
                     </div>
@@ -406,19 +406,19 @@ export default function NasheedPlayer() {
                             {activeTab === 'favorites' ? (
                                 <>
                                     <Heart className="w-10 h-10 mx-auto mb-3 opacity-20" />
-                                    <p className="font-medium text-sm">No favorites yet</p>
-                                    <p className="text-xs mt-1 opacity-60">Tap ♥ on any track to save it</p>
+                                    <p className="font-medium text-sm">{t('noFavoritesYetSimple')}</p>
+                                    <p className="text-xs mt-1 opacity-60">{t('tapHeartHint')}</p>
                                 </>
                             ) : activeTab === 'recent' ? (
                                 <>
                                     <Clock className="w-10 h-10 mx-auto mb-3 opacity-20" />
-                                    <p className="font-medium text-sm">Nothing played yet</p>
-                                    <p className="text-xs mt-1 opacity-60">Your history will appear here</p>
+                                    <p className="font-medium text-sm">{t('nothingPlayed')}</p>
+                                    <p className="text-xs mt-1 opacity-60">{t('historyHint')}</p>
                                 </>
                             ) : (
                                 <>
                                     <Music2 className="w-10 h-10 mx-auto mb-3 opacity-20" />
-                                    <p className="text-sm">No nasheeds match your search</p>
+                                    <p className="text-sm">{t('noNasheedMatch')}</p>
                                 </>
                             )}
                         </div>
