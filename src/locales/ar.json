@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "HLS غير مدعوم في هذا المتصفح.",
   "streamTempUnavailable": "البث غير متاح مؤقتًا. يرجى المحاولة لاحقًا.",
   "makkah": "مكة",
-  "madinah": "المدينة"
+  "madinah": "المدينة",
+  "locating": "جارٍ تحديد الموقع...",
+  "turnLabel": "أدر",
+  "currentHeading": "الاتجاه الحالي",
+  "startingButton": "جارٍ التشغيل...",
+  "realCompassHint": "أمسك بوصلة بلاستيكية بشكل مسطح. أدر جسمك حتى تواجه علامة {{degrees}}°.",
+  "googleMapsHint": "افتح الخرائط. أعلى شاشتك هو دائمًا الشمال (0°). أدر لتواجه {{direction}}.",
+  "pageLabel": "صفحة"
 }

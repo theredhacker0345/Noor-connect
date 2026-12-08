@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { getMushafPageUrl } from '@/lib/quran-mushaf-image-cache';
 import { mushafService } from '@/lib/mushaf-service';
 import { useSettings } from '@/contexts/SettingsContext';
+import { useI18n } from '@/hooks/useI18n';
 
 interface MushafSurahPagesProps {
   surahNumber: number;
@@ -34,6 +35,7 @@ interface PageSlotProps {
 }
 
 function PageSlot({ page, isDark }: PageSlotProps) {
+  const { t } = useI18n();
   const [loaded, setLoaded] = useState(false);
   const [src, setSrc] = useState('');
 
@@ -79,7 +81,7 @@ function PageSlot({ page, isDark }: PageSlotProps) {
       </div>
       <div className="p-3 border-t border-[#C9A84C]/10">
         <div className={`text-xs font-black uppercase tracking-[0.2em] ${isDark ? 'text-white/30' : 'text-muted-foreground/70'}`}>
-          Page {page}
+          {t('pageLabel')} {page}
         </div>
       </div>
     </div>
@@ -87,6 +89,7 @@ function PageSlot({ page, isDark }: PageSlotProps) {
 }
 
 export function MushafSurahPages({ surahNumber, onPageChange }: MushafSurahPagesProps) {
+  const { t } = useI18n();
   const { effectiveTheme } = useSettings();
   const isDark = effectiveTheme === 'dark';
 
@@ -173,7 +176,7 @@ export function MushafSurahPages({ surahNumber, onPageChange }: MushafSurahPages
           style={{ background: isDark ? 'rgba(17,17,17,0.85)' : 'rgba(255,255,255,0.85)', border: '1px solid rgba(201,168,76,0.2)' }}
         >
           <span className={`text-xs font-bold px-2 ${isDark ? 'text-white/60' : 'text-gray-600'}`}>
-            Page {localPage + 1} of {totalPages}
+            {t('pageLabel')} {localPage + 1} {t('ofLabel')} {totalPages}
           </span>
         </div>
       </div>

@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "Bu tarayıcı HLS desteklemiyor.",
   "streamTempUnavailable": "Yayın geçici olarak kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
   "makkah": "Mekke",
-  "madinah": "Medine"
+  "madinah": "Medine",
+  "locating": "Konum bulunuyor...",
+  "turnLabel": "Dönün",
+  "currentHeading": "Mevcut yön",
+  "startingButton": "Başlatılıyor...",
+  "realCompassHint": "Plastik bir pusulayı düz tutun. {{degrees}}° işaretine dönene kadar vücudunuzu çevirin.",
+  "googleMapsHint": "Haritayı açın. Ekranın üstü her zaman kuzeyi (0°) gösterir. {{direction}} yönüne dönün.",
+  "pageLabel": "Sayfa"
 }

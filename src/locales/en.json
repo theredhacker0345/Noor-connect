@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "HLS not supported in this browser.",
   "streamTempUnavailable": "Stream temporarily unavailable. Please try again later.",
   "makkah": "Makkah",
-  "madinah": "Madinah"
+  "madinah": "Madinah",
+  "locating": "Locating...",
+  "turnLabel": "Turn",
+  "currentHeading": "Current Heading",
+  "startingButton": "Starting...",
+  "realCompassHint": "Hold a plastic compass flat. Turn your body until you face the {{degrees}}° mark.",
+  "googleMapsHint": "Open Maps. The top of your screen is always North (0°). Turn to face {{direction}}.",
+  "pageLabel": "Page"
 }

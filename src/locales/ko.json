@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "이 브라우저에서는 HLS를 지원하지 않습니다.",
   "streamTempUnavailable": "스트림이 일시적으로 사용할 수 없습니다. 나중에 다시 시도하세요.",
   "makkah": "메카",
-  "madinah": "메디나"
+  "madinah": "메디나",
+  "locating": "위치 확인 중...",
+  "turnLabel": "돌아서",
+  "currentHeading": "현재 방향",
+  "startingButton": "시작 중...",
+  "realCompassHint": "플라스틱 나침반을 수평으로 드세요. {{degrees}}° 표시를 마주 볼 때까지 몸을 돌리세요.",
+  "googleMapsHint": "지도를 여세요. 화면 위쪽은 항상 북쪽(0°)입니다. {{direction}} 쪽으로 돌아서세요.",
+  "pageLabel": "페이지"
 }

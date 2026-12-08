@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "此浏览器不支持 HLS。",
   "streamTempUnavailable": "直播暂时不可用，请稍后重试。",
   "makkah": "麦加",
-  "madinah": "麦地那"
+  "madinah": "麦地那",
+  "locating": "正在定位...",
+  "turnLabel": "转向",
+  "currentHeading": "当前朝向",
+  "startingButton": "正在启动...",
+  "realCompassHint": "将塑料指南针水平拿好。转动身体直到面向 {{degrees}}° 标记。",
+  "googleMapsHint": "打开地图。屏幕顶部始终是北方（0°）。转向 {{direction}}。",
+  "pageLabel": "第"
 }

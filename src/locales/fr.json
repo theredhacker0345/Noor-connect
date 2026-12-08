@@ -1504,5 +1504,12 @@
   "hlsNotSupported": "HLS non pris en charge par ce navigateur.",
   "streamTempUnavailable": "Flux temporairement indisponible. Réessayez plus tard.",
   "makkah": "La Mecque",
-  "madinah": "Médine"
+  "madinah": "Médine",
+  "locating": "Localisation...",
+  "turnLabel": "Tournez",
+  "currentHeading": "Direction actuelle",
+  "startingButton": "Démarrage...",
+  "realCompassHint": "Tenez une boussole plate. Tournez-vous jusqu'à faire face à la marque {{degrees}}°.",
+  "googleMapsHint": "Ouvrez la carte. Le haut de l'écran correspond toujours au nord (0°). Tournez-vous vers {{direction}}.",
+  "pageLabel": "Page"
 }

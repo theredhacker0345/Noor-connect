@@ -191,7 +191,7 @@ const QiblaCompassModern = () => {
 
   // ── Error Handler ───────────────────────────────────────────
   const handleSensorError = useCallback((err: unknown) => {
-    const msg = err instanceof Error ? err.message : 'Sensor error';
+    const msg = err instanceof Error ? err.message : String(ti18n('sensorError'));
     console.error('QiblaCompass sensor error:', msg);
     setSensorError(msg);
     setCompassState('unsupported');
@@ -261,7 +261,7 @@ const QiblaCompassModern = () => {
       `${fallbackLocation.name} (Offline)`
     );
 
-    setLocationError(reason ?? 'Using an approximate Qibla direction for your timezone.');
+    setLocationError(reason ?? String(ti18n('qiblaApproxTimezone')));
   }, [applyLocationData]);
 
   const stopDistanceTracking = useCallback(() => {
@@ -572,10 +572,10 @@ const QiblaCompassModern = () => {
         if (permission.state === 'denied') {
           if (cityNameRef.current.includes('(Offline)')) {
             // No usable location at all → timezone approximation
-            applyFallbackLocation('Location access denied. Showing an approximate Qibla based on your timezone.');
+            applyFallbackLocation(String(ti18n('locationDeniedApprox')));
           } else if (mode === 'manual') {
             // GPS failed but a saved location exists — keep it
-            setLocationError('Location permission denied. Showing the saved location.');
+            setLocationError(String(ti18n('locationDeniedSaved')));
           }
           setIsLoadingLocation(false);
           setIsRefreshingLocation(false);
@@ -623,10 +623,10 @@ const QiblaCompassModern = () => {
       startDistanceTracking();
     } else if (cityNameRef.current.includes('(Offline)')) {
       // No usable location at all → timezone approximation
-      applyFallbackLocation('Location unavailable. Showing an approximate Qibla for your timezone.');
+      applyFallbackLocation(String(ti18n('locationUnavailableApprox')));
     } else if (mode === 'manual') {
       // GPS failed but we already have a saved location — keep it
-      setLocationError('Could not refresh location. Showing the saved location.');
+      setLocationError(String(ti18n('refreshFailedSaved')));
     }
 
     setIsLoadingLocation(false);
@@ -718,7 +718,7 @@ const QiblaCompassModern = () => {
           <div className="w-20 h-20 rounded-full border-4 border-muted border-t-[#C9860A] animate-spin" />
           <Compass className="absolute inset-0 m-auto h-8 w-8 text-[#C9860A]" />
         </div>
-        <p className="text-muted-foreground text-sm tracking-[0.2em] uppercase font-bold">Locating...</p>
+        <p className="text-muted-foreground text-sm tracking-[0.2em] uppercase font-bold">{ti18n('locating')}</p>
       </div>
     );
   }
@@ -731,8 +731,8 @@ const QiblaCompassModern = () => {
           <Compass className="h-10 w-10 text-[#C9860A]" />
         </div>
         <div>
-          <p className="text-foreground font-bold text-lg mb-2">Location Unavailable</p>
-          <p className="text-muted-foreground text-sm font-medium">{locationError ?? 'Please allow location access and try again.'}</p>
+          <p className="text-foreground font-bold text-lg mb-2">{ti18n('locationUnavailable')}</p>
+          <p className="text-muted-foreground text-sm font-medium">{locationError ?? ti18n('allowLocationAccess')}</p>
         </div>
         <button
           onClick={() => void refreshLocation('manual')}
@@ -741,7 +741,7 @@ const QiblaCompassModern = () => {
           style={{ background: 'linear-gradient(135deg, #C9860A, #E8A020)', boxShadow: '0 8px 20px rgba(201,134,10,0.3)' }}
         >
           {isRefreshingLocation ? <Loader2 className="h-4 w-4 animate-spin" /> : <RefreshCw className="h-4 w-4" />}
-          Try Again
+          {ti18n('tryAgain')}
         </button>
       </div>
     );
@@ -770,7 +770,7 @@ const QiblaCompassModern = () => {
           <div className="flex justify-center mb-3">
             <IslamicOrnament />
           </div>
-          <p className="text-[#C9860A] text-xs tracking-[0.25em] uppercase font-bold">Qibla Direction</p>
+          <p className="text-[#C9860A] text-xs tracking-[0.25em] uppercase font-bold">{ti18n('qiblaDirection')}</p>
 
           {/* Large Bearing Display */}
           <div className="flex items-baseline justify-center gap-2">
@@ -790,7 +790,7 @@ const QiblaCompassModern = () => {
             ) : location ? (
               <span>{location.latitude.toFixed(4)}°, {location.longitude.toFixed(4)}°</span>
             ) : (
-              <span>Location unknown</span>
+              <span>{ti18n('locationUnknown')}</span>
             )}
           </div>
         </div>
@@ -799,21 +799,21 @@ const QiblaCompassModern = () => {
       {/* ── Calibration Hint ── */}
       {showCalibrationHint && (
         <div className="absolute top-32 left-1/2 -translate-x-1/2 z-30 px-4 py-2 rounded-full text-xs font-bold bg-card border border-border text-foreground/80 animate-in fade-in slide-in-from-top-2 duration-300 shadow-lg whitespace-nowrap">
-          📱 Move in figure-8 pattern for accuracy
+          {ti18n('calibrationFigure8')}
         </div>
       )}
 
       {/* ── Device Orientation Warning ────────────────────────────── */}
       {alignment && !alignment.isDeviceFlat && isLiveCompass && (
         <div className="absolute top-36 left-1/2 -translate-x-1/2 z-30 px-4 py-2 rounded-full text-xs font-medium bg-amber-500/20 border border-amber-500/40 text-amber-200 animate-in fade-in slide-in-from-top-2 duration-300 shadow-lg whitespace-nowrap">
-          📱 Keep phone flat for accuracy
+          {ti18n('keepPhoneFlat')}
         </div>
       )}
 
       {/* ── Magnetic Interference Warning ──────────────────────────── */}
       {alignment && alignment.magneticInterference && isLiveCompass && (
         <div className="absolute top-44 left-1/2 -translate-x-1/2 z-30 px-4 py-2 rounded-full text-xs font-medium bg-red-500/20 border border-red-500/40 text-red-200 animate-in fade-in slide-in-from-top-2 duration-300 shadow-lg whitespace-nowrap">
-          ⚠️ Move away from metal objects
+          {ti18n('moveAwayFromMetal')}
         </div>
       )}
 
@@ -873,7 +873,7 @@ const QiblaCompassModern = () => {
                     className="text-xs font-bold mt-3"
                     style={{ color: deg === 0 ? THEME.accent : isDark ? THEME.textMuted : '#71717a' }}
                   >
-                    {deg === 0 ? 'N' : deg === 90 ? 'E' : deg === 180 ? 'S' : 'W'}
+                    {deg === 0 ? ti18n('dialN') : deg === 90 ? ti18n('dialE') : deg === 180 ? ti18n('dialS') : ti18n('dialW')}
                   </span>
                 </div>
               ))}
@@ -972,7 +972,7 @@ const QiblaCompassModern = () => {
                 : "bg-emerald-50 border-emerald-200 text-emerald-800"
             )}>
               <Navigation className="h-4 w-4" />
-              <span className="font-semibold text-sm tracking-wide">FACING QIBLA</span>
+              <span className="font-semibold text-sm tracking-wide">{ti18n('facingQibla')}</span>
             </div>
           ) : isLiveCompass && alignment?.instruction ? (
             <div className={cn(
@@ -983,15 +983,15 @@ const QiblaCompassModern = () => {
             )}>
               <Compass className="h-4 w-4" style={{ color: THEME.accent }} />
               <span className="text-sm">
-                Turn <span className="font-semibold" style={{ color: THEME.accent }}>{alignment.instruction.degrees}°</span> {alignment.instruction.direction}
+                {ti18n('turnLabel')} <span className="font-semibold" style={{ color: THEME.accent }}>{alignment.instruction.degrees}°</span> {ti18n(alignment.instruction.direction === 'left' ? 'turnLeft' : 'turnRight')}
               </span>
             </div>
           ) : !compassUnavailable ? (
             <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-muted border border-border text-muted-foreground text-sm">
-              {compassState === 'permission-required' ? 'Tap Enable Compass below' :
-                compassState === 'denied' ? 'Compass permission denied' :
-                  compassState === 'activating' ? 'Starting compass...' :
-                    'Enable compass for live guidance'}
+              {compassState === 'permission-required' ? ti18n('tapEnableBelow') :
+                compassState === 'denied' ? ti18n('compassPermissionDenied') :
+                  compassState === 'activating' ? ti18n('startingCompass') :
+                    ti18n('enableForLive')}
             </div>
           ) : null}
         </div>
@@ -1006,39 +1006,39 @@ const QiblaCompassModern = () => {
                 <Compass className="w-4 h-4" />
               </div>
               <div className="flex-1 text-left">
-                <p className="text-sm font-bold" style={{ color: THEME.accent }}>No Sensor Detected</p>
-                <p className="text-xs text-muted-foreground leading-snug mt-0.5">Your device doesn't have a digital compass, but you can still find the Qibla!</p>
+                <p className="text-sm font-bold" style={{ color: THEME.accent }}>{ti18n('noSensorDetected')}</p>
+                <p className="text-xs text-muted-foreground leading-snug mt-0.5">{ti18n('noSensorHint')}</p>
               </div>
             </div>
 
             <div className="rounded-2xl border border-border/60 bg-card/60 p-4 space-y-4">
               <div className="text-center pb-4 border-b border-border/50">
-                <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold mb-1">Your Qibla Angle Is</p>
+                <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold mb-1">{ti18n('yourQiblaAngle')}</p>
                 <div className="flex items-baseline justify-center gap-1.5">
                   <p className="text-4xl font-black" style={{ color: THEME.accent, fontFamily: 'inherit' }}>{Math.round(qiblaResult.bearing)}°</p>
                   <p className="text-sm font-bold text-foreground/80">{qiblaResult.cardinalDirection}</p>
                 </div>
                 <p className="text-xs text-muted-foreground/70 mt-2 mx-auto max-w-[240px] leading-relaxed">
-                  This angle is a fixed geographic line from your city to Mecca. It will not change when you move your device.
+                  {ti18n('fixedAngleHint')}
                 </p>
               </div>
 
               <div className="space-y-3.5">
-                <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">How to use this number:</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">{ti18n('howToUseAngle')}</p>
 
                 <div className="flex gap-3 text-left items-start">
                   <div className="w-5 h-5 mt-0.5 rounded-full bg-primary/15 text-primary flex items-center justify-center shrink-0 text-xs font-bold">1</div>
                   <p className="text-xs text-foreground/90 leading-relaxed">
-                    <strong className="text-foreground block mb-0.5">Using a real compass:</strong>
-                    Hold a plastic compass flat. Turn your body until you face the <strong>{Math.round(qiblaResult.bearing)}°</strong> mark.
+                    <strong className="text-foreground block mb-0.5">{ti18n('useRealCompass')}</strong>
+                    {String(ti18n('realCompassHint', { degrees: Math.round(qiblaResult.bearing) }))}
                   </p>
                 </div>
 
                 <div className="flex gap-3 text-left items-start">
                   <div className="w-5 h-5 mt-0.5 rounded-full bg-primary/15 text-primary flex items-center justify-center shrink-0 text-xs font-bold">2</div>
                   <p className="text-xs text-foreground/90 leading-relaxed">
-                    <strong className="text-foreground block mb-0.5">Using Google Maps:</strong>
-                    Open Maps. The top of your screen is always North (0°). Turn to face <strong>{qiblaResult.cardinalDirection}</strong>.
+                    <strong className="text-foreground block mb-0.5">{ti18n('useGoogleMaps')}</strong>
+                    {String(ti18n('googleMapsHint', { direction: qiblaResult.cardinalDirection }))}
                   </p>
                 </div>
               </div>
@@ -1054,7 +1054,7 @@ const QiblaCompassModern = () => {
                 <div className="space-y-1">
                   <p className="text-xs font-bold text-[#D4AF37] uppercase tracking-[0.2em] flex items-center gap-1.5">
                     <span className="p-1 rounded-md bg-muted">🕋</span>
-                    Distance to Baitullah
+                    {ti18n('distanceToBaitullah')}
                   </p>
                   <div className="flex items-baseline gap-1.5">
                     <span className="text-4xl font-black text-foreground tracking-tighter">
@@ -1068,10 +1068,10 @@ const QiblaCompassModern = () => {
 
                 <div className="text-right space-y-1">
                   <p className="text-xs font-bold text-[#D4AF37] uppercase tracking-widest">
-                    Travel Mode
+                    {ti18n('travelMode')}
                   </p>
                   <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-muted text-muted-foreground font-bold text-xs border border-border">
-                    {qiblaResult.distanceKm < 5000 ? '🚗 Road' : '✈️ Air'}
+                    {qiblaResult.distanceKm < 5000 ? `🚗 ${ti18n('modeRoad')}` : `✈️ ${ti18n('modeAir')}`}
                   </div>
                 </div>
               </div>
@@ -1096,7 +1096,7 @@ const QiblaCompassModern = () => {
                       {/* Subtle pulse effect for the emoji */}
                       <div className="absolute inset-0 bg-amber-200/40 rounded-full scale-0 group-hover:scale-100 transition-transform duration-500" />
                     </div>
-                    <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider mt-2">You</span>
+                    <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider mt-2">{ti18n('you')}</span>
                   </div>
 
                   {/* Connective Line */}
@@ -1115,7 +1115,7 @@ const QiblaCompassModern = () => {
                     <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#D4AF37] to-[#b48608] flex items-center justify-center shadow-md shadow-[#10B981]/20 border-2 border-white/50">
                       <span className="text-sm">🕋</span>
                     </div>
-                    <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider mt-2">Kaaba</span>
+                    <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider mt-2">{ti18n('kaaba')}</span>
                   </div>
                 </div>
 
@@ -1127,15 +1127,15 @@ const QiblaCompassModern = () => {
 
                   <p className="text-xs font-bold text-foreground flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-[#10B981] to-[#059669] animate-pulse" />
-                    The Journey Estimate
+                    {ti18n('journeyEstimate')}
                   </p>
 
                   <p className="text-xs text-muted-foreground leading-relaxed font-medium">
                     {qiblaResult.distanceKm < 100
-                      ? `Subhanallah, you are extremely close! Just ${Math.round(qiblaResult.distanceKm * 1000)}m to the Holy Kaaba.`
+                      ? String(ti18n('journeyVeryClose', { meters: Math.round(qiblaResult.distanceKm * 1000) }))
                       : qiblaResult.distanceKm < 5000
-                        ? `A spiritual road trip would take roughly ${Math.round(qiblaResult.distanceKm / 50)} hours of driving.`
-                        : `You are a flight of approximately ${Math.round(qiblaResult.distanceKm / 800)} hours away from the House of Allah.`
+                        ? String(ti18n('journeyRoad', { hours: Math.round(qiblaResult.distanceKm / 50) }))
+                        : String(ti18n('journeyFlight', { hours: Math.round(qiblaResult.distanceKm / 800) }))
                     }
                   </p>
                 </div>
@@ -1145,17 +1145,17 @@ const QiblaCompassModern = () => {
 
           {/* Heading Card */}
           <div className="bg-card/60 backdrop-blur-sm rounded-2xl p-4 border border-border shadow-sm">
-            <p className="text-muted-foreground/80 text-xs uppercase tracking-wider mb-1">Current Heading</p>
+            <p className="text-muted-foreground/80 text-xs uppercase tracking-wider mb-1">{ti18n('currentHeading')}</p>
             <div className="flex items-baseline gap-1">
               <span className="text-xl font-bold text-foreground">
                 {isLiveCompass ? `${Math.round(deviceHeading)}°` : '--'}
               </span>
               <span className="text-sm text-muted-foreground">
-                {isLiveCompass ? getCardinalDirection(deviceHeading) : 'No compass'}
+                {isLiveCompass ? getCardinalDirection(deviceHeading) : ti18n('noCompass')}
               </span>
             </div>
             <p className="text-muted-foreground/70 text-xs mt-1">
-              {isLiveCompass ? 'Device orientation' : 'Enable compass for direction'}
+              {isLiveCompass ? ti18n('deviceOrientation') : ti18n('enableForDirection')}
             </p>
           </div>
           </div>
@@ -1192,12 +1192,12 @@ const QiblaCompassModern = () => {
               <RefreshCw className="h-4 w-4" />
             )}
             
-            {compassState === 'activating' ? 'Starting...' :
-             compassState === 'permission-required' ? 'Enable Compass' :
-             compassState === 'denied' ? 'Permission Denied (Retry)' :
-             isRefreshingLocation ? 'Updating GPS...' :
-             isLiveCompass ? 'Refresh GPS & Calibrate' :
-             'Update Location'}
+            {compassState === 'activating' ? ti18n('startingButton') :
+             compassState === 'permission-required' ? ti18n('enableCompass') :
+             compassState === 'denied' ? ti18n('permissionDeniedRetry') :
+             isRefreshingLocation ? ti18n('updatingGps') :
+             isLiveCompass ? ti18n('refreshGpsCalibrate') :
+             ti18n('updateLocation')}
           </button>
         </div>
 

@@ -8,11 +8,13 @@ import { Preferences } from '@capacitor/preferences';
 import { useSettings } from '@/contexts/SettingsContext';
 import { goBackOrFallback } from '@/lib/navigation';
 import { quranFeaturesService } from '@/lib/quran-features';
+import { useI18n } from '@/hooks/useI18n';
 
 const LS_LAST_SURAH = 'quran-reader-last-surah';
 const BOOKMARKS_KEY = 'quran-bookmarks';
 
 export default function QuranReader() {
+  const { t } = useI18n();
   const { theme, effectiveTheme } = useSettings();
   const isDark = effectiveTheme === 'dark';
 
@@ -155,7 +157,7 @@ export default function QuranReader() {
 
               <div className="text-center cursor-pointer" onClick={() => navigate('/quran')}>
                 <h1 className="text-lg font-bold text-[#C9A84C]">{surahInfo?.name}</h1>
-                <p className={`text-xs ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{surahInfo?.englishName} — Page {currentPage} of {totalSurahPages}</p>
+                <p className={`text-xs ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{surahInfo?.englishName} — {t('pageLabel')} {currentPage} {t('ofLabel')} {totalSurahPages}</p>
               </div>
 
               <button
