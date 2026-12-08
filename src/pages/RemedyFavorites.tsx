@@ -42,13 +42,13 @@ export default function RemedyFavorites() {
       const surahNumber = parseInt(surahMatch[1]);
       playSurah(surahNumber, favorite.reference, reciter);
       toast({
-        title: "Playing Surah",
-        description: `Now playing ${favorite.reference}.`,
+        title: t('playingSurah'),
+        description: `${t('nowPlayingRef')} ${favorite.reference}.`,
       });
     } else if (!reciter) {
       toast({
-        title: "Reciter loading",
-        description: "Please wait for the Quran player to initialize.",
+        title: t('reciterLoading'),
+        description: t('reciterLoadingDesc'),
         variant: "destructive",
       });
     }
@@ -61,11 +61,11 @@ export default function RemedyFavorites() {
       await navigator.clipboard.writeText(text);
       setCopied(favorite.id);
       setTimeout(() => setCopied(null), 1800);
-      toast({ title: "Remedy copied" });
+      toast({ title: t('remedyCopied') });
     } catch {
       toast({
-        title: "Copy failed",
-        description: "Clipboard is not available on this device.",
+        title: t('copyFailed'),
+        description: t('clipboardUnavailable'),
         variant: "destructive",
       });
     }
@@ -74,7 +74,7 @@ export default function RemedyFavorites() {
   const handleRemove = (favoriteId: string) => {
     remedyGamification.removeFromFavorites(favoriteId);
     setFavorites(remedyGamification.getFavorites());
-    toast({ title: "Removed from favorites" });
+    toast({ title: t('removedFromFavorites') });
   };
 
   const getTypeIcon = (type: string) => {
@@ -110,12 +110,12 @@ export default function RemedyFavorites() {
           <div className="px-5 pt-4">
             <Card className="border-dashed border-border/60 bg-background/60 p-8 text-center">
               <Heart className="h-12 w-12 mx-auto text-muted-foreground mb-4" />
-              <h3 className="text-lg font-semibold text-foreground mb-2">No favorites yet</h3>
+              <h3 className="text-lg font-semibold text-foreground mb-2">{t('noFavoritesYetSimple')}</h3>
               <p className="text-sm text-muted-foreground mb-4">
-                Start saving your favorite Islamic remedies to build your personal collection.
+                {t('noFavRemediesDesc')}
               </p>
               <Button onClick={() => window.history.back()}>
-                Browse Remedies
+                {t('browseRemedies')}
               </Button>
             </Card>
           </div>
@@ -137,7 +137,7 @@ export default function RemedyFavorites() {
                 <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                 <input
                   type="text"
-                  placeholder="Search favorites..."
+                  placeholder={t('searchFavorites')}
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   className="w-full pl-10 pr-4 py-2 border border-border/60 rounded-lg bg-background/70 focus:outline-none focus:ring-2 focus:ring-primary/20"
@@ -151,7 +151,7 @@ export default function RemedyFavorites() {
                   onClick={() => setFilterType("all")}
                   className="rounded-full"
                 >
-                  All ({favorites.length})
+                  {t('all')} ({favorites.length})
                 </Button>
                 {uniqueTypes.map(type => (
                   <Button
@@ -187,11 +187,11 @@ export default function RemedyFavorites() {
                         )}
                         <div>
                           <p className="text-sm font-semibold text-foreground">
-                            {moodInfo?.label} Remedy
+                            {moodInfo?.label} {t('remedyLabel')}
                           </p>
                           <p className="text-xs text-muted-foreground">{favorite.reference}</p>
                           <p className="text-xs text-primary">
-                            Added {new Date(favorite.addedAt).toLocaleDateString()}
+                            {t('addedLabel')} {new Date(favorite.addedAt).toLocaleDateString()}
                           </p>
                         </div>
                       </div>
@@ -219,16 +219,16 @@ export default function RemedyFavorites() {
                       {favorite.type === "surah" && (
                         <Button size="sm" className="rounded-full" onClick={() => handlePlaySurah(favorite)}>
                           <Play className="me-2 h-4 w-4" />
-                          Play Surah
+                          {t('playSurah')}
                         </Button>
                       )}
                       <Button size="sm" variant="secondary" className="rounded-full" onClick={() => handleCopy(favorite)}>
                         {copied === favorite.id ? <Check className="me-2 h-4 w-4" /> : <Copy className="me-2 h-4 w-4" />}
-                        {copied === favorite.id ? "Copied" : "Copy"}
+                        {copied === favorite.id ? t('copiedToast') : t('verifyCopy')}
                       </Button>
                       <Button size="sm" variant="outline" className="rounded-full text-red-500" onClick={() => handleRemove(favorite.id)}>
                         <Trash2 className="me-2 h-4 w-4" />
-                        Remove
+                        {t('removeLabel')}
                       </Button>
                     </div>
                   </div>
@@ -240,9 +240,9 @@ export default function RemedyFavorites() {
           {filteredFavorites.length === 0 && searchTerm && (
             <Card className="border-dashed border-border/60 bg-background/60 p-8 text-center">
               <Search className="h-12 w-12 mx-auto text-muted-foreground mb-4" />
-              <h3 className="text-lg font-semibold text-foreground mb-2">No results found</h3>
+              <h3 className="text-lg font-semibold text-foreground mb-2">{t('noResultsFound')}</h3>
               <p className="text-sm text-muted-foreground">
-                Try adjusting your search or filter criteria.
+                {t('tryAdjustSearch')}
               </p>
             </Card>
           )}

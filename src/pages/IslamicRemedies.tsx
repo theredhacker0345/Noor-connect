@@ -104,11 +104,11 @@ export default function IslamicRemedies() {
   const handlePlaySurah = () => {
     if (!selectedMood || !currentItem?.surahNumber) return;
     if (!reciter) {
-      toast({ title: "Reciter loading", description: "Please wait for the Quran player to initialize.", variant: "destructive" });
+      toast({ title: t('reciterLoading'), description: t('reciterLoadingDesc'), variant: "destructive" });
       return;
     }
     playSurah(currentItem.surahNumber, currentItem.reference, reciter);
-    toast({ title: "Playing Surah", description: `Now playing ${currentItem.reference}.` });
+    toast({ title: t('playingSurah'), description: `${t('nowPlayingRef')} ${currentItem.reference}.` });
   };
 
   const handleCopy = async () => {
@@ -117,9 +117,9 @@ export default function IslamicRemedies() {
       await navigator.clipboard.writeText(toCopyText(currentItem));
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
-      toast({ title: "Copied to clipboard" });
+      toast({ title: t('copiedToClipboard') });
     } catch {
-      toast({ title: "Copy failed", description: "Clipboard is not available on this device.", variant: "destructive" });
+      toast({ title: t('copyFailed'), description: t('clipboardUnavailable'), variant: "destructive" });
     }
   };
 
@@ -137,7 +137,7 @@ export default function IslamicRemedies() {
         reference: currentItem.reference,
         type: currentItem.type,
       });
-      toast({ title: "Saved to favorites" });
+      toast({ title: t('savedToFavorites') });
     }
   };
 
@@ -202,21 +202,21 @@ export default function IslamicRemedies() {
             <m.div variants={viewerTextVariants} initial="hidden" animate="visible" className="flex flex-wrap gap-3 pt-2">
               {currentItem.type === "surah" && currentItem.surahNumber && (
                 <button onClick={handlePlaySurah} className="flex items-center gap-2 rounded-full px-5 py-2.5 bg-green-600 hover:bg-green-700 text-white text-xs font-bold transition-colors shadow-lg shadow-green-600/20">
-                  <Play className="w-3.5 h-3.5" /> Play Surah
+                  <Play className="w-3.5 h-3.5" /> {t('playSurah')}
                 </button>
               )}
               <button onClick={handleCopy} className="flex items-center gap-2 rounded-full px-5 py-2.5 border border-border bg-card hover:bg-muted text-xs font-bold text-foreground transition-colors">
                 {copied ? <Check className="w-3.5 h-3.5 text-green-500" /> : <Copy className="w-3.5 h-3.5" />}
-                {copied ? "Copied!" : "Copy"}
+                {copied ? t('copiedToast') : t('verifyCopy')}
               </button>
               <button onClick={handleNext} className="flex items-center gap-2 rounded-full px-5 py-2.5 bg-primary hover:bg-primary/90 text-primary-foreground text-xs font-bold transition-colors shadow-lg shadow-primary/20 ml-auto">
-                Next <ArrowRight className="w-3.5 h-3.5" />
+                {t('next')} <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </m.div>
 
             <m.div variants={viewerTextVariants} initial="hidden" animate="visible" className="text-center">
               <button onClick={handleCloseViewer} className="text-xs text-muted-foreground hover:text-foreground transition-colors underline underline-offset-2">
-                Choose a different mood
+                {t('chooseDifferentMood')}
               </button>
             </m.div>
           </div>
@@ -250,14 +250,14 @@ export default function IslamicRemedies() {
                 <Sparkles className="w-5 h-5 text-primary" />
               </div>
               <div className="flex-1 min-w-0">
-                <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-0.5">Today's Remedy</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-0.5">{t('todaysRemedy')}</p>
                 <p className="text-sm font-medium text-foreground truncate">{dailyRemedy.content}</p>
                 <p className="text-xs text-muted-foreground mt-0.5">{dailyRemedy.reference}</p>
               </div>
               <button
                 onClick={() => {
                   remedyGamification.completeDailyRemedy();
-                  toast({ title: "Daily remedy complete! +25 XP" });
+                  toast({ title: t('dailyRemedyComplete') });
                 }}
                 className="shrink-0 w-9 h-9 rounded-full bg-primary/15 flex items-center justify-center hover:bg-primary/25 hover:scale-105 active:scale-95 transition-all duration-200"
               >
@@ -271,22 +271,22 @@ export default function IslamicRemedies() {
               <div className="w-16 h-16 mx-auto bg-gradient-to-br from-primary/20 to-primary/5 rounded-full flex items-center justify-center mb-3 border border-primary/10 shadow-inner">
                 <HeartHandshake className="w-8 h-8 text-primary" />
               </div>
-              <h2 className="text-2xl font-black text-foreground tracking-tight">How are you feeling?</h2>
-              <p className="text-sm text-muted-foreground mt-1 max-w-xs mx-auto">Select your mood to receive guidance from the Quran and Sunnah.</p>
+              <h2 className="text-2xl font-black text-foreground tracking-tight">{t('howFeeling')}</h2>
+              <p className="text-sm text-muted-foreground mt-1 max-w-xs mx-auto">{t('moodHint')}</p>
             </div>
 
             <div className="space-y-2">
               <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-hide">
-                {["all", "surah", "ayah", "dua", "hadith", "dhikr"].map(t => (
+                {["all", "surah", "ayah", "dua", "hadith", "dhikr"].map(typeKey => (
                   <button
-                    key={t}
-                    onClick={() => setTypeFilter(t)}
+                    key={typeKey}
+                    onClick={() => setTypeFilter(typeKey)}
                     className={cn(
                       "shrink-0 text-xs font-semibold px-3 py-1.5 rounded-full transition-colors",
-                      typeFilter === t ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground hover:bg-muted/70"
+                      typeFilter === typeKey ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground hover:bg-muted/70"
                     )}
                   >
-                    {t === "all" ? `All (${moods.length})` : t}
+                    {typeKey === "all" ? `${t('all')} (${moods.length})` : typeKey}
                   </button>
                 ))}
               </div>
@@ -294,7 +294,7 @@ export default function IslamicRemedies() {
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
                 <input
                   type="text"
-                  placeholder="Search moods or remedies..."
+                  placeholder={t('searchMoods')}
                   value={searchQuery}
                   onChange={e => setSearchQuery(e.target.value)}
                   className="w-full pl-10 pr-4 py-2 rounded-2xl bg-card border border-border/50 text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:border-primary/30 focus:ring-2 focus:ring-primary/10 transition-all"
@@ -331,13 +331,13 @@ export default function IslamicRemedies() {
 
             {filteredMoods.length === 0 && (
               <div className="text-center py-8 text-sm text-muted-foreground">
-                No moods match your search. Try a different term.
+                {t('noMoodMatch')}
               </div>
             )}
 
             <div className="flex gap-3 justify-center pt-1">
               <Button variant="ghost" size="sm" onClick={() => navigate("/remedy-favorites")} className="rounded-full text-xs gap-2">
-                <Heart className="w-3.5 h-3.5" /> Saved ({favorites.length})
+                <Heart className="w-3.5 h-3.5" /> {t('savedCount')} ({favorites.length})
               </Button>
             </div>
           </div>
