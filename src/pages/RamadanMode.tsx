@@ -514,7 +514,7 @@ export default function RamadanMode() {
             </Button>
             <div className="flex-1">
               <h1 className="text-xl font-bold font-arabic">رمضان مبارك</h1>
-              <p className="text-sm text-muted-foreground">Ramadan Mubarak</p>
+              <p className="text-sm text-muted-foreground">{t('ramadanMubarak')}</p>
             </div>
             <div className="text-right">
               <p className="text-2xl font-bold text-primary">Day {currentDay}</p>
@@ -532,7 +532,7 @@ export default function RamadanMode() {
                     <>
                       <div className="flex items-center justify-center gap-2">
                         <Moon className="w-5 h-5 text-green-500" />
-                        <p className="font-semibold text-green-600 dark:text-green-400">Ramadan Active</p>
+                        <p className="font-semibold text-green-600 dark:text-green-400">{t('ramadanActive')}</p>
                       </div>
                       <p className="text-sm text-muted-foreground">
                         Day {ramadanDay} of 30
@@ -555,10 +555,10 @@ export default function RamadanMode() {
                         </p>
                       )}
                       <div className="pt-2 space-y-1.5 text-left">
-                        <p className="text-xs font-medium text-muted-foreground">Get ready</p>
+                        <p className="text-xs font-medium text-muted-foreground">{t('getReady')}</p>
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <Moon className="w-3.5 h-3.5 text-green-500 shrink-0" />
-                          <span>Start adjusting your sleep for suhoor</span>
+                          <span>{t('adjustSleepHint')}</span>
                         </div>
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <BookOpen className="w-3.5 h-3.5 text-green-500 shrink-0" />
@@ -566,7 +566,7 @@ export default function RamadanMode() {
                         </div>
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <Heart className="w-3.5 h-3.5 text-green-500 shrink-0" />
-                          <span>Put aside charity for Fitrana</span>
+                          <span>{t('fitranaHint')}</span>
                         </div>
                       </div>
                     </>
@@ -574,7 +574,7 @@ export default function RamadanMode() {
                     <>
                       <div className="flex items-center justify-center gap-2">
                         <Calendar className="w-5 h-5 text-muted-foreground" />
-                        <p className="font-semibold text-muted-foreground">Ramadan Not Started</p>
+                        <p className="font-semibold text-muted-foreground">{t('ramadanNotStarted')}</p>
                       </div>
                       <p className="text-sm text-muted-foreground">
                         {daysUntilRamadan > 0 ? `${daysUntilRamadan} days until Ramadan` : 'Check calendar for Ramadan dates'}
@@ -587,7 +587,7 @@ export default function RamadanMode() {
                       {islamicInfo?.hijriMonth === 12 && (
                         <div className="flex items-center justify-center gap-1.5">
                           <Sparkles className="w-3.5 h-3.5 text-yellow-500" />
-                          <p className="text-xs text-yellow-600 dark:text-yellow-400">Eid al-Adha is around the corner</p>
+                          <p className="text-xs text-yellow-600 dark:text-yellow-400">{t('eidAdhaSoon')}</p>
                         </div>
                       )}
                     </>
@@ -606,7 +606,7 @@ export default function RamadanMode() {
                   <div className="text-center space-y-2">
                     <div className="flex items-center justify-center gap-2">
                       <Gift className="w-5 h-5 text-yellow-500" />
-                      <p className="font-semibold text-yellow-600 dark:text-yellow-400">Eid Countdown</p>
+                      <p className="font-semibold text-yellow-600 dark:text-yellow-400">{t('eidCountdown')}</p>
                     </div>
                     <p className="text-3xl font-bold text-yellow-600 dark:text-yellow-400">
                       {calculateEidCountdown()}
@@ -616,7 +616,7 @@ export default function RamadanMode() {
                     </p>
                     <div className="flex items-center justify-center gap-1 text-xs text-muted-foreground">
                       <Star className="w-3 h-3" />
-                      <span>Prepare for celebration!</span>
+                      <span>{t('prepareCelebration')}</span>
                       <Star className="w-3 h-3" />
                     </div>
                   </div>
@@ -640,7 +640,7 @@ export default function RamadanMode() {
                     <Moon className="w-6 h-6 text-blue-500" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">Suhoor Ends</p>
+                    <p className="text-xs text-muted-foreground">{t('suhoorEnds')}</p>
                     <p className="text-xl font-bold">
                       {loadingTimes ? "--:--" : suhoorTime || "--:--"}
                     </p>
@@ -654,7 +654,7 @@ export default function RamadanMode() {
                     <Sun className="w-6 h-6 text-orange-500" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">Iftar Time</p>
+                    <p className="text-xs text-muted-foreground">{t('iftarTime')}</p>
                     <p className="text-xl font-bold">
                       {loadingTimes ? "--:--" : iftarTime || "--:--"}
                     </p>
@@ -669,7 +669,7 @@ export default function RamadanMode() {
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-muted-foreground" />
-                    <span className="text-sm font-medium">Fasting Duration</span>
+                    <span className="text-sm font-medium">{t('fastingDuration')}</span>
                   </div>
                   <span className="text-sm font-bold text-primary">{fastingDuration}</span>
                 </div>
@@ -682,7 +682,7 @@ export default function RamadanMode() {
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <Calendar className="w-4 h-4 text-muted-foreground" />
-                    <span className="text-sm font-medium">Hijri Date</span>
+                    <span className="text-sm font-medium">{t('hijriDate')}</span>
                   </div>
                   <span className="text-sm text-muted-foreground">{hijriDate}</span>
                 </div>
@@ -697,7 +697,7 @@ export default function RamadanMode() {
                     apiSource === 'islamic' ? 'bg-green-500' : 
                     apiSource === 'aladhan' ? 'bg-blue-500' : 'bg-orange-500'
                   }`} />
-                  <span className="text-sm font-medium">Data Source</span>
+                  <span className="text-sm font-medium">{t('dataSource')}</span>
                 </div>
                 <div className="text-right">
                   <span className={`text-xs capitalize block ${
@@ -766,7 +766,7 @@ export default function RamadanMode() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Flame className="w-5 h-5 text-primary" />
-                <span className="font-medium">Fasting Progress</span>
+                <span className="font-medium">{t('fastingProgress')}</span>
               </div>
               <span className="text-sm text-muted-foreground">{data.fastingDays.length}/30 days</span>
             </div>
@@ -817,7 +817,7 @@ export default function RamadanMode() {
             <Card className="p-4 space-y-4 bg-gradient-to-br from-green-500/10 to-green-600/5 border-green-500/20">
               <div className="flex items-center gap-2 mb-3">
                 <BookOpen className="w-5 h-5 text-green-600" />
-                <span className="font-medium text-green-600">Daily Dua</span>
+                <span className="font-medium text-green-600">{t('dailyDua')}</span>
               </div>
               
               <div className="space-y-3">
@@ -829,9 +829,9 @@ export default function RamadanMode() {
                 </div>
                 
                 <div className="text-xs text-muted-foreground space-y-1">
-                  <p><strong>Transliteration:</strong> {dailyDua.transliteration}</p>
-                  <p><strong>Translation:</strong> {dailyDua.translation}</p>
-                  <p><strong>Reference:</strong> {dailyDua.reference}</p>
+                  <p><strong>{t('transliterationLabel')}</strong> {dailyDua.transliteration}</p>
+                  <p><strong>{t('translationLabel2')}</strong> {dailyDua.translation}</p>
+                  <p><strong>{t('referenceLabel')}</strong> {dailyDua.reference}</p>
                 </div>
               </div>
             </Card>
@@ -842,7 +842,7 @@ export default function RamadanMode() {
             <Card className="p-4 space-y-4 bg-gradient-to-br from-blue-500/10 to-blue-600/5 border-blue-500/20">
               <div className="flex items-center gap-2 mb-3">
                 <BookOpen className="w-5 h-5 text-blue-600" />
-                <span className="font-medium text-blue-600">Daily Hadith</span>
+                <span className="font-medium text-blue-600">{t('dailyHadith')}</span>
               </div>
               
               <div className="space-y-3">
@@ -853,9 +853,9 @@ export default function RamadanMode() {
                 </div>
                 
                 <div className="text-xs text-muted-foreground space-y-1">
-                  <p><strong>English:</strong> {dailyHadith.english}</p>
-                  <p><strong>Source:</strong> {dailyHadith.source}</p>
-                  <p><strong>Grade:</strong> {dailyHadith.grade}</p>
+                  <p><strong>{t('englishLabel')}</strong> {dailyHadith.english}</p>
+                  <p><strong>{t('sourceLabel')}</strong> {dailyHadith.source}</p>
+                  <p><strong>{t('gradeLabel')}</strong> {dailyHadith.grade}</p>
                 </div>
               </div>
             </Card>
@@ -864,7 +864,7 @@ export default function RamadanMode() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Star className="w-5 h-5 text-primary" />
-                <span className="font-medium">Tarawih Prayers</span>
+                <span className="font-medium">{t('tarawihPrayers')}</span>
               </div>
               <span className="text-sm text-muted-foreground">{data.tarawihPrayers.length}/30 nights</span>
             </div>
