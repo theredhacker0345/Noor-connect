@@ -1,6 +1,6 @@
 [package]
 name = "noor-connect"
-version = "2.6.0"
+version = "2.7.0"
 description = "Privacy-first Islamic companion: Quran, prayer times, Qibla, hadith & more"
 authors = ["Ubaid ur Rehman <ubaid0345@proton.me>"]
 edition = "2021"

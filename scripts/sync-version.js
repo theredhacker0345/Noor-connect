@@ -11,6 +11,8 @@ function syncVersion() {
     try {
         const pkgPath = path.join(rootDir, 'package.json');
         const gradlePath = path.join(rootDir, 'android', 'app', 'build.gradle');
+        const tauriPath = path.join(rootDir, 'src-tauri', 'tauri.conf.json');
+        const cargoPath = path.join(rootDir, 'src-tauri', 'Cargo.toml');
 
         if (!fs.existsSync(pkgPath) || !fs.existsSync(gradlePath)) {
             console.log('Skipping version sync: package.json or build.gradle not found');
@@ -19,7 +21,25 @@ function syncVersion() {
 
         const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
         const version = pkg.version;
-        
+
+        // Keep the Linux (Tauri) package version aligned with the mobile/web build.
+        if (fs.existsSync(tauriPath)) {
+            const tauri = JSON.parse(fs.readFileSync(tauriPath, 'utf8'));
+            if (tauri.version !== version) {
+                tauri.version = version;
+                fs.writeFileSync(tauriPath, JSON.stringify(tauri, null, 2) + '\n');
+                console.log(`Updated tauri.conf.json to ${version}`);
+            }
+        }
+        if (fs.existsSync(cargoPath)) {
+            const cargo = fs.readFileSync(cargoPath, 'utf8');
+            const updatedCargo = cargo.replace(/^version\s*=\s*"[^"]+"/m, `version = "${version}"`);
+            if (updatedCargo !== cargo) {
+                fs.writeFileSync(cargoPath, updatedCargo);
+                console.log(`Updated Cargo.toml to ${version}`);
+            }
+        }
+
         let gradleContent = fs.readFileSync(gradlePath, 'utf8');
         let updated = false;
 

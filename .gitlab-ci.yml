@@ -1,100 +1,189 @@
-# GitLab CI — builds an unsigned test APK on every push to the repository.
+# GitLab CI — builds every release artifact in the cloud, not on a laptop.
 #
-# The build pipeline mirrors the F-Droid release recipe (see metadata.yml and
-# BUILD-APK.md):
-#   npm run build  ->  node scripts/clean-dist-data.js  ->  npx cap sync android
-#   ->  ./gradlew assembleFossRelease
+# Jobs:
+#   verify     lint / typecheck / tests (fast gate before expensive builds)
+#   build:web  PWA + static site (dist/)
+#   build:apk  F-Droid fossRelease APK, test-signed unless CI secrets are set
+#   build:deb  Linux .deb via Tauri v2
 #
-# The `foss` flavor is the F-Droid variant (fdroid.gradle excludes all GMS).
-# The gradle preBuild tasks (moveMushafImages,
-# stripCompressedAssets) run automatically and handle the mushaf webp dedup,
-# exactly like the F-Droid build.
-#
-# android/app/build.gradle has NO signingConfig, so Gradle emits an UNSIGNED
-# APK. It installs fine via `adb install` for testing ("is the app ready?")
-# but is NOT Play-Store distributable.
+# Runs automatically on the default branch and on tags; can be played manually
+# on any branch. Artifacts are downloadable from the job page.
 
 stages:
+  - verify
   - build
 
 variables:
+  NODE_IMAGE: node:22-bookworm
   ANDROID_COMPILE_SDK: "36"
   ANDROID_BUILD_TOOLS: "36.0.0"
   ANDROID_SDK_ROOT: "$CI_PROJECT_DIR/.android-sdk"
   ANDROID_HOME: "$ANDROID_SDK_ROOT"
   GRADLE_USER_HOME: "$CI_PROJECT_DIR/.gradle-home"
   GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
+  GIT_DEPTH: "20"
 
-# Two caches:
-#  1) npm modules + gradle caches, keyed on lockfiles (invalidated when deps change)
-#  2) the Android SDK, keyed on SDK version — avoids re-downloading ~400 MB every push
-cache:
-  - key:
-      files:
-        - package-lock.json
-        - android/gradle/wrapper/gradle-wrapper.properties
-    paths:
-      - node_modules/
-      - .gradle-home/
-  - key: "android-sdk-$ANDROID_COMPILE_SDK-$ANDROID_BUILD_TOOLS"
-    paths:
-      - .android-sdk/
+# Every build job runs these four steps in this order: the hadith index must
+# exist in public/ before Vite copies it into dist/, and clean-dist-data.js
+# must run after Vite.
 
-build-apk:
-  stage: build
-  image: node:22-bookworm
+.default_rules: &default_rules
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_TAG'
+    - when: manual
+      allow_failure: true
+
+verify:
+  stage: verify
+  image: $NODE_IMAGE
+  interruptible: true
+  cache:
+    - key:
+        files:
+          - package-lock.json
+      paths:
+        - node_modules/
   script:
-    # --- Java 17 (required by AGP 8.9 / Gradle 8.11) ---
+    - npm ci
+    - npm run lint
+    - ./node_modules/.bin/tsc --noEmit -p tsconfig.app.json
+    - ./node_modules/.bin/tsc --noEmit -p tsconfig.node.json
+    - npm test -- --run
+  <<: *default_rules
+
+build:web:
+  stage: build
+  image: $NODE_IMAGE
+  interruptible: true
+  cache:
+    - key:
+        files:
+          - package-lock.json
+      paths:
+        - node_modules/
+  script:
+    - npm ci
+    - node scripts/build-hadith-index.mjs
+    - npm run build
+    - node scripts/clean-dist-data.js
+    - 'echo "Web artifact ready: dist/ ($(du -sh dist | cut -f1))"'
+  artifacts:
+    name: "noor-connect-web-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"
+    expose_as: "web-dist"
+    paths:
+      - dist/
+    expire_in: 14 days
+  <<: *default_rules
+
+build:apk:
+  stage: build
+  image: $NODE_IMAGE
+  interruptible: true
+  cache:
+    - key:
+        files:
+          - package-lock.json
+          - android/gradle/wrapper/gradle-wrapper.properties
+      paths:
+        - node_modules/
+        - .gradle-home/
+    - key: "android-sdk-$ANDROID_COMPILE_SDK-$ANDROID_BUILD_TOOLS"
+      paths:
+        - .android-sdk/
+  script:
+    # Java 17 (AGP 8.9 / Gradle 8.11)
     - 'apt-get update -qq'
     - 'apt-get install -y -qq --no-install-recommends openjdk-17-jdk-headless unzip'
     - 'export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64'
     - 'export PATH="$JAVA_HOME/bin:$PATH"'
-    # --- Android SDK command-line tools (skip download when cached) ---
+    # Android SDK command-line tools (cached between runs)
     - 'mkdir -p "$ANDROID_SDK_ROOT/cmdline-tools"'
     - '[ -d "$ANDROID_SDK_ROOT/cmdline-tools/latest" ] || curl -fsSLo /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip'
     - '[ -d "$ANDROID_SDK_ROOT/cmdline-tools/latest" ] || (unzip -q /tmp/cmdtools.zip -d "$ANDROID_SDK_ROOT/cmdline-tools" && mv "$ANDROID_SDK_ROOT/cmdline-tools/cmdline-tools" "$ANDROID_SDK_ROOT/cmdline-tools/latest")'
     - 'yes | "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_SDK_ROOT" --licenses > /dev/null 2>&1 || true'
     - '"$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_SDK_ROOT" "platforms;android-$ANDROID_COMPILE_SDK" "build-tools;$ANDROID_BUILD_TOOLS" "platform-tools"'
-    # --- Web build + APK size cleanup + Capacitor sync (F-Droid order) ---
-    - 'npm ci'
-    - 'npm run build'
-    - 'node scripts/clean-dist-data.js'
+    # Web assets + Capacitor sync
+    - npm ci
+    - node scripts/build-hadith-index.mjs
+    - npm run build
+    - node scripts/clean-dist-data.js
     - 'npx cap sync android'
-    # --- Gradle: F-Droid (foss) release variant, unsigned ---
+    # Optional real signing: set KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS,
+    # KEY_PASSWORD as masked CI variables. Without them the build stays unsigned
+    # (exactly what F-Droid expects) and we sign with a throwaway test key.
+    - |
+      if [ -n "$KEYSTORE_BASE64" ]; then
+        mkdir -p "$CI_PROJECT_DIR/android/keystore"
+        echo "$KEYSTORE_BASE64" | base64 -d > "$CI_PROJECT_DIR/android/keystore/noorconnect.jks"
+        printf 'RELEASE_STORE_FILE=%s\nRELEASE_STORE_PASSWORD=%s\nKEY_ALIAS=%s\nKEY_PASSWORD=%s\n' \
+          "$CI_PROJECT_DIR/android/keystore/noorconnect.jks" "$KEYSTORE_PASSWORD" "$KEY_ALIAS" "$KEY_PASSWORD" \
+          > "$CI_PROJECT_DIR/android/local.properties"
+        echo "Using CI release keystore"
+      else
+        echo "No CI keystore: building unsigned foss release"
+      fi
     - 'chmod +x android/gradlew'
-    - 'cd android'
-    - './gradlew assembleFossRelease --no-daemon'
-    - 'cd ..'
-    # --- Rename APK with version + print download links (findable in job log) ---
-    - 'VERSION=$(awk -F"\"" "/\"version\"/{print \$4}" package.json)'
-    - 'VERSION=${VERSION:-unknown}'
-    - 'APK_PATH=$(find android/app/build/outputs -name "*.apk" -type f | head -n 1)'
+    - 'cd android && ./gradlew assembleFossRelease --no-daemon && cd ..'
     - 'mkdir -p dist-apk'
-    # Android refuses to install unsigned APKs ("certificate" error), so sign
-    # with a throwaway test key. This is NOT for publishing — F-Droid and
-    # Google Play re-sign with their own keys when you ship.
-    - 'keytool -genkeypair -v -keystore test.keystore -alias testkey -keyalg RSA -keysize 2048 -validity 10000 -storepass testtest -keypass testtest -dname "CN=Noor Connect Test,O=Noor Connect,C=US" > /dev/null 2>&1'
-    - '"$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/zipalign" -p 4 "${APK_PATH}" dist-apk/aligned.apk'
-    - '"$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/apksigner" sign --ks test.keystore --ks-pass pass:testtest --key-pass pass:testtest --out "dist-apk/Noor-Connect-v${VERSION}-foss.apk" dist-apk/aligned.apk'
+    - 'VERSION=$(node -p "require(\"./package.json\").version")'
+    - 'UNSIGNED=$(find android/app/build/outputs/apk/foss/release -name "*unsigned.apk" -type f | head -n 1)'
+    - 'SIGNED=$(find android/app/build/outputs/apk/foss/release -name "*signed.apk" -type f | head -n 1)'
+    - |
+      if [ -n "$SIGNED" ]; then
+        cp "$SIGNED" "dist-apk/Noor-Connect-v${VERSION}-foss.apk"
+      elif [ -n "$KEYSTORE_BASE64" ]; then
+        cp "$UNSIGNED" "dist-apk/Noor-Connect-v${VERSION}-foss.apk"
+      else
+        keytool -genkeypair -v -keystore test.keystore -alias testkey -keyalg RSA -keysize 2048 -validity 10000 -storepass testtest -keypass testtest -dname "CN=Noor Connect Test,O=Noor Connect,C=US" > /dev/null 2>&1
+        "$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/zipalign" -p 4 "$UNSIGNED" dist-apk/aligned.apk
+        "$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/apksigner" sign --ks test.keystore --ks-pass pass:testtest --key-pass pass:testtest --out "dist-apk/Noor-Connect-v${VERSION}-foss.apk" dist-apk/aligned.apk
+        rm -f dist-apk/aligned.apk
+      fi
     - 'cp "dist-apk/Noor-Connect-v${VERSION}-foss.apk" dist-apk/Noor-Connect-foss.apk'
-    - 'rm -f dist-apk/aligned.apk'
-    - 'echo ""'
-    - 'echo "=================================================="'
-    - 'echo "APK file: dist-apk/Noor-Connect-v${VERSION}-foss.apk (signed with test key)"'
-    - 'echo "Latest build on $CI_DEFAULT_BRANCH: ${CI_SERVER_URL}/${CI_PROJECT_PATH}/-/jobs/artifacts/${CI_DEFAULT_BRANCH}/download?job=build-apk"'
-    - 'echo "This job: ${CI_SERVER_URL}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/download"'
-    - 'echo "=================================================="'
-  # Manual only: this job never runs on push — click the ▶ play button on the
-  # pipeline (or Run Pipeline) whenever you want a fresh APK.
-  rules:
-    - when: manual
-      allow_failure: false
+    - 'echo "APK: dist-apk/Noor-Connect-v${VERSION}-foss.apk"'
   artifacts:
-    # expose_as cannot be combined with a wildcard path, so point it at the
-    # exact filename (copied above) instead of dist-apk/*.apk.
-    name: "noor-connect-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"
+    name: "noor-connect-apk-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"
     expose_as: "apk"
     paths:
       - dist-apk/Noor-Connect-foss.apk
     expire_in: 14 days
-    when: on_success
+  <<: *default_rules
+
+build:deb:
+  stage: build
+  image: $NODE_IMAGE
+  interruptible: true
+  cache:
+    - key:
+        files:
+          - package-lock.json
+      paths:
+        - node_modules/
+    - key: "$CI_JOB_NAME"
+      paths:
+        - .cargo/
+        - src-tauri/target/
+  before_script:
+    # Tauri v2 system libraries (Debian bookworm)
+    - 'apt-get update -qq'
+    - 'apt-get install -y -qq --no-install-recommends build-essential curl wget file pkg-config libssl-dev libxdo-dev librsvg2-dev libwebkit2gtk-4.1-dev libayatana-appindicator3-dev'
+    - 'export CARGO_HOME="$CI_PROJECT_DIR/.cargo"'
+    - 'curl --proto "=https" --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable'
+    - 'export PATH="$CARGO_HOME/bin:$PATH"'
+    - 'rustc --version'
+  script:
+    - npm ci
+    - node scripts/build-hadith-index.mjs
+    - npm run build
+    - node scripts/clean-dist-data.js
+    - 'cd src-tauri'
+    - 'npx --yes @tauri-apps/cli@2 build --bundles deb'
+    - 'cd ..'
+    - 'echo "DEB: $(find src-tauri/target/release/bundle/deb -name "*.deb" -type f | head -n 1)"'
+  artifacts:
+    name: "noor-connect-deb-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"
+    expose_as: "deb"
+    paths:
+      - "src-tauri/target/release/bundle/deb/*.deb"
+    expire_in: 14 days
+  <<: *default_rules

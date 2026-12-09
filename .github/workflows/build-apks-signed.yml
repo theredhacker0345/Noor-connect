@@ -56,8 +56,8 @@ jobs:
           KEYSTORE_PATH="${{ github.workspace }}/android/keystore/noorconnectjks"
           echo "RELEASE_STORE_FILE=${KEYSTORE_PATH}" > android/local.properties
           echo "RELEASE_STORE_PASSWORD=${KEYSTORE_PASSWORD}" >> android/local.properties
-          echo "RELEASE_KEY_ALIAS=${KEY_ALIAS}" >> android/local.properties
-          echo "RELEASE_KEY_PASSWORD=${KEY_PASSWORD}" >> android/local.properties
+          echo "KEY_ALIAS=${KEY_ALIAS}" >> android/local.properties
+          echo "KEY_PASSWORD=${KEY_PASSWORD}" >> android/local.properties
 
       - name: Build APK
         run: |
@@ -68,5 +68,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: noor-connect-apk
-          path: android/app/build/outputs/apk/release/app-release.apk
+          path: android/app/build/outputs/apk/foss/release/*.apk
           retention-days: 30

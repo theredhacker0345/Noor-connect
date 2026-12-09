@@ -478,7 +478,18 @@ npm run android:build
 # = build + clean-dist-data + cap sync android + gradlew assembleRelease
 ```
 
-For **signed release APKs via GitHub Actions** (including the F-Droid `fossRelease` variant, keystore secrets setup, and artifact handling), see [BUILD-APK.md](BUILD-APK.md).
+### Build everything in GitLab CI (recommended)
+
+`.gitlab-ci.yml` builds all release artifacts in the cloud — no laptop required:
+
+| Job | Artifact | Runs |
+|-----|----------|------|
+| `verify` | lint, typecheck, tests (gate) | main/tags, or manually |
+| `build:web` | `dist/` (PWA + static site) | main/tags, or manually |
+| `build:apk` | F-Droid `fossRelease` APK (test-signed unless CI keystore secrets are set) | main/tags, or manually |
+| `build:deb` | Linux `.deb` (Tauri v2) | main/tags, or manually |
+
+Download them from each job's artifact button, or the `expose_as` links on the pipeline page. To produce a genuinely signed APK, set the masked CI variables `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`; F-Droid builds keep it unsigned and sign it themselves. See [BUILD-APK.md](BUILD-APK.md) for keystore preparation.
 
 ---
 
