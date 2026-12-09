@@ -81,13 +81,15 @@ registerRoute(
   })
 );
 
-// Nasheed audio from CDN — CacheFirst for offline + weak WiFi
+// Nasheed audio from the signed stream API — CacheFirst for offline + weak WiFi.
+// Only signed stream paths are cacheable; catalog/attest calls always hit the edge.
 registerRoute(
-  ({ url }) => url.hostname === 'noor-nasheed-cdn.arifubaid0345.workers.dev',
+  ({ url }) => url.hostname === 'noor-nasheed-cdn.arifubaid0345.workers.dev'
+    && url.pathname.startsWith('/api/v1/stream/'),
   new CacheFirst({
     cacheName: NASHEED_CACHE_NAME,
     plugins: [
-      new CacheableResponsePlugin({ statuses: [0, 200] }),
+      new CacheableResponsePlugin({ statuses: [0, 200, 206] }),
       new ExpirationPlugin({ maxEntries: 200, maxAgeSeconds: 90 * 24 * 60 * 60, purgeOnQuotaError: true }),
     ],
   })

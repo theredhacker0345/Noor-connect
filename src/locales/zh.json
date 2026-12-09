@@ -1621,5 +1621,11 @@
   "tonightTarawih": "今夜间歇祷 ✓",
   "markTonightTarawih": "标记今夜间歇祷",
   "daysUntilRamadan": "距离斋月还有",
-  "pagesPerDay": "页/天"
+  "pagesPerDay": "页/天",
+  "nasheedVerifyTitle": "纳希德访问受限",
+  "nasheedVerifyDesc": "根据纳希德许可条款，Noor Connect 必须验证这是官方应用。此设备没有 Google Play 服务，无法完成验证，因此播放会受到速率限制。请从 F-Droid 安装最新版 Noor Connect。",
+  "nasheedVerifyOk": "知道了",
+  "nasheedOpenFdroid": "打开 F-Droid",
+  "nasheedRateLimited": "此应用版本的纳希德播放受到限制",
+  "nasheedUpdateRequired": "此应用版本使用旧架构。请从 F-Droid 安装最新版 Noor Connect 以继续收听纳希德。"
 }

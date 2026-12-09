@@ -11,8 +11,20 @@ import {
 import nasheedsData from '@/data/nasheeds.json';
 import { useGlobalNasheed, type NasheedTrack } from '@/lib/global-nasheed';
 import { nasheedCache } from '@/lib/nasheed-cache';
+import { loadNasheedCatalog, bundledTracks, type CatalogResult } from '@/lib/nasheed-catalog';
+import { NasheedAccessDialog } from '@/components/NasheedAccessDialog';
+import { CURRENT_APP_VERSION } from '@/lib/constants';
 
-const CDN_URL = "https://noor-nasheed-cdn.arifubaid0345.workers.dev";
+function versionLess(a: string, b: string): boolean {
+  const pa = a.split('.').map(Number);
+  const pb = b.split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const x = pa[i] || 0;
+    const y = pb[i] || 0;
+    if (x !== y) return x < y;
+  }
+  return false;
+}
 
 type Tab = 'all' | 'favorites' | 'recent';
 
@@ -136,11 +148,14 @@ export default function NasheedPlayer() {
     }, []);
     useEffect(() => () => { if (debounceRef.current) clearTimeout(debounceRef.current); }, []);
 
-    const allTracks = useMemo(() =>
-        nasheedsData.tracks.map(t => ({
-            ...t,
-            url: t.url.startsWith('http') ? t.url : `${CDN_URL}${t.url}`
-        })), []);
+    const [catalog, setCatalog] = useState<CatalogResult | null>(null);
+    useEffect(() => {
+        let active = true;
+        loadNasheedCatalog().then(result => { if (active) setCatalog(result); });
+        return () => { active = false; };
+    }, []);
+
+    const allTracks = useMemo(() => catalog?.tracks ?? bundledTracks(), [catalog]);
 
     const uniqueArtists = useMemo(() =>
         [...new Set(allTracks.map(t => t.artist))].sort(), [allTracks]);
@@ -238,6 +253,14 @@ export default function NasheedPlayer() {
         <PageTransition>
             <div className="min-h-screen bg-background pb-48">
                 <AppBar title={t("islamicNasheeds") || "Islamic Nasheeds"} showBack={true} />
+
+                <NasheedAccessDialog
+                    notice={
+                        catalog?.minAppVersion && versionLess(CURRENT_APP_VERSION, catalog.minAppVersion)
+                            ? t('nasheedUpdateRequired')
+                            : catalog?.notice ?? null
+                    }
+                />
 
                 <div className="px-4 pt-4 pb-6 space-y-4">
                     {/* ── Hero Card ────────────────────────────────────────── */}

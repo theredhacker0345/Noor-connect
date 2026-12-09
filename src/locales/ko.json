@@ -1621,5 +1621,11 @@
   "tonightTarawih": "오늘 밤 타라위 ✓",
   "markTonightTarawih": "오늘 밤 타라위 표시",
   "daysUntilRamadan": "라마단까지 남은 일수",
-  "pagesPerDay": "페이지/일"
+  "pagesPerDay": "페이지/일",
+  "nasheedVerifyTitle": "나시드 접근이 제한됩니다",
+  "nasheedVerifyDesc": "나시드 라이선스 조건에 따라 누르 커넥트는 공식 앱인지 확인해야 합니다. 이 기기에는 Google Play 서비스가 없어 확인할 수 없으므로 재생이 제한됩니다. F-Droid에서 최신 누르 커넥트를 설치하세요.",
+  "nasheedVerifyOk": "확인",
+  "nasheedOpenFdroid": "F-Droid 열기",
+  "nasheedRateLimited": "이 앱 버전에서는 나시드가 속도 제한됩니다",
+  "nasheedUpdateRequired": "이 앱 버전은 오래된 구조를 사용합니다. 나시드를 계속 들으려면 F-Droid에서 최신 누르 커넥트를 설치하세요."
 }

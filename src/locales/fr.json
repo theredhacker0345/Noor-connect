@@ -1621,5 +1621,11 @@
   "tonightTarawih": "Tarawih de ce soir ✓",
   "markTonightTarawih": "Marquer Tarawih ce soir",
   "daysUntilRamadan": "jours avant le Ramadan",
-  "pagesPerDay": "pages/jour"
+  "pagesPerDay": "pages/jour",
+  "nasheedVerifyTitle": "Accès aux nashids limité",
+  "nasheedVerifyDesc": "Selon les conditions de licence des nashids, Noor Connect doit vérifier qu'il s'agit de l'application officielle. Sans les services Google Play sur cet appareil, cette vérification est impossible : la lecture est donc limitée. Installez la dernière version de Noor Connect depuis F-Droid.",
+  "nasheedVerifyOk": "Compris",
+  "nasheedOpenFdroid": "Ouvrir F-Droid",
+  "nasheedRateLimited": "Lecture des nashids limitée dans cette version",
+  "nasheedUpdateRequired": "Cette version utilise une ancienne architecture. Installez la dernière version de Noor Connect depuis F-Droid pour continuer à écouter les nashids."
 }

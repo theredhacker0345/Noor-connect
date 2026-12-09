@@ -36,6 +36,7 @@ public class MainActivity extends BridgeActivity {
         // state lives in localStorage, so a versioned suffix silently hides it
         // after every upgrade. Stale assets are handled by stale-chunk-recovery.
         registerPlugin(NativeAdhanPlugin.class);
+        registerPlugin(AppAttestPlugin.class);
         registerPlugin(BatteryOptimizationPlugin.class);
         registerPlugin(LocationPermissionPlugin.class);
         registerPlugin(SettingsPlugin.class);

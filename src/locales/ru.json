@@ -1621,5 +1621,11 @@
   "tonightTarawih": "Таравих сегодня ✓",
   "markTonightTarawih": "Отметить таравих сегодня",
   "daysUntilRamadan": "дней до Рамадана",
-  "pagesPerDay": "стр./день"
+  "pagesPerDay": "стр./день",
+  "nasheedVerifyTitle": "Доступ к нашидам ограничен",
+  "nasheedVerifyDesc": "По условиям лицензии нашидов Noor Connect должен подтвердить, что это официальное приложение. Без сервисов Google Play на этом устройстве проверка невозможна, поэтому воспроизведение ограничено. Установите последнюю версию Noor Connect из F-Droid.",
+  "nasheedVerifyOk": "Понятно",
+  "nasheedOpenFdroid": "Открыть F-Droid",
+  "nasheedRateLimited": "Воспроизведение нашидов ограничено в этой сборке",
+  "nasheedUpdateRequired": "Эта сборка использует устаревшую архитектуру. Установите последнюю версию Noor Connect из F-Droid, чтобы продолжить слушать нашиды."
 }

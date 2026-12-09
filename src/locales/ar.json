@@ -1621,5 +1621,11 @@
   "tonightTarawih": "تراويح الليلة ✓",
   "markTonightTarawih": "سجّل تراويح الليلة",
   "daysUntilRamadan": "يومًا حتى رمضان",
-  "pagesPerDay": "صفحة/يوم"
+  "pagesPerDay": "صفحة/يوم",
+  "nasheedVerifyTitle": "الوصول إلى الأناشيد محدود",
+  "nasheedVerifyDesc": "وفقًا لشروط ترخيص الأناشيد، يجب على نور كونكت التحقق من أن هذا هو التطبيق الرسمي. لا يمكن إجراء هذا التحقق على هذا الجهاز بدون خدمات Google Play، لذا يتم تقييد تشغيل الأناشيد. يُرجى تثبيت أحدث إصدار من نور كونكت من F-Droid.",
+  "nasheedVerifyOk": "فهمت",
+  "nasheedOpenFdroid": "فتح F-Droid",
+  "nasheedRateLimited": "الأناشيد محدودة المعدل في هذا الإصدار",
+  "nasheedUpdateRequired": "يستخدم هذا الإصدار من التطبيق بنية قديمة. ثبّت أحدث إصدار من نور كونكت من F-Droid للاستمرار في الاستماع إلى الأناشيد."
 }

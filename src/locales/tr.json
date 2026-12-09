@@ -1621,5 +1621,11 @@
   "tonightTarawih": "Bu gece teravih ✓",
   "markTonightTarawih": "Bu gece teravihini işaretle",
   "daysUntilRamadan": "Ramazana kalan gün",
-  "pagesPerDay": "sayfa/gün"
+  "pagesPerDay": "sayfa/gün",
+  "nasheedVerifyTitle": "Naşid erişimi sınırlı",
+  "nasheedVerifyDesc": "Naşid lisans koşulları gereği Noor Connect'in bu uygulamanın resmi olduğunu doğrulaması gerekir. Bu cihazda Google Play hizmetleri olmadan doğrulama mümkün olmadığından oynatma hız sınırlamasına tabidir. Lütfen F-Droid'den en son Noor Connect sürümünü yükleyin.",
+  "nasheedVerifyOk": "Anladım",
+  "nasheedOpenFdroid": "F-Droid'i aç",
+  "nasheedRateLimited": "Bu uygulama sürümünde naşid hız sınırına tabi",
+  "nasheedUpdateRequired": "Bu uygulama sürümü eski bir mimari kullanıyor. Naşid dinlemeye devam etmek için F-Droid'den en yeni Noor Connect'i yükleyin."
 }

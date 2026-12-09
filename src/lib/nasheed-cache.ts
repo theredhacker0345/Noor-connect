@@ -1,4 +1,4 @@
-const NASHEED_CACHE = 'noor-connect-nasheed-v1';
+const NASHEED_CACHE = 'noor-connect-nasheed-v2';
 
 export const nasheedCache = {
   async isCached(url: string): Promise<boolean> {
