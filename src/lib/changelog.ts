@@ -31,6 +31,17 @@ const STORAGE_KEYS = {
 // Changelog data - ordered from newest to oldest
 export const CHANGELOG_DATA: VersionChangelog[] = [
   {
+    version: '2.7.0',
+    date: '2026-12-09',
+    title: 'Nasheed access protection & full translation pass',
+    changes: [
+      { type: 'security', description: 'Nasheeds can now be played only by the official Noor Connect build. The 400 signed stream links expire and replace the old permanent URLs, and an Android hardware attestation check proves the app identity before playback.' },
+      { type: 'feature', description: 'Devices that cannot complete the check (no Google Play services) now get a clear explanation and a rate-limited experience with a link to install the latest Noor Connect from F-Droid — no silent failure.' },
+      { type: 'improvement', description: 'Nasheed seeking is instant: the edge now honours HTTP Range requests and caches audio immutably instead of re-downloading whole files.' },
+      { type: 'improvement', description: 'Major translation pass: Hadith reading, Qibla, Quran progress, prayer statistics, Qaza, Zakat, Ramadan, radio, nasheeds, remedies and more now follow the app language in all 9 locales. Chinese religious terms were corrected, and the RTL clock was fixed.' },
+    ],
+  },
+  {
     version: '2.6.0',
     date: '2026-11-10',
     title: 'Hadith Verification — check any hadith\u2019s grade & source on-device',

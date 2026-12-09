@@ -1,6 +1,6 @@
 # 🌙 Noor Connect - Your Ultimate Islamic Companion
 
-**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.6.0 | **Privacy-First** | **No Copyright Nasheed Partner**
+**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.0 | **Privacy-First** | **No Copyright Nasheed Partner**
 
 **Noor Connect** is a comprehensive, privacy-focused Islamic application built as a hybrid Progressive Web App (PWA) with native mobile capabilities. It offers a complete Islamic toolkit without compromising your privacy — no tracking, no analytics, all data stays on your device.
 
@@ -19,6 +19,18 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - 🎵 **400-track curated library** with a highly optimized audio player
 
 ---
+
+## 🆕 What's New in v2.7.0
+
+### 🎵 Nasheed access now protected
+- **Official app only**: the 400 nasheeds are streamed through short-lived signed links from an edge worker instead of permanent public MP3 URLs. A request must first prove it comes from the official, F-Droid-signed Noor Connect APK using Android hardware key attestation — a fork or an old build cannot obtain a stream token.
+- **Clear fallback, not a silent failure**: on devices where that check is impossible (no Google Play services), the app explains why and shows that nasheed access is rate limited, with a link to install the latest Noor Connect from F-Droid.
+- **Instant seeking**: the edge now honours HTTP `Range` requests with real `206` responses and immutable caching, so scrubbing no longer re-downloads a whole track.
+- **Licence respected**: the NCN Community License allows Noor Connect only. Legacy bare URLs are retired with a spoken notice directing other clients to the official app.
+
+### 🌍 Full translation pass
+- The **Hadith reading experience**, Qibla compass, Quran progress, prayer statistics, Qaza, Zakat, Ramadan mode, Quran Radio/Audio, Nasheeds, Live streams, Media Statistics, Islamic Remedies and more now follow the selected app language in all 9 locales.
+- **Simplified Chinese** religious terms were corrected and the **RTL dashboard clock** now renders correctly in Arabic and Urdu.
 
 ## 🆕 What's New in v2.6.0
 
@@ -183,7 +195,8 @@ Watch the Haramain live around the clock via the **official Saudi Broadcasting A
 - **Browse by artist** with quick filter chips, search the catalog, and shuffle your queue (Fisher–Yates shuffle with your current track pinned).
 - **Offline-first cache**: tracks you play are cached for offline listening with a ~200-track, 90-day, quota-safe retention policy and visible cache-status indicators per track; you can also clear the cache from storage settings.
 - **Animated equalizer visualizer**, a global mini-player, and Media Session lock-screen controls make it a proper listening app.
-- The full catalog ships in the app bundle (`src/data/nasheeds.json`), so browsing works even before anything streams.
+- The full catalog ships in the app bundle (`src/data/nasheeds.json`), so browsing works even before anything streams. When online, the app refreshes it from the signed `/api/v1/catalog` edge endpoint and uses short-lived stream links; the bundled list is the offline fallback.
+- **Access is limited to this app by licence**: playback requires an Android hardware attestation check that proves the signed Noor Connect APK, so forks and old builds cannot use the catalogue. Devices without the required verification get an explanatory dialog and rate-limited access. See [docs](docs/) and the CDN repo's `docs/DEPLOY.md` for the edge design.
 
 ### Prayer & Daily Worship
 
