@@ -28,6 +28,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Simplified Chinese locale (9 languages total) with fully synced keys.
 - Vitest unit tests for Hijri math, prayer times, non-repeating pickers and the Hadith MinHash core.
 
+## [2.7.0] - 2026-12-09
+
+### Added
+- **Nasheed access protection:** streams use short-lived signed links and an Android hardware-attestation check so only the official F-Droid-signed Noor Connect can play the catalogue. Devices that cannot complete the check get a clear explanation and rate-limited access.
+- **GitLab CI** builds the PWA, `fossRelease` APK and Linux `.deb` in the cloud on every main-branch push and tag, with optional release-keystore secrets.
+- Offline data ships **Brotli-compressed** with a small lazy WASM decoder (gzip/plain fallbacks) — roughly 15 MB smaller APK with no data removed.
+
+### Changed
+- Ramadan Mode, Hadith reading, Qibla, Quran progress, prayer statistics, Qaza, Zakat, radio, nasheeds, remedies and more now follow the selected app language across all 9 locales.
+- The Mosque live stream and radio now honour HTTP `Range` requests, so seeking is instant and audio is cached immutably.
+- Version 2.7.0 (Android `versionCode` 17) is synced across package, Gradle, Tauri, Cargo, F-Droid metadata and the in-app changelog.
+
+### Fixed
+- Simplified Chinese religious terms corrected; RTL dashboard clock renders correctly in Arabic and Urdu.
+- Hadith library pages retry and show a real error instead of silently rendering empty.
+- GitHub signed-APK workflow writes the signing alias key Gradle actually reads and uploads from the correct output path.
+
 ## [2.6.0] - 2026-11-10
 
 ### 🔍 Hadith Verifier (new feature)

@@ -116,6 +116,7 @@ export default function RamadanMode() {
   const [nextEvent, setNextEvent] = useState<{ name: string; time: string; countdown: string } | null>(null);
   const [loadingTimes, setLoadingTimes] = useState(true);
   const [apiSource, setApiSource] = useState<'islamic' | 'aladhan' | 'fallback'>('islamic');
+
   const [fastingDuration, setFastingDuration] = useState<string>("");
   const [hijriDate, setHijriDate] = useState<string>("");
   const [dailyDua, setDailyDua] = useState<{ title: string; arabic: string; translation: string; transliteration: string; reference: string } | null>(null);
@@ -123,7 +124,20 @@ export default function RamadanMode() {
   const [ramadanYear, setRamadanYear] = useState<number>(1447);
   
   // Use Islamic calendar hook for accurate Ramadan detection
-  const { isRamadan, ramadanDay, daysUntilRamadan, isLoading: islamicLoading, error: islamicError, islamicInfo } = useIslamicCalendar();
+  const {
+    isRamadan, ramadanDay, daysUntilRamadan,
+    isLoading: islamicLoading, error: islamicError, islamicInfo,
+    hijriDate: localHijriDate,
+  } = useIslamicCalendar();
+
+  const localHijriYear = localHijriDate ? parseInt(localHijriDate.split(' ').pop() || '', 10) : 0;
+
+  // The Islamic API may answer late (or not at all). Keep the Hijri line in
+  // sync with the locally calculated calendar whenever we are not using the
+  // dedicated Ramadan API's own readable date.
+  useEffect(() => {
+    if (localHijriDate && apiSource !== 'islamic') setHijriDate(localHijriDate);
+  }, [localHijriDate, apiSource]);
   
   const [data, setData] = useState<RamadanData>({
     fastingDays: [],
@@ -177,7 +191,7 @@ export default function RamadanMode() {
           const todayFasting = ramadanData.fastingTime;
           setSuhoorTime(todayFasting.time.sahur);
           setIftarTime(todayFasting.time.iftar);
-          setFastingDuration(todayFasting.time.duration);
+          setFastingDuration(calculateDuration(todayFasting.time.sahur, todayFasting.time.iftar));
           setHijriDate(todayFasting.hijri_readable);
           setRamadanYear(ramadanData.fullData.ramadan_year);
           setApiSource('islamic');
@@ -209,7 +223,10 @@ export default function RamadanMode() {
         console.warn('Islamic Ramadan API failed, falling back to Aladhan API:', islamicError);
       }
 
-      // Fallback to Aladhan API
+      // Fallback to Aladhan API. If the Ramadan API failed, keep the year in
+      // sync with the locally calculated Hijri calendar instead of the 1447
+      // placeholder.
+      if (localHijriYear) setRamadanYear(localHijriYear);
       setApiSource('aladhan');
       const hasValidCache = AladhanAPI.isCachedDataValid();
 
@@ -231,7 +248,8 @@ export default function RamadanMode() {
       setFastingDuration(calculateDuration(timings.Imsak || timings.Fajr, timings.Maghrib));
       const hijri = islamicInfo?.currentDate?.hijri;
       setHijriDate(
-        hijri ? `${hijri.day} ${hijri.month.en} ${hijri.year}` : "Calculating..."
+        hijri ? `${hijri.day} ${hijri.month.en} ${hijri.year}`
+          : localHijriDate || t('calculating')
       );
       setDailyDua(null);
       setDailyHadith(null);
@@ -269,7 +287,8 @@ export default function RamadanMode() {
       setSuhoorTime(formatTimeFromDate(times.fajr));
       setIftarTime(formatTimeFromDate(times.maghrib));
       setFastingDuration(calculateDurationFromDates(times.fajr, times.maghrib));
-      setHijriDate("Offline Mode");
+      setHijriDate(localHijriDate || t('offlineMode'));
+      if (localHijriYear) setRamadanYear(localHijriYear);
       setDailyDua(null);
       setDailyHadith(null);
     } finally {
@@ -501,6 +520,13 @@ export default function RamadanMode() {
     toast({ title: "Ramadan tracker reset" });
   };
 
+  // Prefer the live locally-calculated value when the copied state is still a
+  // placeholder — the Ramadan API can answer after this page has rendered.
+  // Prefer the app's locally calculated Hijri date: the Ramadan API sometimes
+  // reports an older year and its text is not localised.
+  const displayedHijri = localHijriDate || hijriDate;
+  const displayedRamadanYear = localHijriYear || ramadanYear;
+
   return (
     <LayoutManager>
       <div className="min-h-screen bg-background">
@@ -517,8 +543,8 @@ export default function RamadanMode() {
               <p className="text-sm text-muted-foreground">{t('ramadanMubarak')}</p>
             </div>
             <div className="text-right">
-              <p className="text-2xl font-bold text-primary">Day {currentDay}</p>
-              <p className="text-xs text-muted-foreground">of 30</p>
+              <p className="text-2xl font-bold text-primary">{t('day')} {currentDay}</p>
+              <p className="text-xs text-muted-foreground">{t('ofLabel')} 30</p>
             </div>
           </div>
 
@@ -535,10 +561,10 @@ export default function RamadanMode() {
                         <p className="font-semibold text-green-600 dark:text-green-400">{t('ramadanActive')}</p>
                       </div>
                       <p className="text-sm text-muted-foreground">
-                        Day {ramadanDay} of 30
+                        {t('day')} {ramadanDay} {t('ofLabel')} 30
                       </p>
                       <p className="text-xs text-muted-foreground">
-                        {islamicInfo?.currentDate.hijri.day} {islamicInfo?.currentDate.hijri.month.en} {islamicInfo?.currentDate.hijri.year}
+                        {localHijriDate || `${islamicInfo?.currentDate.hijri.day ?? ''} ${islamicInfo?.currentDate.hijri.month.en ?? ''} ${islamicInfo?.currentDate.hijri.year ?? ''}`}
                       </p>
                     </>
                   ) : daysUntilRamadan >= 1 && daysUntilRamadan <= 30 ? (
@@ -546,12 +572,12 @@ export default function RamadanMode() {
                       <div className="flex items-center justify-center gap-2">
                         <Moon className="w-5 h-5 text-green-500" />
                         <p className="font-semibold text-green-600 dark:text-green-400">
-                          Ramadan begins in {daysUntilRamadan} {daysUntilRamadan === 1 ? 'day' : 'days'}
+                          {t('ramadan')} {t('beginsIn')} {daysUntilRamadan} {t(daysUntilRamadan === 1 ? 'day' : 'days')}
                         </p>
                       </div>
                       {islamicInfo && (
                         <p className="text-xs text-muted-foreground">
-                          Current: {islamicInfo.currentDate.hijri.day} {islamicInfo.currentDate.hijri.month.en}
+                          {t('currentLabel')} {localHijriDate || `${islamicInfo.currentDate.hijri.day} ${islamicInfo.currentDate.hijri.month.en}`}
                         </p>
                       )}
                       <div className="pt-2 space-y-1.5 text-left">
@@ -562,7 +588,7 @@ export default function RamadanMode() {
                         </div>
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <BookOpen className="w-3.5 h-3.5 text-green-500 shrink-0" />
-                          <span>Set a Quran goal ({data.dailyQuranGoal} pages/day)</span>
+                          <span>{t('quranGoal')} ({data.dailyQuranGoal} {t('pagesPerDay')})</span>
                         </div>
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <Heart className="w-3.5 h-3.5 text-green-500 shrink-0" />
@@ -577,11 +603,13 @@ export default function RamadanMode() {
                         <p className="font-semibold text-muted-foreground">{t('ramadanNotStarted')}</p>
                       </div>
                       <p className="text-sm text-muted-foreground">
-                        {daysUntilRamadan > 0 ? `${daysUntilRamadan} days until Ramadan` : 'Check calendar for Ramadan dates'}
+                        {daysUntilRamadan > 0
+                          ? `${t('ramadan')} ${t('beginsIn')} ${daysUntilRamadan} ${t('days')}`
+                          : t('checkCalendar')}
                       </p>
                       {islamicInfo && (
                         <p className="text-xs text-muted-foreground">
-                          Current: {islamicInfo.currentDate.hijri.day} {islamicInfo.currentDate.hijri.month.en}
+                          {t('currentLabel')} {localHijriDate || `${islamicInfo.currentDate.hijri.day} ${islamicInfo.currentDate.hijri.month.en}`}
                         </p>
                       )}
                       {islamicInfo?.hijriMonth === 12 && (
@@ -629,7 +657,7 @@ export default function RamadanMode() {
           <Card className="p-3 bg-muted/30">
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <MapPin className="w-4 h-4" />
-              <span>Location: {location.locationName}</span>
+              <span>{t('locationLabel')} {location.locationName}</span>
             </div>
           </Card>
           <div className="space-y-3">
@@ -677,14 +705,14 @@ export default function RamadanMode() {
             )}
 
             {/* Hijri Date */}
-            {hijriDate && (
+            {displayedHijri && (
               <Card className="p-3 bg-muted/30">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <Calendar className="w-4 h-4 text-muted-foreground" />
                     <span className="text-sm font-medium">{t('hijriDate')}</span>
                   </div>
-                  <span className="text-sm text-muted-foreground">{hijriDate}</span>
+                  <span className="text-sm text-muted-foreground">{displayedHijri}</span>
                 </div>
               </Card>
             )}
@@ -704,12 +732,12 @@ export default function RamadanMode() {
                     apiSource === 'islamic' ? 'text-green-600' : 
                     apiSource === 'aladhan' ? 'text-blue-600' : 'text-orange-600'
                   }`}>
-                    {apiSource === 'islamic' ? 'Islamic API' : 
-                     apiSource === 'aladhan' ? 'Aladhan API' : 'Offline'}
+                    {apiSource === 'islamic' ? t('islamicApi') : 
+                     apiSource === 'aladhan' ? t('aladhanApi') : t('offlineMode')}
                   </span>
-                  {ramadanYear && (
+                  {displayedRamadanYear && (
                     <span className="text-xs text-muted-foreground block">
-                      Ramadan {ramadanYear} AH
+                      {t('ramadan')} {displayedRamadanYear} {t('hijriEra')}
                     </span>
                   )}
                 </div>
@@ -725,8 +753,8 @@ export default function RamadanMode() {
                       <Clock className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <p className="text-sm font-medium text-primary">{nextEvent.name}</p>
-                      <p className="text-xs text-muted-foreground">in {nextEvent.countdown}</p>
+                      <p className="text-sm font-medium text-primary">{nextEvent.name === 'Iftar' ? t('iftar') : t('suhoorEnds')}</p>
+                      <p className="text-xs text-muted-foreground">{t('inCountdownLabel')} {nextEvent.countdown}</p>
                     </div>
                   </div>
                   <div className="text-right">
@@ -755,7 +783,7 @@ export default function RamadanMode() {
               ) : (
                 <>
                   <RefreshCw className="w-4 h-4 ms-2" />
-                  Refresh Ramadan Times
+                  {t('refreshRamadanTimes')}
                 </>
               )}
             </Button>
@@ -768,7 +796,7 @@ export default function RamadanMode() {
                 <Flame className="w-5 h-5 text-primary" />
                 <span className="font-medium">{t('fastingProgress')}</span>
               </div>
-              <span className="text-sm text-muted-foreground">{data.fastingDays.length}/30 days</span>
+              <span className="text-sm text-muted-foreground">{data.fastingDays.length}/30 {t('days')}</span>
             </div>
 
             <Progress value={fastingPercentage} className="h-3" />
@@ -807,7 +835,7 @@ export default function RamadanMode() {
                   Today Fasted ✓
                 </>
               ) : (
-                "Mark Today as Fasted"
+                t('markTodayFasted')
               )}
             </Button>
           </Card>
@@ -866,7 +894,7 @@ export default function RamadanMode() {
                 <Star className="w-5 h-5 text-primary" />
                 <span className="font-medium">{t('tarawihPrayers')}</span>
               </div>
-              <span className="text-sm text-muted-foreground">{data.tarawihPrayers.length}/30 nights</span>
+              <span className="text-sm text-muted-foreground">{data.tarawihPrayers.length}/30 {t('nights')}</span>
             </div>
 
             <Progress value={(data.tarawihPrayers.length / 30) * 100} className="h-3" />
@@ -907,7 +935,7 @@ export default function RamadanMode() {
               ) : (
                 <>
                   <Star className="w-4 h-4 ms-2" />
-                  Mark Tonight Tarawih
+                  {t('markTonightTarawih')}
                 </>
               )}
             </Button>
@@ -918,7 +946,7 @@ export default function RamadanMode() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Droplet className="w-5 h-5 text-blue-500" />
-                <span className="font-medium">Water Reminders</span>
+                <span className="font-medium">{t('waterReminders')}</span>
               </div>
               <Switch
                 checked={data.waterRemindersEnabled}
@@ -927,25 +955,18 @@ export default function RamadanMode() {
             </div>
             
             <div className="text-sm text-muted-foreground space-y-2">
-              <p>💧 <strong>After Iftar:</strong></p>
+              <p>💧 <strong>{t('afterIftar')}</strong></p>
               <ul className="ms-4 space-y-1 text-xs">
-                <li>• 15 min - First glass of water</li>
-                <li>• 30 min - Stay hydrated</li>
-                <li>• 45 min - Keep drinking water</li>
-                <li>• 60 min - One hour after Iftar</li>
-                <li>• 90 min - Hydration break</li>
-                <li>• 120 min - Important hydration time</li>
-                <li>• 150 min - Keep energy up</li>
-                <li>• 180 min - Final reminder before Suhoor</li>
+                {['water15','water30','water45','water60','water90','water120','water150','water180'].map(k => <li key={k}>• {t(k)}</li>)}
               </ul>
-              
-              <p className="mt-3">🌙 <strong>Before Suhoor:</strong></p>
+
+              <p className="mt-3">🌙 <strong>{t('beforeSuhoor')}</strong></p>
               <ul className="ms-4 space-y-1 text-xs">
-                <li>• 20 min after Suhoor starts - Final hydration before fasting</li>
+                <li>• {t('waterSuhoor')}</li>
               </ul>
-              
+
               <p className="mt-3 text-xs text-muted-foreground">
-                Helps maintain proper hydration during Ramadan fasting hours
+                {t('waterHint')}
               </p>
             </div>
           </Card>
@@ -955,11 +976,11 @@ export default function RamadanMode() {
             <Card className="p-4 bg-gradient-to-br from-green-500/20 to-green-600/5 border-green-500/20">
               <div className="flex items-center gap-2 mb-3">
                 <Heart className="w-5 h-5 text-green-500" />
-                <span className="font-medium text-green-600 dark:text-green-400">Charity</span>
+                <span className="font-medium text-green-600 dark:text-green-400">{t('charityLabel')}</span>
               </div>
               <div className="text-center">
                 <p className="text-2xl font-bold text-green-600 dark:text-green-400">${data.charityAmount}</p>
-                <p className="text-xs text-muted-foreground mb-3">total given</p>
+                <p className="text-xs text-muted-foreground mb-3">{t('totalGiven')}</p>
                 <div className="flex gap-1">
                   <Button variant="outline" size="sm" onClick={() => addCharity(-10)} disabled={data.charityAmount < 10}>
                     -$10
@@ -974,13 +995,13 @@ export default function RamadanMode() {
             <Card className="p-4 bg-gradient-to-br from-blue-500/20 to-blue-600/5 border-blue-500/20">
               <div className="flex items-center gap-2 mb-3">
                 <Trophy className="w-5 h-5 text-blue-500" />
-                <span className="font-medium text-blue-600 dark:text-blue-400">Good Deeds</span>
+                <span className="font-medium text-blue-600 dark:text-blue-400">{t('goodDeeds')}</span>
               </div>
               <div className="text-center">
                 <p className="text-2xl font-bold text-blue-600 dark:text-blue-400">{data.goodDeeds}</p>
-                <p className="text-xs text-muted-foreground mb-3">this Ramadan</p>
+                <p className="text-xs text-muted-foreground mb-3">{t('thisRamadan')}</p>
                 <Button variant="outline" size="sm" onClick={addGoodDeed} className="w-full">
-                  + Add Deed
+                  {t('addDeed')}
                 </Button>
               </div>
             </Card>
@@ -989,7 +1010,7 @@ export default function RamadanMode() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <BookOpen className="w-5 h-5 text-primary" />
-                <span className="font-medium">Quran Reading</span>
+                <span className="font-medium">{t('ramadanNotifQuranTitle')}</span>
               </div>
               <span className="text-sm text-muted-foreground">Juz {juzCompleted}/30</span>
             </div>
@@ -999,7 +1020,7 @@ export default function RamadanMode() {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-3xl font-bold text-primary">{data.quranProgress}</p>
-                <p className="text-xs text-muted-foreground">pages read (of 604)</p>
+                <p className="text-xs text-muted-foreground">{t('pagesRead')}</p>
               </div>
               <div className="flex items-center gap-2">
                 <Button
@@ -1027,7 +1048,7 @@ export default function RamadanMode() {
             </div>
 
             <p className="text-xs text-muted-foreground text-center">
-              Daily goal: {data.dailyQuranGoal} pages ({Math.round(604 / 30)} pages/day to finish)
+              {t('dailyGoalLabel')} {data.dailyQuranGoal} {t('pagesLabel')} ({t('pagesPerDay')} {t('toFinish')})
             </p>
           </Card>
 
@@ -1035,7 +1056,7 @@ export default function RamadanMode() {
           <Card className="p-4 bg-gradient-to-br from-primary/10 to-primary/5 border-primary/20">
             <div className="flex items-center gap-2 mb-4">
               <Trophy className="w-5 h-5 text-primary" />
-              <span className="font-medium text-primary">Ramadan Progress</span>
+              <span className="font-medium text-primary">{t('ramadanProgress')}</span>
             </div>
             
             <div className="grid grid-cols-2 gap-4">
@@ -1043,25 +1064,25 @@ export default function RamadanMode() {
                 <div className="text-2xl font-bold text-green-500">
                   {Math.round((data.fastingDays.length / 30) * 100)}%
                 </div>
-                <p className="text-xs text-muted-foreground">Fasting</p>
+                <p className="text-xs text-muted-foreground">{t('fastingLabel')}</p>
               </div>
               <div className="text-center">
                 <div className="text-2xl font-bold text-purple-500">
                   {Math.round((data.tarawihPrayers.length / 30) * 100)}%
                 </div>
-                <p className="text-xs text-muted-foreground">Tarawih</p>
+                <p className="text-xs text-muted-foreground">{t('tarawihLabel')}</p>
               </div>
               <div className="text-center">
                 <div className="text-2xl font-bold text-blue-500">
                   {Math.round(quranPercentage)}%
                 </div>
-                <p className="text-xs text-muted-foreground">Quran</p>
+                <p className="text-xs text-muted-foreground">{t('quran')}</p>
               </div>
               <div className="text-center">
                 <div className="text-2xl font-bold text-yellow-500">
                   {data.goodDeeds}
                 </div>
-                <p className="text-xs text-muted-foreground">Good Deeds</p>
+                <p className="text-xs text-muted-foreground">{t('goodDeeds')}</p>
               </div>
             </div>
 
@@ -1077,7 +1098,7 @@ export default function RamadanMode() {
           <Card className="p-4 space-y-3">
             <div className="flex items-center gap-2">
               <Calendar className="w-5 h-5 text-primary" />
-              <span className="font-medium">Ramadan Calendar</span>
+              <span className="font-medium">{t('ramadanCalendar')}</span>
             </div>
 
             <div className="grid grid-cols-7 gap-1 text-center">
