@@ -2,10 +2,8 @@
  * gzip-loader.ts
  * Loads gzip-compressed JSON assets from the local bundle (see clean-dist-data.js).
  *
- * At build time hadith data is shipped as *.json.gz (~65-70% smaller in the APK);
- * at runtime we decompress it with DecompressionStream (Chromium 103+, i.e. all
- * modern Android WebViews). Older WebViews fall back to the caller's plain-fetch
- * path via isGzipSupported().
+ * At build time data is shipped as *.json.br (Brotli, ~33% smaller than gzip);
+ * at runtime a small WASM decoder inflates it, with gzip and plain fallbacks.
  *
  * Heavy loads (the hadith collections are 15MB+ of JSON) are parsed inside a
  * Web Worker so the renderer main thread is never blocked for long stretches —
@@ -15,10 +13,120 @@
  */
 
 import JsonParseWorker from "./json-parse-worker?worker";
+import { decodeBrotli } from "./brotli";
 
 /** True when the runtime WebView supports DecompressionStream. */
 export const isGzipSupported = (): boolean =>
   typeof DecompressionStream !== "undefined";
+
+/**
+ * Fetch a Brotli-compressed JSON file. Decompression happens here (WASM, fast)
+ * and parsing still happens in the shared worker, so the renderer thread is
+ * never blocked by a 15 MB JSON.parse.
+ */
+export async function loadBrotliJson<T>(url: string): Promise<T> {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
+  }
+  const compressed = new Uint8Array(await response.arrayBuffer());
+  const encoding = response.headers.get("content-encoding");
+  let plain: Uint8Array;
+  if (encoding && encoding !== "identity" && encoding !== "") {
+    // The server already decompressed the payload (Content-Encoding: br).
+    plain = compressed;
+  } else {
+    plain = await decodeBrotli(compressed);
+  }
+
+  const worker = getParseWorker();
+  if (worker) {
+    try {
+      return await new Promise<T>((resolve, reject) => {
+        const id = ++workerRequestSeq;
+        pendingRequests.set(id, { resolve: resolve as (v: unknown) => void, reject });
+        // Transfer the buffer — no structured-clone copy of a large payload.
+        worker.postMessage({ id, url, bytes: plain.buffer }, [plain.buffer]);
+      });
+    } catch (error) {
+      console.warn(`Brotli worker parse failed for ${url}, falling back inline:`, error);
+    }
+  }
+  return JSON.parse(new TextDecoder().decode(plain)) as T;
+}
+
+/**
+ * Load a data asset that ships pre-compressed in the APK. Brotli is tried
+ * first (smallest), then gzip, then plain JSON (web/legacy builds).
+ */
+export async function loadPackagedJson<T>(url: string): Promise<T> {
+  try {
+    return await loadBrotliJson<T>(`${url}.br`);
+  } catch (brotliError) {
+    try {
+      return await loadGzippedJson<T>(`${url}.gz`);
+    } catch {
+      const response = await fetch(url);
+      if (!response.ok) throw brotliError;
+      return (await response.json()) as T;
+    }
+  }
+}
+
+/** Read a response body with streaming progress toward its content-length. */
+async function readBinaryWithProgress(
+  response: Response,
+  onProgress?: (pct: number) => void
+): Promise<ArrayBuffer> {
+  const total = Number(response.headers.get("content-length")) || 0;
+  if (!response.body || !total) return response.arrayBuffer();
+  const reader = response.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let received = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    received += value.length;
+    onProgress?.(Math.min(99, Math.round((received / total) * 100)));
+  }
+  onProgress?.(100);
+  const out = new Uint8Array(received);
+  let offset = 0;
+  for (const chunk of chunks) {
+    out.set(chunk, offset);
+    offset += chunk.length;
+  }
+  return out.buffer;
+}
+
+/**
+ * Load a binary data asset that ships Brotli-compressed in the APK, falling
+ * back to the plain file on web/legacy builds.
+ */
+export async function loadPackagedBinary(
+  url: string,
+  onProgress?: (pct: number) => void
+): Promise<ArrayBuffer> {
+  const compressedResponse = await fetch(`${url}.br`);
+  if (compressedResponse.ok) {
+    const compressed = await readBinaryWithProgress(compressedResponse, onProgress);
+    const encoding = compressedResponse.headers.get("content-encoding");
+    if (encoding && encoding !== "identity" && encoding !== "") return compressed;
+    try {
+      const plain = await decodeBrotli(new Uint8Array(compressed));
+      return plain.buffer;
+    } catch {
+      // Server may have served an already-decoded or non-Brotli body.
+      return compressed;
+    }
+  }
+  const plainResponse = await fetch(url);
+  if (!plainResponse.ok) {
+    throw new Error(`Failed to fetch ${url}: ${plainResponse.status}`);
+  }
+  return readBinaryWithProgress(plainResponse, onProgress);
+}
 
 interface PendingRequest {
   resolve: (value: unknown) => void;

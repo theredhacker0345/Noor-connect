@@ -142,12 +142,15 @@ task stripCompressedAssets {
         def deleted = 0
         assetsPublicDir.eachFileRecurse { f ->
             if (f.isFile() && (f.name.endsWith('.gz') || f.name.endsWith('.br'))) {
-                // Keep the gzip archives we intentionally ship for offline hadith
-                // loading (dist/data/hadith-collections/**/*.json.gz), but delete
-                // their plain .json twins — AAPT2 treats foo.json + foo.json.gz
-                // as duplicate resources.
-                if (f.name.endsWith('.json.gz') && f.path.contains('hadith-collections')) {
-                    def twin = new File(f.path.replaceAll(/\.gz$/, ''))
+                // Keep the compressed data files we intentionally ship for offline
+                // loading, but delete their plain twins — AAPT2 treats foo.json and
+                // foo.json.br as duplicate resources.
+                def isDataBr = f.name.endsWith('.json.br') &&
+                    (f.path.contains('hadith-collections') || f.path.contains('seerah') || f.path.contains('qisas'))
+                def isIndexBr = f.name.endsWith('.bin.br') && f.path.contains('hadith-index')
+                def isManifestGz = f.name.endsWith('.json.gz') && f.name.contains('hadith-index')
+                if (isDataBr || isIndexBr || isManifestGz) {
+                    def twin = new File(f.path.replaceAll(/\.(br|gz)$/, ''))
                     if (twin.exists() && twin.delete()) {
                         deleted++
                     }

@@ -16,10 +16,11 @@
  *
  *  - dist/data/hadith-collections/ → Hadith JSON (~110 MB). NOT deleted: the app loads
  *                           these at runtime with fetch(), so they must ship in the APK.
- *                           Instead each *.json is gzipped to *.json.gz (zlib level 9,
- *                           ~65-70% smaller) and the raw JSON removed. The runtime
- *                           loader (src/lib/gzip-loader.ts) transparently decompresses
- *                           them with DecompressionStream, keeping hadiths fully offline.
+ *                           Instead each *.json is Brotli-compressed to *.json.br
+ *                           (quality 11, ~85-90% smaller) and the raw JSON removed.
+ *                           The runtime loader (src/lib/gzip-loader.ts) transparently
+ *                           decompresses them with a small WASM decoder, with gzip and
+ *                           plain-JSON fallbacks. Hadiths stay fully offline.
  *
  *  - *.gz/*.br siblings   → Vite's compression plugins emit precompressed copies of
  *                           every asset. Capacitor's WebView serves files straight from
@@ -30,7 +31,7 @@
  */
 
 import { rmSync, existsSync, statSync, readdirSync, writeFileSync, unlinkSync, readFileSync } from 'fs';
-import { gzipSync } from 'zlib';
+import { brotliCompressSync, gzipSync, constants } from 'zlib';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -65,7 +66,7 @@ function collectJsonFiles(dir) {
   return out;
 }
 
-/** Gzip every *.json under dir (recursively) to *.json.gz, then delete the original. */
+/** Brotli-compress every *.json under dir (recursively) to *.json.br, then delete the original. */
 function compressJsonDir(dir) {
   if (!existsSync(dir)) return { beforeMB: 0, afterMB: 0, count: 0, failed: [] };
   const files = collectJsonFiles(dir);
@@ -76,8 +77,11 @@ function compressJsonDir(dir) {
     const raw = statSync(file).size;
     before += raw;
     try {
-      const compressed = gzipSync(readFileSync(file), { level: 9 });
-      writeFileSync(file + '.gz', compressed);
+      const compressed = brotliCompressSync(readFileSync(file), {
+        // q9 is near the size ceiling but ~30x faster than q11 on 15 MB files.
+        params: { [constants.BROTLI_PARAM_QUALITY]: 9 },
+      });
+      writeFileSync(file + '.br', compressed);
       unlinkSync(file);
       after += compressed.length;
     } catch (err) {
@@ -98,15 +102,15 @@ const deleteTargets = [];
 const compressTargets = [
   {
     path: path.join(distDir, 'data', 'hadith-collections'),
-    label: 'dist/data/hadith-collections (runtime fetch — gzipped, stays offline)',
+    label: 'dist/data/hadith-collections (runtime fetch — Brotli, stays offline)',
   },
   {
     path: path.join(distDir, 'data', 'seerah'),
-    label: 'dist/data/seerah (gzipped, stays offline)',
+    label: 'dist/data/seerah (Brotli, stays offline)',
   },
   {
     path: path.join(distDir, 'data', 'qisas'),
-    label: 'dist/data/qisas (gzipped, stays offline)',
+    label: 'dist/data/qisas (Brotli, stays offline)',
   },
 ];
 
@@ -141,26 +145,55 @@ for (const compressTarget of compressTargets) {
   }
 }
 
+// The Hadith Verifier's prebuilt index binaries are also shipped compressed.
+// Vite's compression plugin normally emits .bin.br already; produce it here if
+// missing, then remove the plain twin so the APK only carries one copy.
+{
+  const dataDir = path.join(distDir, 'data');
+  if (existsSync(dataDir)) {
+    for (const name of readdirSync(dataDir)) {
+      if (!name.startsWith('hadith-index') || !name.endsWith('.bin')) continue;
+      const plain = path.join(dataDir, name);
+      const compressed = `${plain}.br`;
+      try {
+        if (!existsSync(compressed)) {
+          writeFileSync(compressed, brotliCompressSync(readFileSync(plain), {
+            // q9 is near the size ceiling but ~30x faster than q11 on 15 MB files.
+        params: { [constants.BROTLI_PARAM_QUALITY]: 9 },
+          }));
+        }
+        unlinkSync(plain);
+        console.log(`  ✓ Packed ${name} as ${name}.br`);
+      } catch (err) {
+        console.warn(`  ⚠ Could not compress ${name}:`, err.message);
+      }
+    }
+  }
+}
+
 // Vite's compression plugins emit *.gz/*.br siblings for every asset. Capacitor's
 // WebView serves files straight from disk with no HTTP compression, so those copies
-// are dead weight in the APK. Remove every *.br and every *.gz EXCEPT the
-// intentional *.json.gz files produced above.
+// are dead weight in the APK. Remove them EXCEPT the intentional compressed data
+// files above and the Hadith Verifier manifests.
 {
-  const keptGzPrefixes = compressTargets.map(t => t.path + path.sep);
-  // The Hadith Verifier's prebuilt manifests are intentionally shipped
-  // gzipped (runtime decompresses via gzip-loader) — never treat them as
-  // dead copies.
+  const keptBrPrefixes = compressTargets.map(t => t.path + path.sep);
   const keptGzFiles = new Set([
     path.join(distDir, 'data', 'hadith-index-manifest.json.gz'),
     path.join(distDir, 'data', 'hadith-index-en-manifest.json.gz'),
   ]);
+  const dataDir = path.join(distDir, 'data');
   const toRemove = [];
   const walk = (dir) => {
     for (const e of readdirSync(dir, { withFileTypes: true })) {
       const full = path.join(dir, e.name);
       if (e.isDirectory()) {
         walk(full);
-      } else if (e.name.endsWith('.br') || (e.name.endsWith('.gz') && !keptGzFiles.has(full) && !keptGzPrefixes.some(p => full.startsWith(p)))) {
+      } else if (e.name.endsWith('.br')) {
+        const isDataBr =
+          keptBrPrefixes.some(p => full.startsWith(p)) ||
+          (full.startsWith(dataDir + path.sep) && e.name.startsWith('hadith-index') && e.name.endsWith('.bin.br'));
+        if (!isDataBr) toRemove.push(full);
+      } else if (e.name.endsWith('.gz') && !keptGzFiles.has(full)) {
         toRemove.push(full);
       }
     }

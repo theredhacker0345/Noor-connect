@@ -13,7 +13,7 @@
  */
 
 import { SIGNATURE_LENGTH, normalizeArabic, normalizeEnglish, shingles, minhashSignature, signatureSimilarity } from "../../scripts/hadith-verify-core.mjs";
-import { loadGzippedJson } from "./gzip-loader";
+import { loadGzippedJson, loadPackagedBinary } from "./gzip-loader";
 
 export interface HadithVerifyMatch {
   collection: string;
@@ -69,27 +69,7 @@ export function loadEnglishIndex(onProgress?: (pct: number) => void): Promise<vo
 
   enIndexPromise = (async () => {
     const [binBuf, manifest] = await Promise.all([
-      (async () => {
-        const resp = await fetch("/data/hadith-index-en.bin");
-        if (!resp.ok) throw new Error(`en index fetch failed: ${resp.status}`);
-        const total = Number(resp.headers.get("content-length")) || 0;
-        if (!resp.body || !total) return await resp.arrayBuffer();
-        const reader = resp.body.getReader();
-        const chunks: Uint8Array[] = [];
-        let received = 0;
-        for (;;) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          chunks.push(value);
-          received += value.length;
-          onProgress?.(Math.min(99, Math.round((received / total) * 100)));
-        }
-        onProgress?.(100);
-        const buf = new Uint8Array(received);
-        let off = 0;
-        for (const c of chunks) { buf.set(c, off); off += c.length; }
-        return buf.buffer;
-      })(),
+      loadPackagedBinary("/data/hadith-index-en.bin", onProgress),
       loadGzippedJson<ManifestEntry[]>("/data/hadith-index-en-manifest.json.gz"),
     ]);
     const bin = new Uint32Array(binBuf);
@@ -111,27 +91,7 @@ export function loadVerifierIndex(onProgress?: (pct: number) => void): Promise<v
 
   indexPromise = (async () => {
     const [binBuf, manifest] = await Promise.all([
-      (async () => {
-        const resp = await fetch("/data/hadith-index.bin");
-        if (!resp.ok) throw new Error(`index fetch failed: ${resp.status}`);
-        const total = Number(resp.headers.get("content-length")) || 0;
-        if (!resp.body || !total) return await resp.arrayBuffer();
-        const reader = resp.body.getReader();
-        const chunks: Uint8Array[] = [];
-        let received = 0;
-        for (;;) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          chunks.push(value);
-          received += value.length;
-          onProgress?.(Math.min(99, Math.round((received / total) * 100)));
-        }
-        onProgress?.(100);
-        const buf = new Uint8Array(received);
-        let off = 0;
-        for (const c of chunks) { buf.set(c, off); off += c.length; }
-        return buf.buffer;
-      })(),
+      loadPackagedBinary("/data/hadith-index.bin", onProgress),
       loadGzippedJson<ManifestEntry[]>("/data/hadith-index-manifest.json.gz"),
     ]);
     const bin = new Uint32Array(binBuf);

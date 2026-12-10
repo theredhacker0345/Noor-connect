@@ -8,7 +8,7 @@ import type {
   SeerahMetadata,
 } from "./types";
 
-import { isGzipSupported, loadGzippedJson } from "../../lib/gzip-loader";
+import { loadPackagedJson } from "../../lib/gzip-loader";
 import i18n from "@/lib/i18n-new";
 
 async function localizedTitles(): Promise<Map<string, any>> {
@@ -29,17 +29,8 @@ const PUBLIC_BASE = (import.meta.env.BASE_URL ?? "/").replace(/\/$/, "");
 const SEERAH_DATA_URL = `${PUBLIC_BASE}/data/seerah/sirah.json`;
 
 async function fetchSeerahJson<T>(url: string): Promise<T | null> {
-  if (isGzipSupported()) {
-    try {
-      return await loadGzippedJson<T>(url + ".gz");
-    } catch {
-      // Fall through to plain JSON
-    }
-  }
   try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    return (await res.json()) as T;
+    return await loadPackagedJson<T>(url);
   } catch (err) {
     console.warn(`Failed to fetch ${url}:`, err);
     return null;

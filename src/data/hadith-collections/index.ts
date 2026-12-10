@@ -56,27 +56,17 @@ export interface HadithChapter {
 const PUBLIC_BASE = (import.meta.env.BASE_URL ?? "/").replace(/\/$/, "");
 const HADITH_DATA_BASE = `${PUBLIC_BASE}/data/hadith-collections`;
 
-import { loadGzippedJson, isGzipSupported } from "@/lib/gzip-loader";
+import { loadPackagedJson } from "@/lib/gzip-loader";
 
 /**
- * Fetch JSON with transparent gzip support.
- * In the APK the data ships as *.json.gz (see clean-dist-data.js) and is
- * decompressed at runtime; on the web the plain *.json files exist, so we
- * fall back to them automatically. Old WebViews skip gzip entirely.
+ * Fetch JSON with transparent Brotli/gzip support.
+ * In the APK the data ships as *.json.br (see clean-dist-data.js) and is
+ * decompressed at runtime; the loader falls back to *.json.gz and then plain
+ * JSON on web/legacy builds.
  */
 async function fetchPublicJson<T>(url: string): Promise<T | null> {
-  if (isGzipSupported()) {
-    try {
-      return await loadGzippedJson<T>(`${url}.gz`);
-    } catch (err) {
-      // No .gz variant (web deployment, legacy build) — fall through to plain JSON.
-      console.warn(`Gzip variant missing for ${url}:`, err);
-    }
-  }
   try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    return (await res.json()) as T;
+    return await loadPackagedJson<T>(url);
   } catch (err) {
     console.warn(`Failed to fetch ${url}:`, err);
     return null;
