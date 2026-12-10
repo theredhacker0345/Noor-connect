@@ -39,6 +39,7 @@ export const CHANGELOG_DATA: VersionChangelog[] = [
       { type: 'feature', description: 'Devices that cannot complete the check (no Google Play services) now get a clear explanation and a rate-limited experience with a link to install the latest Noor Connect from F-Droid — no silent failure.' },
       { type: 'improvement', description: 'Nasheed seeking is instant: the edge now honours HTTP Range requests and caches audio immutably instead of re-downloading whole files.' },
       { type: 'improvement', description: 'Offline hadith and book data now ships Brotli-compressed (~33% smaller than gzip) with a tiny WASM decoder; no data, quality or offline features were removed.' },
+      { type: 'feature', description: 'Ramadan Mode: a one-time "Set up my Ramadan plan" button appears a day before Ramadan to fix the Khatm goal and reminders, then hides until next year. The last ten nights now get a dedicated Laylat al-Qadr panel.' },
       { type: 'improvement', description: 'Major translation pass: Hadith reading, Qibla, Quran progress, prayer statistics, Qaza, Zakat, Ramadan, radio, nasheeds, remedies and more now follow the app language in all 9 locales. Chinese religious terms were corrected, and the RTL clock was fixed.' },
     ],
   },

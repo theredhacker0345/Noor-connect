@@ -1651,5 +1651,12 @@
   "quranGoal": "Set a Quran goal",
   "checkCalendar": "Check calendar for Ramadan dates",
   "islamicApi": "Islamic API",
-  "aladhanApi": "Aladhan API"
+  "aladhanApi": "Aladhan API",
+  "setupRamadanPlan": "Set up my Ramadan plan",
+  "planSetupDone": "Your Ramadan plan is ready",
+  "planSetupDesc": "Daily Quran goal and reminders are set.",
+  "lastTenNights": "The Last Ten Nights",
+  "seekLaylatAlQadr": "Seek Laylat al-Qadr in the odd nights.",
+  "nightOfTen": "Night {n} of 10",
+  "calendarUnavailable": "Calendar data unavailable"
 }

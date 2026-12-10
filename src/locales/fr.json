@@ -1651,5 +1651,12 @@
   "quranGoal": "Définir un objectif de lecture du Coran",
   "checkCalendar": "Consultez le calendrier pour les dates du Ramadan",
   "islamicApi": "API islamique",
-  "aladhanApi": "API Aladhan"
+  "aladhanApi": "API Aladhan",
+  "setupRamadanPlan": "Préparer mon plan de Ramadan",
+  "planSetupDone": "Votre plan de Ramadan est prêt",
+  "planSetupDesc": "Objectif quotidien et rappels définis.",
+  "lastTenNights": "Les dix dernières nuits",
+  "seekLaylatAlQadr": "Cherchez Laylat al-Qadr les nuits impaires.",
+  "nightOfTen": "Nuit {n} sur 10",
+  "calendarUnavailable": "Données du calendrier indisponibles"
 }

@@ -4002,5 +4002,82 @@
     "ko": "AH",
     "tr": "H.",
     "zh": "伊历"
+  },
+  "setupRamadanPlan": {
+    "en": "Set up my Ramadan plan",
+    "ar": "جهّز خطة رمضاني",
+    "ur": "اپنا رمضان پلان تیار کریں",
+    "bn": "আমার রমজান পরিকল্পনা তৈরি করুন",
+    "ru": "Подготовить план Рамадана",
+    "fr": "Préparer mon plan de Ramadan",
+    "ko": "라마단 계획 세우기",
+    "tr": "Ramazan planımı hazırla",
+    "zh": "设置我的斋月计划"
+  },
+  "planSetupDone": {
+    "en": "Your Ramadan plan is ready",
+    "ar": "خطة رمضانك جاهزة",
+    "ur": "آپ کا رمضان پلان تیار ہے",
+    "bn": "আপনার রমজান পরিকল্পনা প্রস্তুত",
+    "ru": "Ваш план Рамадана готов",
+    "fr": "Votre plan de Ramadan est prêt",
+    "ko": "라마단 계획이 준비되었습니다",
+    "tr": "Ramazan planınız hazır",
+    "zh": "斋月计划已就绪"
+  },
+  "planSetupDesc": {
+    "en": "Daily Quran goal and reminders are set.",
+    "ar": "تم تحديد هدف القرآن اليومي والتذكيرات۔",
+    "ur": "روزانہ قرآن کا ہدف اور یاد دہانیاں مقرر ہو گئیں۔",
+    "bn": "দৈনিক কুরআন লক্ষ্য ও অনুস্মারক নির্ধারণ করা হয়েছে।",
+    "ru": "Установлены дневная цель чтения и напоминания.",
+    "fr": "Objectif quotidien et rappels définis.",
+    "ko": "일일 꾸란 목표와 알림이 설정되었습니다.",
+    "tr": "Günlük Kur'an hedefi ve hatırlatmalar ayarlandı.",
+    "zh": "每日古兰经目标和提醒已设置。"
+  },
+  "lastTenNights": {
+    "en": "The Last Ten Nights",
+    "ar": "الليالي العشر الأخيرة",
+    "ur": "آخر دس راتیں",
+    "bn": "শেষ দশ রাত",
+    "ru": "Последние десять ночей",
+    "fr": "Les dix dernières nuits",
+    "ko": "마지막 열 밤",
+    "tr": "Son On Gece",
+    "zh": "最后十夜"
+  },
+  "seekLaylatAlQadr": {
+    "en": "Seek Laylat al-Qadr in the odd nights.",
+    "ar": "التمسوا ليلة القدر في الليالي الوترية۔",
+    "ur": "طاق راتوں میں لیلة القدر تلاش کریں۔",
+    "bn": "বিজোড় রাতে লাইলাতুল কদর খুঁজুন।",
+    "ru": "Ищите Лайлату-ль-Кадр в нечётные ночи.",
+    "fr": "Cherchez Laylat al-Qadr les nuits impaires.",
+    "ko": "홀수 밤에 라일라툴 카드르를 찾으세요.",
+    "tr": "Tek gecelerde Kadir Gecesi'ni arayın.",
+    "zh": "在单数夜寻找盖德尔夜。"
+  },
+  "nightOfTen": {
+    "en": "Night {n} of 10",
+    "ar": "الليلة {n} من 10",
+    "ur": "رات {n} / 10",
+    "bn": "{n} / 10 রাত",
+    "ru": "Ночь {n} из 10",
+    "fr": "Nuit {n} sur 10",
+    "ko": "{n}/10 밤",
+    "tr": "{n}/10 gece",
+    "zh": "第 {n} / 10 夜"
+  },
+  "calendarUnavailable": {
+    "en": "Calendar data unavailable",
+    "ar": "بيانات التقويم غير متاحة",
+    "ur": "کیلنڈر کا ڈیٹا دستیاب نہیں",
+    "bn": "ক্যালেন্ডার ডেটা উপলব্ধ নেই",
+    "ru": "Данные календаря недоступны",
+    "fr": "Données du calendrier indisponibles",
+    "ko": "달력 데이터를 사용할 수 없습니다",
+    "tr": "Takvim verileri kullanılamıyor",
+    "zh": "日历数据不可用"
   }
 }

@@ -1651,5 +1651,12 @@
   "quranGoal": "حدد هدفاً لقراءة القرآن",
   "checkCalendar": "راجع التقويم لمعرفة مواعيد رمضان",
   "islamicApi": "واجهة البرمجة الإسلامية",
-  "aladhanApi": "واجهة Aladhan"
+  "aladhanApi": "واجهة Aladhan",
+  "setupRamadanPlan": "جهّز خطة رمضاني",
+  "planSetupDone": "خطة رمضانك جاهزة",
+  "planSetupDesc": "تم تحديد هدف القرآن اليومي والتذكيرات۔",
+  "lastTenNights": "الليالي العشر الأخيرة",
+  "seekLaylatAlQadr": "التمسوا ليلة القدر في الليالي الوترية۔",
+  "nightOfTen": "الليلة {n} من 10",
+  "calendarUnavailable": "بيانات التقويم غير متاحة"
 }

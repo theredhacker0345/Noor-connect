@@ -1651,5 +1651,12 @@
   "quranGoal": "设定古兰经阅读目标",
   "checkCalendar": "请查看日历以获取斋月日期",
   "islamicApi": "伊斯兰 API",
-  "aladhanApi": "Aladhan API"
+  "aladhanApi": "Aladhan API",
+  "setupRamadanPlan": "设置我的斋月计划",
+  "planSetupDone": "斋月计划已就绪",
+  "planSetupDesc": "每日古兰经目标和提醒已设置。",
+  "lastTenNights": "最后十夜",
+  "seekLaylatAlQadr": "在单数夜寻找盖德尔夜。",
+  "nightOfTen": "第 {n} / 10 夜",
+  "calendarUnavailable": "日历数据不可用"
 }

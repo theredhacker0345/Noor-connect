@@ -1651,5 +1651,12 @@
   "quranGoal": "قرآن کا ہدف مقرر کریں",
   "checkCalendar": "رمضان کی تاریخوں کے لیے کیلنڈر دیکھیں",
   "islamicApi": "اسلامی API",
-  "aladhanApi": "الادھن API"
+  "aladhanApi": "الادھن API",
+  "setupRamadanPlan": "اپنا رمضان پلان تیار کریں",
+  "planSetupDone": "آپ کا رمضان پلان تیار ہے",
+  "planSetupDesc": "روزانہ قرآن کا ہدف اور یاد دہانیاں مقرر ہو گئیں۔",
+  "lastTenNights": "آخر دس راتیں",
+  "seekLaylatAlQadr": "طاق راتوں میں لیلة القدر تلاش کریں۔",
+  "nightOfTen": "رات {n} / 10",
+  "calendarUnavailable": "کیلنڈر کا ڈیٹا دستیاب نہیں"
 }

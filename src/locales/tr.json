@@ -1651,5 +1651,12 @@
   "quranGoal": "Kur'an hedefi belirle",
   "checkCalendar": "Ramazan tarihleri için takvime bakın",
   "islamicApi": "İslami API",
-  "aladhanApi": "Aladhan API"
+  "aladhanApi": "Aladhan API",
+  "setupRamadanPlan": "Ramazan planımı hazırla",
+  "planSetupDone": "Ramazan planınız hazır",
+  "planSetupDesc": "Günlük Kur'an hedefi ve hatırlatmalar ayarlandı.",
+  "lastTenNights": "Son On Gece",
+  "seekLaylatAlQadr": "Tek gecelerde Kadir Gecesi'ni arayın.",
+  "nightOfTen": "{n}/10 gece",
+  "calendarUnavailable": "Takvim verileri kullanılamıyor"
 }

@@ -1651,5 +1651,12 @@
   "quranGoal": "Установите цель чтения Корана",
   "checkCalendar": "Проверьте календарь для дат Рамадана",
   "islamicApi": "Исламский API",
-  "aladhanApi": "API Алафхан"
+  "aladhanApi": "API Алафхан",
+  "setupRamadanPlan": "Подготовить план Рамадана",
+  "planSetupDone": "Ваш план Рамадана готов",
+  "planSetupDesc": "Установлены дневная цель чтения и напоминания.",
+  "lastTenNights": "Последние десять ночей",
+  "seekLaylatAlQadr": "Ищите Лайлату-ль-Кадр в нечётные ночи.",
+  "nightOfTen": "Ночь {n} из 10",
+  "calendarUnavailable": "Данные календаря недоступны"
 }

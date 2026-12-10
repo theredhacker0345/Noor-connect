@@ -29,6 +29,8 @@ interface RamadanData {
   goodDeeds: number; // Daily good deeds counter
   eidCountdown: number; // Days until Eid
   waterRemindersEnabled: boolean; // Water reminders after Iftar
+  /** Hijri year this one-time plan was set up for; shows the button again next year. */
+  planYear?: number;
 }
 
 interface NextEventCountdownProps {
@@ -148,7 +150,8 @@ export default function RamadanMode() {
     charityAmount: 0,
     goodDeeds: 0,
     eidCountdown: 30,
-    waterRemindersEnabled: true
+    waterRemindersEnabled: true,
+    planYear: 0
   });
   const [currentDay, setCurrentDay] = useState(1);
   const [todayFasted, setTodayFasted] = useState(false);
@@ -431,6 +434,21 @@ export default function RamadanMode() {
     localStorage.setItem(RAMADAN_STORAGE, JSON.stringify(newData));
   };
 
+  const planReady = localHijriYear > 0 && data.planYear === localHijriYear;
+
+  /** One tap one day before Ramadan: fix the Khatm goal and enable reminders.
+   *  The button hides until the same Hijri date in the following year. */
+  const setupRamadanPlan = () => {
+    const goal = Math.ceil(604 / 30);
+    saveData({
+      ...data,
+      dailyQuranGoal: goal,
+      waterRemindersEnabled: true,
+      planYear: localHijriYear,
+    });
+    toast({ title: t('planSetupDone'), description: t('planSetupDesc') });
+  };
+
   const toggleTodayFast = () => {
     const today = new Date().toDateString();
     let newFastingDays = [...data.fastingDays];
@@ -594,6 +612,11 @@ export default function RamadanMode() {
                           <Heart className="w-3.5 h-3.5 text-green-500 shrink-0" />
                           <span>{t('fitranaHint')}</span>
                         </div>
+                        {daysUntilRamadan === 1 && !planReady && (
+                          <Button onClick={setupRamadanPlan} className="w-full mt-3 rounded-xl">
+                            {t('setupRamadanPlan')}
+                          </Button>
+                        )}
                       </div>
                     </>
                   ) : (
@@ -622,11 +645,27 @@ export default function RamadanMode() {
                   )}
                   {islamicError && (
                     <p className="text-xs text-red-500">
-                      Calendar data unavailable
+                      {t('calendarUnavailable')}
                     </p>
                   )}
                 </div>
               </Card>
+
+              {/* Last Ten Nights — Laylat al-Qadr focus */}
+              {isRamadan && ramadanDay >= 21 && (
+                <Card className="p-4 bg-gradient-to-br from-violet-500/20 to-primary/5 border-violet-500/30">
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-2">
+                      <Sparkles className="w-5 h-5 text-violet-500" />
+                      <p className="font-semibold text-violet-700 dark:text-violet-300">{t('lastTenNights')}</p>
+                    </div>
+                    <p className="text-2xl font-bold text-violet-700 dark:text-violet-300">
+                      {t('nightOfTen').replace('{n}', String(ramadanDay - 20))}
+                    </p>
+                    <p className="text-sm text-muted-foreground">{t('seekLaylatAlQadr')}</p>
+                  </div>
+                </Card>
+              )}
 
               {/* Eid Countdown */}
               {isRamadan && (

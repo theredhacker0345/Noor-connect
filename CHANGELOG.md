@@ -35,6 +35,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **GitLab CI** builds the PWA, `fossRelease` APK and Linux `.deb` in the cloud on every main-branch push and tag, with optional release-keystore secrets.
 - Offline data ships **Brotli-compressed** with a small lazy WASM decoder (gzip/plain fallbacks) — roughly 15 MB smaller APK with no data removed.
 
+### Added
+- Ramadan Mode: a one-time "Set up my Ramadan plan" button appears one day before Ramadan, fixes the Khatm goal and reminders, then hides until the next Hijri year. The last ten nights get a dedicated Laylat al-Qadr panel.
+
 ### Changed
 - Ramadan Mode, Hadith reading, Qibla, Quran progress, prayer statistics, Qaza, Zakat, radio, nasheeds, remedies and more now follow the selected app language across all 9 locales.
 - The Mosque live stream and radio now honour HTTP `Range` requests, so seeking is instant and audio is cached immutably.

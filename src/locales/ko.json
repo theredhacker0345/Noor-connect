@@ -1651,5 +1651,12 @@
   "quranGoal": "꾸란 목표 설정",
   "checkCalendar": "라마단 날짜는 달력에서 확인하세요",
   "islamicApi": "이슬람 API",
-  "aladhanApi": "알라단 API"
+  "aladhanApi": "알라단 API",
+  "setupRamadanPlan": "라마단 계획 세우기",
+  "planSetupDone": "라마단 계획이 준비되었습니다",
+  "planSetupDesc": "일일 꾸란 목표와 알림이 설정되었습니다.",
+  "lastTenNights": "마지막 열 밤",
+  "seekLaylatAlQadr": "홀수 밤에 라일라툴 카드르를 찾으세요.",
+  "nightOfTen": "{n}/10 밤",
+  "calendarUnavailable": "달력 데이터를 사용할 수 없습니다"
 }
