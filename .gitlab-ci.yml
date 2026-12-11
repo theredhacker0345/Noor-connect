@@ -178,16 +178,15 @@ build:linux:
     - npm run build
     - node scripts/clean-dist-data.js
     - 'cd src-tauri'
-    - 'npx --yes @tauri-apps/cli@2 build --bundles deb,appimage,tar.gz'
+    - 'npx --yes @tauri-apps/cli@2 build --bundles deb,appimage'
     - 'cd ..'
-    - 'find src-tauri/target/release/bundle -type f \( -name "*.deb" -o -name "*.AppImage" -o -name "*.tar.gz" \) -print'
+    - 'find src-tauri/target/release/bundle -type f \( -name "*.deb" -o -name "*.AppImage" \) -print'
   artifacts:
     name: "noor-connect-linux-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"
     expose_as: "linux-packages"
     paths:
       - src-tauri/target/release/bundle/deb/
       - src-tauri/target/release/bundle/appimage/
-      - src-tauri/target/release/bundle/tar.gz/
     expire_in: 14 days
   rules:
     - if: '$CI_PIPELINE_SOURCE == "push"'
