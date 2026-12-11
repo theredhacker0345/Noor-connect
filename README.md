@@ -34,37 +34,6 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **Ramadan Mode** now has a one-time "Set up my Ramadan plan" button that appears only the day before Ramadan, plus a dedicated Laylat al-Qadr panel for the last ten nights and a Hijri date that always resolves offline.
 - **Offline data is Brotli-compressed** (~15 MB smaller APK) with a tiny WASM decoder — no quality or offline features were removed.
 - **GitLab CI** builds the PWA, F-Droid APK and Linux .deb in the cloud on every main-branch push and tag.
-- **Builds from source, not a laptop**: see the CI artifact table below.
-
-## 🏗️ CI Build Artifacts
-
-Every push to `main` and every tag runs `.gitlab-ci.yml`. Download artifacts from the pipeline page or the `expose_as` links:
-
-| Job | Artifact | Contents |
-|-----|----------|----------|
-| `verify` | — | lint, typecheck and unit tests (gate before builds) |
-| `build:web` | `web-dist` | `dist/` — PWA and static site |
-| `build:apk` | `apk` | F-Droid `fossRelease` APK, signed with a throwaway key unless CI keystore secrets are set |
-| `build:linux` | `linux-packages` | Linux `.deb`, `.AppImage` and `.tar.gz` built with Tauri v2 |
-| `release` | — | On a tag push only: publishes the GitLab release with links to the three artifact bundles |
-
-For a genuinely signed APK, set the masked CI variables `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`. Pushing a `v*` tag triggers all build jobs plus the release job.
-
-## 🛠️ Maintenance Notes (this tree)
-
-A quality pass on top of v2.7.0 fixed the following, with a review → fix → review → commit cycle per item:
-
-- **Android data loss on upgrade** — the WebView data directory is no longer versioned, so localStorage (settings, progress, bookmarks, backups) survives app updates.
-- **Selected adhan never played** — removed a double `public/` prefix that made every non-default adhan fall back to the bundled Makkah recording.
-- **Exact-alarm permission** — now checked before requesting exact alarms; inexact alarms are upgraded when permission is granted (settings result or system broadcast).
-- **Tauri desktop IPC** — adhan command input is validated (extension allowlist, strict timestamp, sanitized unit text, bounded payloads); a real CSP replaces the disabled one.
-- **Service worker** — messages are accepted only from same-origin clients and notification clicks can only open same-origin URLs.
-- **Privacy defaults** — OS cloud backup off on Android, unused background-location permission removed, receivers unexported, cleartext traffic disabled.
-- **Security hygiene** — the client-side Islamic API key and its endpoints were removed (offline fallbacks are the single source); `jspdf` upgraded to v3.
-- **Build & tests** — all TypeScript errors fixed, dead code removed, broken npm scripts removed, real CI typechecking, 13 Vitest unit tests, CodeQL now scans Rust, and production bundles drop console noise.
-- **Languages** — Simplified Chinese added, bringing the UI to 9 fully synced locales.
-
-Run `npm ci && npm test -- --run && npm run build` to verify locally.
 
 ## 🗂️ Feature Index
 
@@ -99,7 +68,6 @@ Run `npm ci && npm test -- --run && npm run build` to verify locally.
 | 📖 Qisas | Complete stories of all 25 prophets, from Adam to Muhammad ﷺ | [Qisas Al-Anbiya (Stories of the Prophets)](#qisas-al-anbiya-stories-of-the-prophets) |
 | 📚 Hadith | 77,028 hadith across 21 collections with bookmarks | [Hadith Encyclopedia](#hadith-encyclopedia) |
 
-Hadith text, translations and gradings are sourced from [Tohed](https://en.tohed.com); grading attributions (e.g. al-Albani, Shu'ayb al-Arna'ut) are preserved with each report.
 | 💰 Zakat | Gold & silver nisab with live prices and offline fallbacks | [Zakat Calculator](#zakat-calculator) |
 | 🧮 Fitrana | Per-family-member Zakat al-Fitr with multi-currency support | [Fitrana Calculator](#fitrana-calculator) |
 | ☑️ Eid Checklist | Preparation checklists for Eid al-Fitr and Eid al-Adha | [Eid Checklist](#eid-checklist) |
@@ -107,6 +75,8 @@ Hadith text, translations and gradings are sourced from [Tohed](https://en.tohed
 | 🔐 Backup & Data Safety | Auto-backup every 20 minutes, one-tap restore, update safety | [Backup, Restore and Data Safety](#backup-restore-and-data-safety) |
 | 🌍 Languages | 9 languages with full RTL, locale-aware formatting | [Languages and Accessibility](#languages-and-accessibility) |
 | ⚙️ Settings | 12 modular settings sections, gender profiles, haptics | [Settings and Personalization](#settings-and-personalization) |
+
+Hadith text, translations and gradings are sourced from [Tohed](https://en.tohed.com); grading attributions (e.g. al-Albani, Shu'ayb al-Arna'ut) are preserved with each report.
 
 ---
 
