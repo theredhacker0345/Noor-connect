@@ -45,9 +45,10 @@ Every push to `main` and every tag runs `.gitlab-ci.yml`. Download artifacts fro
 | `verify` | — | lint, typecheck and unit tests (gate before builds) |
 | `build:web` | `web-dist` | `dist/` — PWA and static site |
 | `build:apk` | `apk` | F-Droid `fossRelease` APK, signed with a throwaway key unless CI keystore secrets are set |
-| `build:deb` | `deb` | Linux `.deb` built with Tauri v2 |
+| `build:linux` | `linux-packages` | Linux `.deb`, `.AppImage` and `.tar.gz` built with Tauri v2 |
+| `release` | — | On a tag push only: publishes the GitLab release with links to the three artifact bundles |
 
-For a genuinely signed APK, set the masked CI variables `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`.
+For a genuinely signed APK, set the masked CI variables `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`. Pushing a `v*` tag triggers all build jobs plus the release job.
 
 ## 🛠️ Maintenance Notes (this tree)
 
