@@ -1,13 +1,14 @@
-# GitLab CI — builds every release artifact in the cloud, not on a laptop.
+# GitLab CI — builds every release artifact in the cloud.
 #
 # Jobs:
-#   verify     lint / typecheck / tests (fast gate before expensive builds)
-#   build:web  PWA + static site (dist/)
-#   build:apk  F-Droid fossRelease APK, test-signed unless CI secrets are set
-#   build:deb  Linux .deb via Tauri v2
+#   verify      lint / typecheck / tests (fast gate before expensive builds)
+#   build:web   PWA + static site (dist/)
+#   build:apk   F-Droid fossRelease APK, test-signed unless CI secrets are set
+#   build:linux deb + AppImage + tar.gz via Tauri v2
+#   release     publishes the GitLab release on tag pushes
 #
-# Runs automatically on the default branch and on tags; can be played manually
-# on any branch. Artifacts are downloadable from the job page.
+# Rules are written out on every job (no YAML anchors) so GitLab never has to
+# resolve variable-to-variable comparisons or merge keys.
 
 stages:
   - verify
@@ -23,16 +24,6 @@ variables:
   GRADLE_USER_HOME: "$CI_PROJECT_DIR/.gradle-home"
   GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
   GIT_DEPTH: "20"
-
-# Every build job runs these four steps in this order: the hadith index must
-# exist in public/ before Vite copies it into dist/, and clean-dist-data.js
-# must run after Vite.
-
-.default_rules: &default_rules
-  rules:
-    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_TAG'
-    - when: manual
-      allow_failure: true
 
 verify:
   stage: verify
@@ -50,7 +41,10 @@ verify:
     - ./node_modules/.bin/tsc --noEmit -p tsconfig.app.json
     - ./node_modules/.bin/tsc --noEmit -p tsconfig.node.json
     - npm test -- --run
-  <<: *default_rules
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - when: manual
+      allow_failure: true
 
 build:web:
   stage: build
@@ -74,7 +68,10 @@ build:web:
     paths:
       - dist/
     expire_in: 14 days
-  <<: *default_rules
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - when: manual
+      allow_failure: true
 
 build:apk:
   stage: build
@@ -148,7 +145,10 @@ build:apk:
     paths:
       - dist-apk/Noor-Connect-foss.apk
     expire_in: 14 days
-  <<: *default_rules
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - when: manual
+      allow_failure: true
 
 build:linux:
   stage: build
@@ -189,17 +189,18 @@ build:linux:
       - "src-tauri/target/release/bundle/appimage/*.AppImage"
       - "src-tauri/target/release/bundle/tar.gz/*.tar.gz"
     expire_in: 14 days
-  <<: *default_rules
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - when: manual
+      allow_failure: true
 
-# Publishing a tag creates the GitLab release automatically using the
-# runner's built-in CI_JOB_TOKEN — no personal token is needed.
 release:
   stage: release
   image: registry.gitlab.com/gitlab-org/release-cli:latest
-  rules:
-    - if: '$CI_COMMIT_TAG'
   script:
     - 'echo "Creating release $CI_COMMIT_TAG"'
+  rules:
+    - if: '$CI_COMMIT_TAG'
   release:
     name: "Noor Connect $CI_COMMIT_TAG"
     tag_name: "$CI_COMMIT_TAG"
