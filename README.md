@@ -36,6 +36,19 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **GitLab CI** builds the PWA, F-Droid APK and Linux .deb in the cloud on every main-branch push and tag.
 - **Builds from source, not a laptop**: see the CI artifact table below.
 
+## 🏗️ CI Build Artifacts
+
+Every push to `main` and every tag runs `.gitlab-ci.yml`. Download artifacts from the pipeline page or the `expose_as` links:
+
+| Job | Artifact | Contents |
+|-----|----------|----------|
+| `verify` | — | lint, typecheck and unit tests (gate before builds) |
+| `build:web` | `web-dist` | `dist/` — PWA and static site |
+| `build:apk` | `apk` | F-Droid `fossRelease` APK, signed with a throwaway key unless CI keystore secrets are set |
+| `build:deb` | `deb` | Linux `.deb` built with Tauri v2 |
+
+For a genuinely signed APK, set the masked CI variables `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`.
+
 ## 🛠️ Maintenance Notes (this tree)
 
 A quality pass on top of v2.7.0 fixed the following, with a review → fix → review → commit cycle per item:
