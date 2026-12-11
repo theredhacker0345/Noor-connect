@@ -31,48 +31,14 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 ### 🌍 Full translation pass
 - The **Hadith reading experience**, Qibla compass, Quran progress, prayer statistics, Qaza, Zakat, Ramadan mode, Quran Radio/Audio, Nasheeds, Live streams, Media Statistics, Islamic Remedies and more now follow the selected app language in all 9 locales.
 - **Simplified Chinese** religious terms were corrected and the **RTL dashboard clock** now renders correctly in Arabic and Urdu.
-
-## 🆕 What's New in v2.6.0
-
-### 🔍 Hadith Verification (new feature)
-- **Paste a hadith → get its source and grade**: the new Hadith Verification screen matches pasted text against **all 77,028 hadiths** of the 21 collections and returns the closest matches with collection, book, hadith number, authenticity grade and a link that opens the exact hadith in the reader
-- **Runs entirely on-device**: matching uses a prebuilt MinHash fingerprint index (~15–30 ms scans) — no server, no API, the pasted text never leaves your phone. Normalization strips diacritics and unifies letter forms, so freshly typed text without diacritics still matches at 100%, and half-missing texts still rank their true source at the top
-- **Works in Arabic AND English**: a second index over the English translations is matched automatically when the paste is in English — results from both corpora merge, so one paste can surface the Arabic matn and its English translation
-- **Live verification**: results re-compute automatically as you type, with a progress bar for the one-time index download, recent-check history, and share / copy-citation on every match
-- **Honest results**: similarity strength labels (Strong / Likely / Possible) instead of false certainty, every displayed match is **exactly confirmed against the real hadith text** (never just estimated), random text is reliably rejected, and the screen states plainly that computational matches are pointers — not scholarly verdicts
-
-### 📖 Hadith Library & Reading
-- **Silent-empty load failures fixed**: the collections and book pages could render a blank book list after a transient data-load failure (the built-in fallback carries no books) — both now retry automatically and show a real error card with a Retry button instead of a blank screen or a misleading "Book Not Found"
-- **Duplicated "Hadith of the Day" card removed** from the collections page (the daily-hadith page directly above already shows one, in a different design)
-- **Arabic-first reading**: with the app language set to Arabic, the English translation is hidden and the authentic Arabic matn stands alone — it's already in the dataset, so this adds zero size
-- **Tafsir auto-select**: with no stored preference, the commentary edition matching your app language opens by default (Arabic users get Ibn Kathir Arabic) — and a manually chosen edition now **persists**, where it previously reset on every visit
-- **Language settings note** (all 8 languages) makes clear the interface is fully translated while long-form content is progressively translated
-
-### 🕌 Linux Desktop (.deb) — with Adhan Scheduler
-- **Noor Connect is now a real Debian app**: a native Tauri package (88 MB) with the entire site embedded — fully offline, app-menu icon, proper install/uninstall via apt. Targets Debian 12/13 and Hidayah OS; no Electron
-- **Linux adhan scheduler**: every prayer for the next 7 days is scheduled as a **systemd user timer** (no root needed) playing the bundled adhan audio via mpv — the adhan fires **while the app is closed** and survives reboots. Regenerates automatically on app start and when adhan settings change, honouring the per-prayer toggles
-- Launch-tested on Debian 13 via WSLg; the scheduler is verified in real systemd (timers visible in `systemctl --user list-timers`)
-
-### 🌙 Ramadan & Eid Calendar Fixes
-- **One accurate Hijri calendar shared by everything**: the service worker and the app's offline fallback use the same tabular Hijri math (verified exact against known 1447 dates) — replacing an estimate that **fired Eid al-Adha a month early** (April 29 instead of ~May 27) and **silently died after 2026**
-- **Eid al-Adha preparation reminders added** (Dhul Hijjah 8–9, including the Day of Arafah) — previously only Eid al-Fitr had one; now translated in all 8 languages
-- **Pre-Ramadan countdown hero**: in the last 30 days before Ramadan, Ramadan Mode shows a "Ramadan begins in N days" hero with a get-ready list, and notes Eid al-Adha during Dhul Hijjah
-
-### 🛡️ Privacy & Permissions Page Rework
-- **Location permission actually works on Android now**: the page used browser APIs that cannot see the Android runtime permission inside the WebView — status stuck, requests silently failing on many devices. A new native bridge reads the real permission state (and can tell "denied forever" from "not asked yet")
-- **The page updates itself** when you return from the OS settings, and was redesigned with the app's current card style and full dark-mode support
-
-### 🚨 Critical Android Fixes (found & reported by Daniel)
-- **Alarm-overflow crash loop fixed**: with all reminders on, up to 750 simultaneous alarms vs Android's hard 500 cap — the app crashed on every launch. Reminders now use a 7-day window with a hard batch cap (worst case ~470)
-- **Status-bar overlap fixed** on Pixel / Android 15+ (edge-to-edge enforcement drew the app under the system status bar)
-- **Hadith/Seerah/Qisas loading fixed** on servers that auto-decompress `.gz` files (was failing with a cryptic fetch error)
-
-### 🙏 Credits
-- **Daniel** joined as a feedback contributor — both critical Android bugs above were found and reported by him. Credited in Settings → About
+- **Ramadan Mode** now has a one-time "Set up my Ramadan plan" button that appears only the day before Ramadan, plus a dedicated Laylat al-Qadr panel for the last ten nights and a Hijri date that always resolves offline.
+- **Offline data is Brotli-compressed** (~15 MB smaller APK) with a tiny WASM decoder — no quality or offline features were removed.
+- **GitLab CI** builds the PWA, F-Droid APK and Linux .deb in the cloud on every main-branch push and tag.
+- **Builds from source, not a laptop**: see the CI artifact table below.
 
 ## 🛠️ Maintenance Notes (this tree)
 
-A quality pass on top of v2.6.0 fixed the following, with a review → fix → review → commit cycle per item:
+A quality pass on top of v2.7.0 fixed the following, with a review → fix → review → commit cycle per item:
 
 - **Android data loss on upgrade** — the WebView data directory is no longer versioned, so localStorage (settings, progress, bookmarks, backups) survives app updates.
 - **Selected adhan never played** — removed a double `public/` prefix that made every non-default adhan fall back to the bundled Makkah recording.
@@ -526,6 +492,8 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
 
 ## 📱 Screenshots
 
+Captured from v2.7.0.
+
 <table>
   <tr>
     <td align="center"><img width="280" alt="Home Dashboard" src="assets/screenshots/1_home.png" /><br/><b>Home Dashboard</b></td>
@@ -533,13 +501,16 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
     <td align="center"><img width="280" alt="Qibla Compass" src="assets/screenshots/3_qibla.png" /><br/><b>Qibla Compass</b></td>
   </tr>
   <tr>
-    <td align="center"><img width="280" alt="Hadith" src="assets/screenshots/4_hadith.png" /><br/><b>Hadith</b></td>
+    <td align="center"><img width="280" alt="Hadith Collections" src="assets/screenshots/4_hadith.png" /><br/><b>Hadith Collections</b></td>
     <td align="center"><img width="280" alt="Islamic Quiz" src="assets/screenshots/5_quiz.png" /><br/><b>Islamic Quiz</b></td>
     <td align="center"><img width="280" alt="Services" src="assets/screenshots/6_services.png" /><br/><b>Services</b></td>
   </tr>
   <tr>
     <td align="center"><img width="280" alt="Settings" src="assets/screenshots/7_settings.png" /><br/><b>Settings</b></td>
-    <td align="center"><img width="280" alt="Prayer Stats" src="assets/screenshots/8_prayer-stats.png" /><br/><b>Prayer Stats</b></td>
+    <td align="center"><img width="280" alt="Prayer Statistics" src="assets/screenshots/8_prayer-stats.png" /><br/><b>Prayer Statistics</b></td>
     <td align="center"><img width="280" alt="Quran Radio" src="assets/screenshots/9_radio.png" /><br/><b>Quran Radio</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="280" alt="Ramadan Mode" src="assets/screenshots/10_ramadan.png" /><br/><b>Ramadan Mode</b></td>
   </tr>
 </table>
