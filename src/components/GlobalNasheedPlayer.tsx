@@ -495,8 +495,8 @@ export function GlobalNasheedPlayer() {
                     </div>
 
                     {/* Album Art */}
-                    <div className="mx-5 mb-5">
-                        <div className="aspect-square max-h-[42vh] bg-gradient-to-br from-emerald-500 via-teal-700 to-indigo-900 rounded-[28px] flex flex-col items-center justify-center relative overflow-hidden shadow-2xl border border-white/10">
+                    <div className="flex justify-center px-5 mb-5">
+                        <div className="w-3/4 max-w-[300px] aspect-square bg-gradient-to-br from-emerald-500 via-teal-700 to-indigo-900 rounded-[28px] flex flex-col items-center justify-center relative overflow-hidden shadow-2xl border border-white/10">
                             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,_rgba(255,255,255,0.28)_0%,_transparent_55%)]" />
                             <div className="absolute -bottom-16 -right-10 w-48 h-48 rounded-full bg-black/15 blur-2xl" />
 

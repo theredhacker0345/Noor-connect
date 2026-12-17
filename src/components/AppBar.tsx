@@ -30,6 +30,7 @@ export function AppBar({
       <div className="relative flex items-center h-[56px] px-4 max-w-lg mx-auto">
         {showBack && (
           <button
+            aria-label="Back"
             onClick={() => { if (onBack) { onBack(); } else { goBackOrFallback(navigate, "/dashboard"); } }}
             className="w-9 h-9 flex items-center justify-center rounded-full transition-all duration-200 active:scale-90 border border-[#C9860A]/20 bg-card mr-3 hover:border-[#C9860A]/40"
           >

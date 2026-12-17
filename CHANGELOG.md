@@ -16,7 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 - Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.
 - Nasheed protection now works **without Cloudflare secrets**: the Worker pins the public F-Droid signing-certificate digest and verifies the Android attestation proof on each catalog/stream request.
-- Nasheed library and now-playing player restyled with an Apple Music-inspired gradient layout, artwork tiles and segmented controls.
+- Nasheed library and now-playing player restyled with an Apple Music-inspired gradient layout, artwork tiles and segmented controls. The now-playing artwork is centered, and the library mounts 80 tracks at a time with a Load More button to keep the DOM small.
 
 ### Fixed
 - **Web/PWA**: removed the broken `manifest.json` link — VitePWA already emits `manifest.webmanifest`, so the browser no longer reports a manifest syntax error.

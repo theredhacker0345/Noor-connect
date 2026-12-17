@@ -233,6 +233,11 @@ export default function NasheedPlayer() {
         : activeTab === 'favorites' ? favoriteTracks
         : recentTracks;
 
+    // Mount a page at a time — 400 rows at once bloats DOM and INP on phones.
+    const [visibleCount, setVisibleCount] = useState(80);
+    useEffect(() => setVisibleCount(80), [activeTab, searchQuery, selectedAuthors]);
+    const visibleTracks = displayedTracks.slice(0, visibleCount);
+
     // ── Play action ───────────────────────────────────────────────────────────
     const handlePlay = useCallback((track: NasheedTrack) => {
         if (currentTrack?.id === track.id && isPlaying) {
@@ -316,7 +321,7 @@ export default function NasheedPlayer() {
                     <div className="flex items-center justify-between gap-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 px-4 py-3 border border-emerald-200 dark:border-emerald-900">
                         <p className="text-[11px] text-emerald-700 dark:text-emerald-400 leading-tight" dir="auto">
                             {t('licensedFrom')} <strong>NoCopyrightNasheeds</strong><br />
-                            <span className="opacity-70">NCN Community License</span>
+                            <span className="text-emerald-800 dark:text-emerald-300">NCN Community License</span>
                         </p>
                         <a
                             href={nasheedsData?.attribution?.website ?? '#'}
@@ -408,7 +413,7 @@ export default function NasheedPlayer() {
                                     <Icon className={`w-3.5 h-3.5 ${tab.id === 'favorites' && isActive ? 'fill-current' : ''}`} />
                                     <span className="truncate">{tab.label}</span>
                                     {tab.count > 0 && (
-                                        <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${isActive ? 'bg-emerald-500/15 text-emerald-700' : 'bg-background/70'}`}>
+                                        <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${isActive ? 'bg-white/25 text-white' : 'bg-background/70 text-foreground'}`}>
                                             {tab.count > 99 ? '99+' : tab.count}
                                         </span>
                                     )}
@@ -449,7 +454,7 @@ export default function NasheedPlayer() {
                         </div>
                     ) : (
                         <div className="flex flex-col gap-0.5" style={{ contain: 'layout style' }}>
-                            {displayedTracks.map((track, index) => (
+                            {visibleTracks.map((track, index) => (
                                 <TrackRow
                                     key={track.id}
                                     track={track}
@@ -464,6 +469,15 @@ export default function NasheedPlayer() {
                                 />
                             ))}
                         </div>
+                    )}
+
+                    {displayedTracks.length > visibleCount && (
+                        <button
+                            onClick={() => setVisibleCount(c => c + 80)}
+                            className="w-full h-11 rounded-full bg-card border border-border text-sm font-bold text-foreground hover:border-emerald-500/50 transition-colors"
+                        >
+                            {t('loadMore')} ({displayedTracks.length - visibleCount})
+                        </button>
                     )}
                 </div>
             </div>
