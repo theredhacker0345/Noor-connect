@@ -1658,5 +1658,15 @@
   "lastTenNights": "마지막 열 밤",
   "seekLaylatAlQadr": "홀수 밤에 라일라툴 카드르를 찾으세요.",
   "nightOfTen": "{n}/10 밤",
-  "calendarUnavailable": "달력 데이터를 사용할 수 없습니다"
+  "calendarUnavailable": "달력 데이터를 사용할 수 없습니다",
+  "contributeTitle": "자료 기여하기",
+  "contributeSubtitle": "나시드, 번역, 기술",
+  "sectionContributeTitle": "Noor Connect에 기여하기",
+  "sectionContributeSubtitle": "더 많은 사람에게 도움을 주세요",
+  "contributeIntro": "저작권 없는 나시드 채널, 녹음, 번역 또는 기술 역량이 있으신가요? Noor Connect를 통해 다른 사람들을 도울 수 있습니다.",
+  "contributeNasheeds": "나시드 및 오디오",
+  "contributeTranslations": "번역",
+  "contributeDevelopment": "코드 및 문서",
+  "contributeCta": "팀에 연락하기",
+  "contributeCredit": "기여자는 앱과 문서에 이름이 적힙니다."
 }

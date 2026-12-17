@@ -1658,5 +1658,15 @@
   "lastTenNights": "Последние десять ночей",
   "seekLaylatAlQadr": "Ищите Лайлату-ль-Кадр в нечётные ночи.",
   "nightOfTen": "Ночь {n} из 10",
-  "calendarUnavailable": "Данные календаря недоступны"
+  "calendarUnavailable": "Данные календаря недоступны",
+  "contributeTitle": "Помочь ресурсами",
+  "contributeSubtitle": "Нашиды, переводы и навыки",
+  "sectionContributeTitle": "Внести вклад в Noor Connect",
+  "sectionContributeSubtitle": "Помогите охватить больше людей",
+  "contributeIntro": "Есть ли у вас канал без авторских прав, записи, переводы или технические навыки? Вы можете помочь другим через Noor Connect.",
+  "contributeNasheeds": "Нашиды и аудио",
+  "contributeTranslations": "Переводы",
+  "contributeDevelopment": "Код и документация",
+  "contributeCta": "Связаться с командой",
+  "contributeCredit": "Участники упоминаются в приложении и документации."
 }

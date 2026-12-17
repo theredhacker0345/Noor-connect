@@ -1658,5 +1658,15 @@
   "lastTenNights": "آخر دس راتیں",
   "seekLaylatAlQadr": "طاق راتوں میں لیلة القدر تلاش کریں۔",
   "nightOfTen": "رات {n} / 10",
-  "calendarUnavailable": "کیلنڈر کا ڈیٹا دستیاب نہیں"
+  "calendarUnavailable": "کیلنڈر کا ڈیٹا دستیاب نہیں",
+  "contributeTitle": "وسائل کی مدد",
+  "contributeSubtitle": "ناشید، ترجمے اور مہارتیں",
+  "sectionContributeTitle": "نور کنیکٹ میں حصہ ڈالیں",
+  "sectionContributeSubtitle": "مزید لوگوں کی مدد کریں",
+  "contributeIntro": "کیا آپ کے پاس کاپی رائٹ سے پاک ناشید چینل، ریکارڈنگ، ترجمے یا تکنیکی مہارتیں ہیں؟ آپ نور کنیکٹ کے ذریعے دوسروں کی مدد کر سکتے ہیں۔",
+  "contributeNasheeds": "ناشید اور آڈیو",
+  "contributeTranslations": "ترجمے",
+  "contributeDevelopment": "کوڈ اور دستاویزات",
+  "contributeCta": "ٹیم سے رابطہ کریں",
+  "contributeCredit": "معاونین کا تذکرہ ایپ اور دستاویزات میں کیا جاتا ہے۔"
 }

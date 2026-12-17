@@ -1658,5 +1658,15 @@
   "lastTenNights": "Les dix dernières nuits",
   "seekLaylatAlQadr": "Cherchez Laylat al-Qadr les nuits impaires.",
   "nightOfTen": "Nuit {n} sur 10",
-  "calendarUnavailable": "Données du calendrier indisponibles"
+  "calendarUnavailable": "Données du calendrier indisponibles",
+  "contributeTitle": "Contribuer des ressources",
+  "contributeSubtitle": "Nashids, traductions et compétences",
+  "sectionContributeTitle": "Contribuer à Noor Connect",
+  "sectionContributeSubtitle": "Aidez-nous à toucher plus de personnes",
+  "contributeIntro": "Vous avez une chaîne de nashids libres de droits, des enregistrements, des traductions ou des compétences techniques ? Vous pouvez aider les autres via Noor Connect.",
+  "contributeNasheeds": "Nashids et audio",
+  "contributeTranslations": "Traductions",
+  "contributeDevelopment": "Code et documentation",
+  "contributeCta": "Contacter l'équipe",
+  "contributeCredit": "Les contributeurs sont cités dans l’application et la documentation."
 }

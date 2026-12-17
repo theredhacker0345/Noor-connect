@@ -1658,5 +1658,15 @@
   "lastTenNights": "الليالي العشر الأخيرة",
   "seekLaylatAlQadr": "التمسوا ليلة القدر في الليالي الوترية۔",
   "nightOfTen": "الليلة {n} من 10",
-  "calendarUnavailable": "بيانات التقويم غير متاحة"
+  "calendarUnavailable": "بيانات التقويم غير متاحة",
+  "contributeTitle": "المساعدة بالموارد",
+  "contributeSubtitle": "أناشيد وترجمات ومهارات",
+  "sectionContributeTitle": "ساهم في تطبيق نور كونكت",
+  "sectionContributeSubtitle": "ساعدنا على خدمة المزيد من الناس",
+  "contributeIntro": "هل لديك قناة أناشيد خالية من حقوق النسخ، أو تسجيلات أو ترجمات أو مهارات تقنية؟ يمكنك مساعدة الآخرين عبر نور كونكت.",
+  "contributeNasheeds": "الأناشيد والصوت",
+  "contributeTranslations": "الترجمات",
+  "contributeDevelopment": "البرمجة والتوثيق",
+  "contributeCta": "تواصل مع الفريق",
+  "contributeCredit": "يُذكر المتطوعون في التطبيق والوثائق."
 }

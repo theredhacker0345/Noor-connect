@@ -1658,5 +1658,15 @@
   "lastTenNights": "The Last Ten Nights",
   "seekLaylatAlQadr": "Seek Laylat al-Qadr in the odd nights.",
   "nightOfTen": "Night {n} of 10",
-  "calendarUnavailable": "Calendar data unavailable"
+  "calendarUnavailable": "Calendar data unavailable",
+  "contributeTitle": "Contribute resources",
+  "contributeSubtitle": "Nasheeds, translations and skills",
+  "sectionContributeTitle": "Contribute to Noor Connect",
+  "sectionContributeSubtitle": "Help us serve more people",
+  "contributeIntro": "Have a copyright-free nasheed channel, recordings, translations or technical skills? You can help others through Noor Connect.",
+  "contributeNasheeds": "Nasheeds & audio",
+  "contributeTranslations": "Translations",
+  "contributeDevelopment": "Code & documentation",
+  "contributeCta": "Contact the team",
+  "contributeCredit": "Contributors are credited in the app and documentation."
 }

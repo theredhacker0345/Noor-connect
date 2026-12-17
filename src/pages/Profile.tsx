@@ -13,6 +13,7 @@ import {
   ShieldCheck,
   Info,
   Heart,
+  HeartHandshake,
   Mail,
   ArrowLeft,
   Settings as SettingsIcon,
@@ -174,6 +175,15 @@ const GROUPS: SettingsGroup[] = [
         gradient: 'from-pink-500/10 via-pink-500/5 to-transparent border-pink-500/20',
         iconColor: 'text-pink-600 dark:text-pink-400',
         route: '/settings/support',
+      },
+      {
+        id: 'contribute',
+        title: 'contributeTitle',
+        subtitle: 'contributeSubtitle',
+        icon: HeartHandshake,
+        gradient: 'from-emerald-500/10 via-emerald-500/5 to-transparent border-emerald-500/20',
+        iconColor: 'text-emerald-600 dark:text-emerald-400',
+        route: '/settings/contribute',
       },
       {
         id: 'contact',

@@ -1658,5 +1658,15 @@
   "lastTenNights": "শেষ দশ রাত",
   "seekLaylatAlQadr": "বিজোড় রাতে লাইলাতুল কদর খুঁজুন।",
   "nightOfTen": "{n} / 10 রাত",
-  "calendarUnavailable": "ক্যালেন্ডার ডেটা উপলব্ধ নেই"
+  "calendarUnavailable": "ক্যালেন্ডার ডেটা উপলব্ধ নেই",
+  "contributeTitle": "সম্পদ দিয়ে সহায়তা",
+  "contributeSubtitle": "নাশিদ, অনুবাদ ও দক্ষতা",
+  "sectionContributeTitle": "নূর কানেক্টে অবদান রাখুন",
+  "sectionContributeSubtitle": "আরও মানুষের কাছে পৌঁছাতে সাহায্য করুন",
+  "contributeIntro": "আপনার কি কপিরাইট-মুক্ত নাশিদ চ্যানেল, রেকর্ডিং, অনুবাদ বা প্রযুক্তিগত দক্ষতা আছে? নূর কানেক্টের মাধ্যমে আপনি অন্যদের সাহায্য করতে পারেন।",
+  "contributeNasheeds": "নাশিদ ও অডিও",
+  "contributeTranslations": "অনুবাদ",
+  "contributeDevelopment": "কোড ও ডকুমেন্টেশন",
+  "contributeCta": "দলের সাথে যোগাযোগ করুন",
+  "contributeCredit": "অবদানকারীদের অ্যাপ ও ডকুমেন্টেশনে উল্লেখ করা হয়।"
 }

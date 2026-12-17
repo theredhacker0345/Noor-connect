@@ -4079,5 +4079,115 @@
     "ko": "달력 데이터를 사용할 수 없습니다",
     "tr": "Takvim verileri kullanılamıyor",
     "zh": "日历数据不可用"
+  },
+  "contributeTitle": {
+    "en": "Contribute resources",
+    "ar": "المساعدة بالموارد",
+    "ur": "وسائل کی مدد",
+    "bn": "সম্পদ দিয়ে সহায়তা",
+    "ru": "Помочь ресурсами",
+    "fr": "Contribuer des ressources",
+    "ko": "자료 기여하기",
+    "tr": "Kaynak katkısı",
+    "zh": "贡献资源"
+  },
+  "contributeSubtitle": {
+    "en": "Nasheeds, translations and skills",
+    "ar": "أناشيد وترجمات ومهارات",
+    "ur": "ناشید، ترجمے اور مہارتیں",
+    "bn": "নাশিদ, অনুবাদ ও দক্ষতা",
+    "ru": "Нашиды, переводы и навыки",
+    "fr": "Nashids, traductions et compétences",
+    "ko": "나시드, 번역, 기술",
+    "tr": "Naşid, çeviri ve yetenekler",
+    "zh": "纳希德、翻译与技能"
+  },
+  "sectionContributeTitle": {
+    "en": "Contribute to Noor Connect",
+    "ar": "ساهم في تطبيق نور كونكت",
+    "ur": "نور کنیکٹ میں حصہ ڈالیں",
+    "bn": "নূর কানেক্টে অবদান রাখুন",
+    "ru": "Внести вклад в Noor Connect",
+    "fr": "Contribuer à Noor Connect",
+    "ko": "Noor Connect에 기여하기",
+    "tr": "Noor Connect'e katkıda bulun",
+    "zh": "为 Noor Connect 做贡献"
+  },
+  "sectionContributeSubtitle": {
+    "en": "Help us serve more people",
+    "ar": "ساعدنا على خدمة المزيد من الناس",
+    "ur": "مزید لوگوں کی مدد کریں",
+    "bn": "আরও মানুষের কাছে পৌঁছাতে সাহায্য করুন",
+    "ru": "Помогите охватить больше людей",
+    "fr": "Aidez-nous à toucher plus de personnes",
+    "ko": "더 많은 사람에게 도움을 주세요",
+    "tr": "Daha fazla insana ulaşmamıza yardım edin",
+    "zh": "帮助更多人使用本应用"
+  },
+  "contributeIntro": {
+    "en": "Have a copyright-free nasheed channel, recordings, translations or technical skills? You can help others through Noor Connect.",
+    "ar": "هل لديك قناة أناشيد خالية من حقوق النسخ، أو تسجيلات أو ترجمات أو مهارات تقنية؟ يمكنك مساعدة الآخرين عبر نور كونكت.",
+    "ur": "کیا آپ کے پاس کاپی رائٹ سے پاک ناشید چینل، ریکارڈنگ، ترجمے یا تکنیکی مہارتیں ہیں؟ آپ نور کنیکٹ کے ذریعے دوسروں کی مدد کر سکتے ہیں۔",
+    "bn": "আপনার কি কপিরাইট-মুক্ত নাশিদ চ্যানেল, রেকর্ডিং, অনুবাদ বা প্রযুক্তিগত দক্ষতা আছে? নূর কানেক্টের মাধ্যমে আপনি অন্যদের সাহায্য করতে পারেন।",
+    "ru": "Есть ли у вас канал без авторских прав, записи, переводы или технические навыки? Вы можете помочь другим через Noor Connect.",
+    "fr": "Vous avez une chaîne de nashids libres de droits, des enregistrements, des traductions ou des compétences techniques ? Vous pouvez aider les autres via Noor Connect.",
+    "ko": "저작권 없는 나시드 채널, 녹음, 번역 또는 기술 역량이 있으신가요? Noor Connect를 통해 다른 사람들을 도울 수 있습니다.",
+    "tr": "Telifsiz bir naşid kanalınız, kayıtlarınız, çevirileriniz veya teknik becerileriniz var mı? Noor Connect aracılığıyla başkalarına yardım edebilirsiniz.",
+    "zh": "您是否拥有无版权纳希德频道、录音、翻译或技术技能？您可以通过 Noor Connect 帮助更多人。"
+  },
+  "contributeNasheeds": {
+    "en": "Nasheeds & audio",
+    "ar": "الأناشيد والصوت",
+    "ur": "ناشید اور آڈیو",
+    "bn": "নাশিদ ও অডিও",
+    "ru": "Нашиды и аудио",
+    "fr": "Nashids et audio",
+    "ko": "나시드 및 오디오",
+    "tr": "Naşid ve ses",
+    "zh": "纳希德与音频"
+  },
+  "contributeTranslations": {
+    "en": "Translations",
+    "ar": "الترجمات",
+    "ur": "ترجمے",
+    "bn": "অনুবাদ",
+    "ru": "Переводы",
+    "fr": "Traductions",
+    "ko": "번역",
+    "tr": "Çeviriler",
+    "zh": "翻译"
+  },
+  "contributeDevelopment": {
+    "en": "Code & documentation",
+    "ar": "البرمجة والتوثيق",
+    "ur": "کوڈ اور دستاویزات",
+    "bn": "কোড ও ডকুমেন্টেশন",
+    "ru": "Код и документация",
+    "fr": "Code et documentation",
+    "ko": "코드 및 문서",
+    "tr": "Kod ve belgeler",
+    "zh": "代码与文档"
+  },
+  "contributeCta": {
+    "en": "Contact the team",
+    "ar": "تواصل مع الفريق",
+    "ur": "ٹیم سے رابطہ کریں",
+    "bn": "দলের সাথে যোগাযোগ করুন",
+    "ru": "Связаться с командой",
+    "fr": "Contacter l'équipe",
+    "ko": "팀에 연락하기",
+    "tr": "Ekiple iletişime geçin",
+    "zh": "联系团队"
+  },
+  "contributeCredit": {
+    "en": "Contributors are credited in the app and documentation.",
+    "ar": "يُذكر المتطوعون في التطبيق والوثائق.",
+    "ur": "معاونین کا تذکرہ ایپ اور دستاویزات میں کیا جاتا ہے۔",
+    "bn": "অবদানকারীদের অ্যাপ ও ডকুমেন্টেশনে উল্লেখ করা হয়।",
+    "ru": "Участники упоминаются в приложении и документации.",
+    "fr": "Les contributeurs sont cités dans l’application et la documentation.",
+    "ko": "기여자는 앱과 문서에 이름이 적힙니다.",
+    "tr": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir.",
+    "zh": "贡献者会在应用和文档中署名。"
   }
 }

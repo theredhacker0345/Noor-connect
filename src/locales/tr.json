@@ -1658,5 +1658,15 @@
   "lastTenNights": "Son On Gece",
   "seekLaylatAlQadr": "Tek gecelerde Kadir Gecesi'ni arayın.",
   "nightOfTen": "{n}/10 gece",
-  "calendarUnavailable": "Takvim verileri kullanılamıyor"
+  "calendarUnavailable": "Takvim verileri kullanılamıyor",
+  "contributeTitle": "Kaynak katkısı",
+  "contributeSubtitle": "Naşid, çeviri ve yetenekler",
+  "sectionContributeTitle": "Noor Connect'e katkıda bulun",
+  "sectionContributeSubtitle": "Daha fazla insana ulaşmamıza yardım edin",
+  "contributeIntro": "Telifsiz bir naşid kanalınız, kayıtlarınız, çevirileriniz veya teknik becerileriniz var mı? Noor Connect aracılığıyla başkalarına yardım edebilirsiniz.",
+  "contributeNasheeds": "Naşid ve ses",
+  "contributeTranslations": "Çeviriler",
+  "contributeDevelopment": "Kod ve belgeler",
+  "contributeCta": "Ekiple iletişime geçin",
+  "contributeCredit": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir."
 }

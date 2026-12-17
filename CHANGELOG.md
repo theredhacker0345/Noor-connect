@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 - Five authenticated Sunni hadith collections: Sahih Ibn Hibban (7,491), Sahih Ibn Khuzaymah (3,599), Silsilah Sahihah (4,518), Sunan ad-Daraqutni (4,859) and Sunan Sa'id ibn Mansur (4,173). **21 collections / 77,028 hadiths** total.
 - Visible Tohed attribution in the About screen and documentation; grading attributions preserved.
+- **Contribute resources** section in Settings so nasheed creators, translators and supporters can contact the team.
 
 ### Changed
 - Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.

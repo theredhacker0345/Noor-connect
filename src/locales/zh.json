@@ -1658,5 +1658,15 @@
   "lastTenNights": "最后十夜",
   "seekLaylatAlQadr": "在单数夜寻找盖德尔夜。",
   "nightOfTen": "第 {n} / 10 夜",
-  "calendarUnavailable": "日历数据不可用"
+  "calendarUnavailable": "日历数据不可用",
+  "contributeTitle": "贡献资源",
+  "contributeSubtitle": "纳希德、翻译与技能",
+  "sectionContributeTitle": "为 Noor Connect 做贡献",
+  "sectionContributeSubtitle": "帮助更多人使用本应用",
+  "contributeIntro": "您是否拥有无版权纳希德频道、录音、翻译或技术技能？您可以通过 Noor Connect 帮助更多人。",
+  "contributeNasheeds": "纳希德与音频",
+  "contributeTranslations": "翻译",
+  "contributeDevelopment": "代码与文档",
+  "contributeCta": "联系团队",
+  "contributeCredit": "贡献者会在应用和文档中署名。"
 }

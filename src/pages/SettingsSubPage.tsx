@@ -13,6 +13,7 @@ import {
   ShieldCheck,
   Info,
   Heart,
+  HeartHandshake,
   Mail,
   Globe,
   DollarSign,
@@ -36,6 +37,7 @@ import { useSettings } from '@/contexts/SettingsContext';
 import { useLanguage } from '@/contexts/LanguageContext-new';
 import { useI18n } from '@/hooks/useI18n';
 import { ContactPage } from '@/components/settings/ContactPage';
+import { ContributePage } from '@/components/settings/ContributePage';
 import { TafsirStorageCard } from '@/components/tafsir/TafsirStorageCard';
 import { LANGUAGES, SUPPORTED_CODES } from '@/lib/language-config';
 
@@ -76,6 +78,7 @@ const SECTION_TITLES: Record<string, { titleKey: string; subtitleKey: string; ic
   privacy: { titleKey: 'sectionPrivacyTitle', subtitleKey: 'sectionPrivacySubtitle', icon: ShieldCheck },
   about: { titleKey: 'sectionAboutTitle', subtitleKey: 'sectionAboutSubtitle', icon: Info },
   support: { titleKey: 'sectionSupportTitle', subtitleKey: 'sectionSupportSubtitle', icon: Heart },
+  contribute: { titleKey: 'sectionContributeTitle', subtitleKey: 'sectionContributeSubtitle', icon: HeartHandshake },
   contact: { titleKey: 'sectionContactTitle', subtitleKey: 'sectionContactSubtitle', icon: Mail },
 };
 
@@ -1043,6 +1046,9 @@ const SettingsSubPage: React.FC = () => {
             </Card>
           </div>
         )}
+
+        {/* CONTRIBUTE SECTION */}
+        {sectionId === 'contribute' && <ContributePage />}
 
         {/* CONTACT SECTION — Card + FAQ redesign (see ContactPage) */}
         {sectionId === 'contact' && <ContactPage />}
