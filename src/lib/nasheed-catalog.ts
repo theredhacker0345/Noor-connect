@@ -83,9 +83,16 @@ export async function loadNasheedCatalog(): Promise<CatalogResult> {
     const res = await fetch(url, { headers: token ? { 'x-noor-client': token } : {} });
 
     if (!res.ok) {
-      const body = await res.json().catch(() => ({} as { message?: string }));
+      const body = await res.json().catch(() => ({} as { message?: string; error?: string }));
       const message = body.message ?? 'Nasheed verification is unavailable on this device.';
-      if (res.status === 401 || res.status === 429 || res.status === 503) return fallback(message);
+      if (res.status === 401 || res.status === 429 || res.status === 503) {
+        // A 503 is a server-side configuration problem (e.g. a missing
+        // Cloudflare secret) — never surface raw deploy details to users.
+        const notice = res.status === 503 || body.error === 'server_misconfigured'
+          ? 'Nasheed streaming is temporarily unavailable. Please try again later.'
+          : message;
+        return fallback(notice);
+      }
       throw new Error(`catalog ${res.status}`);
     }
 

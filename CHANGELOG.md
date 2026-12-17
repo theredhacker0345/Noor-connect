@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.
+- **Nasheeds**: server-side 503 details (e.g. a missing Cloudflare secret) are replaced with a friendly "temporarily unavailable" notice instead of being shown verbatim.
 - **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).
 - **Android**: bundled adhan URLs no longer get a double `public/` prefix, so the selected muezzin actually plays.
 - **Android**: honour `SCHEDULE_EXACT_ALARM` correctly and upgrade inexact alarms when permission is granted.
