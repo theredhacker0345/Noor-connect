@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from "react";
-import { Pause, Play, X, Music, ChevronDown, SkipBack, SkipForward, Shuffle, Repeat, Repeat1, Wifi, WifiOff } from "lucide-react";
+import { Pause, Play, X, Music, ChevronDown, SkipBack, SkipForward, Shuffle, Repeat, Repeat1, Volume2, Wifi, WifiOff } from "lucide-react";
 import { Button } from "./ui/button";
 import { Card } from "./ui/card";
 import { Slider } from "./ui/slider";
@@ -472,36 +472,38 @@ export function GlobalNasheedPlayer() {
         <>
             <audio ref={audioRef} preload="auto" playsInline />
             <div
-                className="fixed inset-0 bg-black/80 z-[100] flex items-end justify-center backdrop-blur-sm animate-in fade-in p-4 pb-8"
+                className="fixed inset-0 bg-black/70 z-[100] flex items-end justify-center backdrop-blur-xl animate-in fade-in sm:p-4"
                 onClick={() => setIsExpanded(false)}
             >
                 <div
-                    className="w-full max-w-md shadow-2xl animate-in slide-in-from-bottom-4 duration-300 rounded-3xl overflow-hidden border border-white/10"
-                    style={{ background: '#18181b', color: '#fff' }}
+                    className="w-full max-w-md shadow-2xl animate-in slide-in-from-bottom-4 duration-300 rounded-t-[32px] sm:rounded-[32px] overflow-hidden border border-white/10"
+                    style={{ background: 'linear-gradient(180deg,#064e3b 0%,#18181b 42%,#09090b 100%)', color: '#fff' }}
                     onClick={e => e.stopPropagation()}
                 >
+                    <div className="w-10 h-1 rounded-full bg-white/30 mx-auto mt-3 mb-1" />
                     {/* Header */}
-                    <div className="flex items-center justify-between px-5 pt-5 pb-3">
+                    <div className="flex items-center justify-between px-5 pt-3 pb-2">
                         <div>
-                            <p className="text-[10px] uppercase tracking-[0.2em] text-zinc-500 font-bold mb-1">Now Playing</p>
-                            <p className="text-xs text-emerald-400 font-medium">
+                            <p className="text-[10px] uppercase tracking-[0.28em] text-white/50 font-black mb-1">Now Playing</p>
+                            <p className="text-xs text-emerald-300 font-semibold">
                                 {currentIndex + 1} / {queue.length} tracks
                             </p>
                         </div>
-                        <Button variant="ghost" size="icon" onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-white/10 text-zinc-400 hover:text-white">
+                        <Button variant="ghost" size="icon" onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-white/10 text-white/60 hover:text-white">
                             <ChevronDown className="w-5 h-5" />
                         </Button>
                     </div>
 
                     {/* Album Art */}
                     <div className="mx-5 mb-5">
-                        <div className="aspect-square bg-gradient-to-br from-emerald-900 via-teal-900 to-zinc-900 rounded-2xl flex flex-col items-center justify-center relative overflow-hidden shadow-inner border border-white/5">
-                            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,_rgba(16,185,129,0.2)_0%,_transparent_60%)]" />
+                        <div className="aspect-square max-h-[42vh] bg-gradient-to-br from-emerald-500 via-teal-700 to-indigo-900 rounded-[28px] flex flex-col items-center justify-center relative overflow-hidden shadow-2xl border border-white/10">
+                            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,_rgba(255,255,255,0.28)_0%,_transparent_55%)]" />
+                            <div className="absolute -bottom-16 -right-10 w-48 h-48 rounded-full bg-black/15 blur-2xl" />
 
                             {showSpinner ? (
                                 <div className="flex flex-col items-center gap-3">
                                     <div className="w-12 h-12 border-4 border-emerald-500/30 border-t-emerald-500 animate-spin rounded-full" />
-                                    <p className="text-xs text-zinc-400 animate-pulse">
+                                    <p className="text-xs text-white/70 animate-pulse">
                                         {isBuffering ? 'Buffering… slow connection detected' : 'Loading…'}
                                     </p>
                                     {isBuffering && <Wifi className="w-5 h-5 text-amber-400 opacity-70 animate-pulse" />}
@@ -509,19 +511,19 @@ export function GlobalNasheedPlayer() {
                             ) : isError ? (
                                 <div className="flex flex-col items-center gap-3">
                                     <WifiOff className="w-12 h-12 text-red-400/50" />
-                                    <p className="text-xs text-zinc-400 text-center px-6">
+                                    <p className="text-xs text-white/75 text-center px-6">
                                         Connection failed. Retrying…<br />
-                                        <span className="text-zinc-600">Check your internet connection</span>
+                                        <span className="text-white/50">Check your internet connection</span>
                                     </p>
                                 </div>
                             ) : (
                                 <>
-                                    <Music className={`w-28 h-28 ${isPlaying ? 'text-emerald-500/50' : 'text-emerald-500/30'}`} />
+                                    <Music className={`w-28 h-28 ${isPlaying ? 'text-white/85' : 'text-white/55'}`} />
                                     {isPlaying && (
                                         <Equalizer
                                             bars={5}
                                             barWidth="w-1.5"
-                                            barColor="bg-emerald-400"
+                                            barColor="bg-white"
                                             heightClass="h-8"
                                             gapClass="gap-1"
                                             className="absolute bottom-4"
@@ -537,9 +539,9 @@ export function GlobalNasheedPlayer() {
                     </div>
 
                     {/* Track Info */}
-                    <div className="px-5 mb-4">
-                        <h3 className="font-bold text-xl text-white truncate leading-tight">{currentTrack.title}</h3>
-                        <p className="text-sm text-emerald-400 font-medium mt-0.5 truncate">{currentTrack.artist}</p>
+                    <div className="px-6 mb-4 text-center">
+                        <h3 className="font-black text-2xl text-white truncate leading-tight" dir="auto">{currentTrack.title}</h3>
+                        <p className="text-sm text-emerald-300 font-semibold mt-1 truncate" dir="auto">{currentTrack.artist}</p>
                     </div>
 
                     {/* Seek Bar */}
@@ -561,9 +563,9 @@ export function GlobalNasheedPlayer() {
                                 setProgress(v);
                                 setSeekValue(v);
                             }}
-                            className="cursor-pointer [&_[role=slider]]:bg-emerald-400 [&_[role=slider]]:border-0"
+                            className="cursor-pointer [&_[data-orientation=horizontal]:first-child]:bg-white/20 [&_[data-orientation=horizontal]:first-child>span]:bg-emerald-400 [&_[role=slider]]:bg-white [&_[role=slider]]:border-0 [&_[role=slider]]:shadow-lg"
                         />
-                        <div className="flex justify-between text-xs font-mono text-zinc-500">
+                        <div className="flex justify-between text-xs font-mono text-white/50">
                             <span>{formatTime(seekValue)}</span>
                             <span>{formatTime(duration)}</span>
                         </div>
@@ -573,19 +575,19 @@ export function GlobalNasheedPlayer() {
                     <div className="px-5 mb-4">
                         <div className="flex items-center justify-between">
                             <Button variant="ghost" size="icon" onClick={toggleShuffle}
-                                className={`rounded-full w-10 h-10 transition-all ${isShuffled ? 'text-emerald-400 bg-emerald-500/20' : 'text-zinc-500 hover:text-white hover:bg-white/10'}`}>
+                                className={`rounded-full w-10 h-10 transition-all ${isShuffled ? 'text-emerald-300 bg-white/15' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>
                                 <Shuffle className="w-4 h-4" />
                             </Button>
 
                             <Button size="icon" variant="ghost" onClick={prevTrack} disabled={!hasPrev}
-                                className="text-white hover:text-emerald-400 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
+                                className="text-white hover:text-emerald-300 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
                                 <SkipBack className="w-6 h-6 fill-current" />
                             </Button>
 
                             <Button size="icon" onClick={togglePlayback}
-                                className="h-16 w-16 rounded-full shadow-lg hover:scale-105 active:scale-95 transition-transform bg-emerald-500 hover:bg-emerald-400 text-white border-0">
+                                className="h-16 w-16 rounded-full shadow-xl hover:scale-105 active:scale-95 transition-transform bg-white hover:bg-white/90 text-zinc-900 border-0">
                                 {showSpinner ? (
-                                    <div className="w-6 h-6 border-4 border-white border-t-transparent animate-spin rounded-full" />
+                                    <div className="w-6 h-6 border-4 border-zinc-900 border-t-transparent animate-spin rounded-full" />
                                 ) : isPlaying ? (
                                     <Pause className="w-8 h-8 fill-current" />
                                 ) : (
@@ -594,27 +596,27 @@ export function GlobalNasheedPlayer() {
                             </Button>
 
                             <Button size="icon" variant="ghost" onClick={nextTrack} disabled={!hasNext}
-                                className="text-white hover:text-emerald-400 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
+                                className="text-white hover:text-emerald-300 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
                                 <SkipForward className="w-6 h-6 fill-current" />
                             </Button>
 
                             <Button variant="ghost" size="icon" onClick={cycleRepeat}
-                                className={`rounded-full w-10 h-10 transition-all ${repeatActive ? 'text-emerald-400 bg-emerald-500/20' : 'text-zinc-500 hover:text-white hover:bg-white/10'}`}>
+                                className={`rounded-full w-10 h-10 transition-all ${repeatActive ? 'text-emerald-300 bg-white/15' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>
                                 <RepeatIcon className="w-4 h-4" />
                             </Button>
                         </div>
                     </div>
 
                     {/* Volume */}
-                    <div className="px-5 pb-6 flex items-center gap-3">
-                        <span className="text-lg select-none">🔈</span>
+                    <div className="px-6 pb-7 flex items-center gap-3">
+                        <Volume2 className="w-4 h-4 text-white/50 shrink-0" />
                         <Slider
                             value={[volume]}
                             max={100}
                             onValueChange={([v]) => updateState({ volume: v })}
-                            className="flex-1"
+                            className="flex-1 [&_[data-orientation=horizontal]:first-child]:bg-white/20 [&_[data-orientation=horizontal]:first-child>span]:bg-emerald-400 [&_[role=slider]]:bg-white [&_[role=slider]]:border-0"
                         />
-                        <span className="text-lg select-none">🔊</span>
+                        <Volume2 className="w-5 h-5 text-white/80 shrink-0" />
                     </div>
                 </div>
             </div>
