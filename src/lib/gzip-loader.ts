@@ -29,14 +29,21 @@ export async function loadBrotliJson<T>(url: string): Promise<T> {
   if (!response.ok) {
     throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
   }
-  const compressed = new Uint8Array(await response.arrayBuffer());
-  const encoding = response.headers.get("content-encoding");
-  let plain: Uint8Array;
-  if (encoding && encoding !== "identity" && encoding !== "") {
-    // The server already decompressed the payload (Content-Encoding: br).
-    plain = compressed;
-  } else {
-    plain = await decodeBrotli(compressed);
+  const body = new Uint8Array(await response.arrayBuffer());
+
+  // Trust the bytes, not the header. Some CDNs (Vercel included) add
+  // `Content-Encoding: br` to a pre-compressed *.br file while still serving
+  // the raw Brotli body. Decoding first works in both cases: if the server
+  // really did decompress it, brotli decoding throws and we use the body as-is.
+  let plain = body;
+  try {
+    const decoded = await decodeBrotli(body);
+    if (looksLikeJson(decoded)) plain = decoded;
+  } catch {
+    // Already decoded by the server, or the decoder is unavailable.
+  }
+  if (!looksLikeJson(plain)) {
+    throw new Error(`${url} did not decode to JSON`);
   }
 
   const worker = getParseWorker();
@@ -45,14 +52,23 @@ export async function loadBrotliJson<T>(url: string): Promise<T> {
       return await new Promise<T>((resolve, reject) => {
         const id = ++workerRequestSeq;
         pendingRequests.set(id, { resolve: resolve as (v: unknown) => void, reject });
-        // Transfer the buffer — no structured-clone copy of a large payload.
-        worker.postMessage({ id, url, bytes: plain.buffer }, [plain.buffer]);
+        // Give the worker its own copy: transferring the buffer detaches it,
+        // which would break the inline fallback below.
+        const workerBytes = plain.slice();
+        worker.postMessage({ id, url, bytes: workerBytes.buffer }, [workerBytes.buffer]);
       });
     } catch (error) {
       console.warn(`Brotli worker parse failed for ${url}, falling back inline:`, error);
     }
   }
   return JSON.parse(new TextDecoder().decode(plain)) as T;
+}
+
+/** Cheap check so compressed/garbage bytes are never handed to JSON.parse. */
+function looksLikeJson(bytes: Uint8Array): boolean {
+  let i = bytes.length >= 3 && bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf ? 3 : 0;
+  while (i < bytes.length && (bytes[i] === 0x20 || bytes[i] === 0x09 || bytes[i] === 0x0a || bytes[i] === 0x0d)) i++;
+  return bytes[i] === 0x7b || bytes[i] === 0x5b; // '{' or '['
 }
 
 /**
@@ -110,16 +126,16 @@ export async function loadPackagedBinary(
 ): Promise<ArrayBuffer> {
   const compressedResponse = await fetch(`${url}.br`);
   if (compressedResponse.ok) {
-    const compressed = await readBinaryWithProgress(compressedResponse, onProgress);
-    const encoding = compressedResponse.headers.get("content-encoding");
-    if (encoding && encoding !== "identity" && encoding !== "") return compressed;
+    const bytes = new Uint8Array(await readBinaryWithProgress(compressedResponse, onProgress));
+    // As above, the Content-Encoding header is not reliable on static *.br
+    // assets. Decode by inspection and fall back to the raw body.
     try {
-      const plain = await decodeBrotli(new Uint8Array(compressed));
-      return plain.buffer;
+      const decoded = await decodeBrotli(bytes);
+      if (decoded.length) return decoded.buffer;
     } catch {
-      // Server may have served an already-decoded or non-Brotli body.
-      return compressed;
+      // Already decoded by the server, or the decoder is unavailable.
     }
+    return bytes.buffer;
   }
   const plainResponse = await fetch(url);
   if (!plainResponse.ok) {

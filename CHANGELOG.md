@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.
 
 ### Fixed
+- **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.
 - **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).
 - **Android**: bundled adhan URLs no longer get a double `public/` prefix, so the selected muezzin actually plays.
 - **Android**: honour `SCHEDULE_EXACT_ALARM` correctly and upgrade inexact alarms when permission is granted.
