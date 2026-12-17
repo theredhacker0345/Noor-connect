@@ -3,8 +3,7 @@ import { appAttest } from './app-attest';
 
 export const NASHEED_CDN = 'https://noor-nasheed-cdn.arifubaid0345.workers.dev';
 const CATALOG_URL = `${NASHEED_CDN}/api/v1/catalog`;
-const TOKEN_KEY = 'noor-nasheed-client-token';
-const TOKEN_EXPIRES_KEY = 'noor-nasheed-client-token-exp';
+const PROOF_KEY = 'noor-nasheed-proof';
 
 export interface CatalogTrack {
   id: string;
@@ -44,11 +43,24 @@ function fallback(message: string | null = null): CatalogResult {
   };
 }
 
-async function getClientToken(): Promise<string | null> {
+interface AttestationProof {
+  chain: string[];
+  nonce: string;
+  expiresAt: number;
+}
+
+/**
+ * Get a reusable attestation proof. The Worker verifies the chain against the
+ * public F-Droid signing certificate on each catalog/stream request, so no
+ * server-side signing secret is involved.
+ */
+async function getAttestationProof(): Promise<AttestationProof | null> {
   try {
-    const cached = localStorage.getItem(TOKEN_KEY);
-    const expires = Number(localStorage.getItem(TOKEN_EXPIRES_KEY) || 0);
-    if (cached && expires > Date.now()) return cached;
+    const cached = localStorage.getItem(PROOF_KEY);
+    if (cached) {
+      const proof = JSON.parse(cached) as AttestationProof;
+      if (proof.expiresAt > Date.now() && Array.isArray(proof.chain) && proof.chain.length && proof.nonce) return proof;
+    }
 
     const nonceRes = await fetch(`${NASHEED_CDN}/api/v1/nonce`);
     if (!nonceRes.ok) return null;
@@ -65,22 +77,37 @@ async function getClientToken(): Promise<string | null> {
     });
     if (!res.ok) return null;
     const data = await res.json();
-    if (typeof data.token !== 'string') return null;
-    localStorage.setItem(TOKEN_KEY, data.token);
-    localStorage.setItem(TOKEN_EXPIRES_KEY, String(Date.now() + (data.expiresIn ?? 21600) * 1000 - 60000));
-    return data.token;
+    if (!Array.isArray(data.chain) || typeof data.nonce !== 'string') return null;
+    const proof: AttestationProof = {
+      chain: data.chain,
+      nonce: data.nonce,
+      expiresAt: Date.now() + (data.expiresIn ?? 21600) * 1000 - 60000,
+    };
+    localStorage.setItem(PROOF_KEY, JSON.stringify(proof));
+    return proof;
   } catch (error) {
     console.warn('[nasheed-catalog] attestation unavailable', error);
     return null;
   }
 }
 
+/** Attach the proof to catalog/stream URLs (audio elements cannot send headers). */
+function proofParams(proof: AttestationProof | null): URLSearchParams {
+  const params = new URLSearchParams();
+  if (proof) {
+    params.set('c', btoa(JSON.stringify(proof.chain)));
+    params.set('n', proof.nonce);
+  }
+  return params;
+}
+
 /** Fetches the signed catalog; falls back to the bundled list when offline. */
 export async function loadNasheedCatalog(): Promise<CatalogResult> {
   try {
-    const token = await getClientToken();
-    const url = token ? `${CATALOG_URL}?a=${encodeURIComponent(token)}` : CATALOG_URL;
-    const res = await fetch(url, { headers: token ? { 'x-noor-client': token } : {} });
+    const proof = await getAttestationProof();
+    const params = proofParams(proof);
+    const url = params.toString() ? `${CATALOG_URL}?${params}` : CATALOG_URL;
+    const res = await fetch(url);
 
     if (!res.ok) {
       const body = await res.json().catch(() => ({} as { message?: string; error?: string }));

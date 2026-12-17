@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.
+- Nasheed protection now works **without Cloudflare secrets**: the Worker pins the public F-Droid signing-certificate digest and verifies the Android attestation proof on each catalog/stream request.
 
 ### Fixed
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.
