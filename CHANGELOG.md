@@ -19,6 +19,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Nasheed library and now-playing player restyled with an Apple Music-inspired gradient layout, artwork tiles and segmented controls.
 
 ### Fixed
+- **Web/PWA**: removed the broken `manifest.json` link — VitePWA already emits `manifest.webmanifest`, so the browser no longer reports a manifest syntax error.
+- **Nasheeds**: stream URLs now fetch the actual track file instead of the virtual API path, fixing `502 Bad Gateway` on `/api/v1/stream/:id`.
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.
 - **Nasheeds**: server-side 503 details (e.g. a missing Cloudflare secret) are replaced with a friendly "temporarily unavailable" notice instead of being shown verbatim.
 - **Android**: keep the WebView data directory stable across upgrades (localStorage no longer disappears after an update).
