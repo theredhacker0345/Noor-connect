@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 - **Quran audio**: when a surah finishes, the global player now continues to the next surah available for the selected reciter (repeat still loops the current surah; the final surah stops).
+- **Location**: a saved city or GPS location no longer expires after 24 hours and jumps to a timezone guess (often Mecca); only a timezone-derived default can be replaced by GPS.
 - **Web/PWA**: removed the broken `manifest.json` link — VitePWA already emits `manifest.webmanifest`, so the browser no longer reports a manifest syntax error.
 - **Nasheeds**: stream URLs now fetch the actual track file instead of the virtual API path, fixing `502 Bad Gateway` on `/api/v1/stream/:id`.
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.

@@ -206,17 +206,14 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
       return locationData;
     }
 
-    if (!locationData.timestamp) {
+    // A saved city/GPS location stays valid until the user changes it — never
+    // silently expire it after 24h and jump to a timezone guess (often Mecca).
+    // Only a timezone-derived default may be reconsidered once GPS is available.
+    if (locationData.source === 'default') {
       return null;
     }
 
-    const storedTime = new Date(locationData.timestamp);
-    if (Number.isNaN(storedTime.getTime())) {
-      return null;
-    }
-
-    const hoursDiff = (Date.now() - storedTime.getTime()) / (1000 * 60 * 60);
-    return hoursDiff < 24 ? locationData : null;
+    return locationData;
   }, [readStoredLocation]);
 
   // Save location to localStorage
