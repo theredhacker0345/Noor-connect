@@ -1,6 +1,6 @@
 # 🌙 Noor Connect - Your Ultimate Islamic Companion
 
-**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.0 | **Privacy-First** | **No Copyright Nasheed Partner**
+**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.1 | **Privacy-First** | **No Copyright Nasheed Partner**
 
 **Noor Connect** is a comprehensive, privacy-focused Islamic application built as a hybrid Progressive Web App (PWA) with native mobile capabilities. It offers a complete Islamic toolkit without compromising your privacy — no tracking, no analytics, all data stays on your device.
 
@@ -20,20 +20,15 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 
 ---
 
-## 🆕 What's New in v2.7.0
+## 🆕 What's New in v2.7.1
 
-### 🎵 Nasheed access now protected
-- **Official app only**: the 400 nasheeds are streamed through short-lived signed links from an edge worker instead of permanent public MP3 URLs. A request must first prove it comes from the official, F-Droid-signed Noor Connect APK using Android hardware key attestation — a fork or an old build cannot obtain a stream token.
-- **Clear fallback, not a silent failure**: on devices where that check is impossible (no Google Play services), the app explains why and shows that nasheed access is rate limited, with a link to install the latest Noor Connect from F-Droid.
-- **Instant seeking**: the edge now honours HTTP `Range` requests with real `206` responses and immutable caching, so scrubbing no longer re-downloads a whole track.
-- **Licence respected**: the NCN Community License allows Noor Connect only. Legacy bare URLs are retired with a spoken notice directing other clients to the official app.
-
-### 🌍 Full translation pass
-- The **Hadith reading experience**, Qibla compass, Quran progress, prayer statistics, Qaza, Zakat, Ramadan mode, Quran Radio/Audio, Nasheeds, Live streams, Media Statistics, Islamic Remedies and more now follow the selected app language in all 9 locales.
-- **Simplified Chinese** religious terms were corrected and the **RTL dashboard clock** now renders correctly in Arabic and Urdu.
-- **Ramadan Mode** now has a one-time "Set up my Ramadan plan" button that appears only the day before Ramadan, plus a dedicated Laylat al-Qadr panel for the last ten nights and a Hijri date that always resolves offline.
-- **Offline data is Brotli-compressed** (~15 MB smaller APK) with a tiny WASM decoder — no quality or offline features were removed.
-- **GitLab CI** builds the PWA, F-Droid APK and Linux .deb in the cloud on every main-branch push and tag.
+- **Quran audio continues automatically**: when a surah finishes, the global player moves to the next surah available for the selected reciter instead of stopping. Repeat still loops the current surah.
+- **Your location stays put**: a saved city or GPS location no longer expires after 24 hours and jumps to a timezone guess (often Mecca).
+- **Nasheed protection without secrets**: the edge Worker verifies Android hardware attestation against the public F-Droid signing certificate on each request — no Cloudflare secrets to configure.
+- **Apple Music-inspired nasheeds**: redesigned library, centered now-playing artwork, paginated track list for faster loading, and a **Contribute resources** page in Settings.
+- **More hadiths**: five additional authenticated collections (Sahih Ibn Hibban, Sahih Ibn Khuzaymah, Silsilah Sahihah, Sunan ad-Daraqutni, Sunan Sa'id ibn Mansur) — **21 collections / 77,028 hadiths**, with visible Tohed attribution and preserved grading credits.
+- **Web fixes**: valid PWA manifest, working HTTP `Range` streams (`206`) on the nasheed CDN, and hadith books that no longer hang when a CDN serves `.br` assets with a `Content-Encoding` header.
+- **Platform & CI**: GitLab CI builds the PWA, F-Droid APK and Linux packages (`.deb`, `.AppImage`) in the cloud; offline data stays Brotli-compressed with no quality or offline features removed.
 
 ## 🗂️ Feature Index
 
@@ -457,6 +452,7 @@ Download them from each job's artifact button, or the `expose_as` links on the p
 | **Haris** | Feedback | Sri Lanka 🇱🇰 |
 | **Ibrahim Bn Tariq** | Feedback | Egypt 🇪🇬 |
 | **Daniel** | Found & reported the Android alarm-crash loop and the status-bar overlap bugs | — 🐛 |
+| **A Sister from Indonesia living in Russia** | Found & reported the Quran audio stopping at surah end and the location jumping to Mecca bugs | 🇮🇩 → 🇷🇺 🐛 |
 
 ## 🤝 Contributing
 

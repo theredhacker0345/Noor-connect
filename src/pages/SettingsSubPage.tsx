@@ -996,6 +996,18 @@ const SettingsSubPage: React.FC = () => {
                   </div>
                   <span className="text-xs font-medium text-amber-600 dark:text-amber-400">{t('feedbackBadge')}</span>
                 </div>
+                <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-rose-400 dark:hover:border-rose-500 transition-all">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center text-white font-bold text-sm shrink-0">
+                      AS
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-slate-900 dark:text-slate-100" dir="auto">A Sister from Indonesia living in Russia</p>
+                      <p className="text-xs text-slate-400" dir="auto">{t('feedbackSisterBugs')} · 🇮🇩 → 🇷🇺</p>
+                    </div>
+                  </div>
+                  <span className="text-xs font-medium text-rose-600 dark:text-rose-400 shrink-0">{t('feedbackBadge')}</span>
+                </div>
               </div>
             </Card>
 

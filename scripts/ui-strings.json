@@ -4189,5 +4189,16 @@
     "ko": "기여자는 앱과 문서에 이름이 적힙니다.",
     "tr": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir.",
     "zh": "贡献者会在应用和文档中署名。"
+  },
+  "feedbackSisterBugs": {
+    "en": "Found Quran audio stopping at surah end & location resetting to Mecca",
+    "ar": "اكتشفت توقف تلاوة القرآن عند نهاية السورة وإعادة ضبط الموقع إلى مكة",
+    "ur": "قرآن کی آواز سورہ کے اختتام پر رک جانا اور مقام مکہ میں بدل جانا دریافت کیا",
+    "bn": "সূরার শেষে কুরআন অডিও থেমে যাওয়া ও অবস্থান মক্কায় ফিরে যাওয়া খুঁজে পান",
+    "ru": "Обнаружила остановку аудио Корана в конце суры и сброс геолокации на Мекку",
+    "fr": "A signalé l’arrêt du Coran audio en fin de sourate et le retour de la localisation à La Mecque",
+    "ko": "수라 끝에서 꾸란 오디오가 멈추고 위치가 메카로 초기화되는 오류를 발견",
+    "tr": "Sure sonunda Kur’an sesinin durmasını ve konumun Mekke’ye dönmesini bildirdi",
+    "zh": "发现古兰经音频在章末停止、位置自动跳回麦加"
   }
 }

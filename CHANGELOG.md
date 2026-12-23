@@ -6,12 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## [Unreleased]
+## [2.7.1] - 2026-12-23
 
 ### Added
 - Five authenticated Sunni hadith collections: Sahih Ibn Hibban (7,491), Sahih Ibn Khuzaymah (3,599), Silsilah Sahihah (4,518), Sunan ad-Daraqutni (4,859) and Sunan Sa'id ibn Mansur (4,173). **21 collections / 77,028 hadiths** total.
 - Visible Tohed attribution in the About screen and documentation; grading attributions preserved.
 - **Contribute resources** section in Settings so nasheed creators, translators and supporters can contact the team.
+- Simplified Chinese locale (9 languages total) with fully synced keys; Vitest unit tests for Hijri math, prayer times, non-repeating pickers and the Hadith MinHash core.
 
 ### Changed
 - Hadith Verifier index rebuilt: **77,028 hadiths** across 21 collections. All counts in the UI, locales, store listings and docs now derive from the shipped data.
@@ -19,8 +20,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Nasheed library and now-playing player restyled with an Apple Music-inspired gradient layout, artwork tiles and segmented controls. The now-playing artwork is centered, and the library mounts 80 tracks at a time with a Load More button to keep the DOM small.
 
 ### Fixed
-- **Quran audio**: when a surah finishes, the global player now continues to the next surah available for the selected reciter (repeat still loops the current surah; the final surah stops).
-- **Location**: a saved city or GPS location no longer expires after 24 hours and jumps to a timezone guess (often Mecca); only a timezone-derived default can be replaced by GPS.
+- **Quran audio** (found & reported by A Sister from Indonesia living in Russia): when a surah finishes, the global player now continues to the next surah available for the selected reciter (repeat still loops the current surah; the final surah stops).
+- **Location** (found & reported by A Sister from Indonesia living in Russia): a saved city or GPS location no longer expires after 24 hours and jumps to a timezone guess (often Mecca); only a timezone-derived default can be replaced by GPS.
 - **Web/PWA**: removed the broken `manifest.json` link — VitePWA already emits `manifest.webmanifest`, so the browser no longer reports a manifest syntax error.
 - **Nasheeds**: stream URLs now fetch the actual track file instead of the virtual API path, fixing `502 Bad Gateway` on `/api/v1/stream/:id`.
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.
@@ -32,10 +33,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **Service worker**: validate message sources and restrict notification clicks to same-origin URLs.
 - **Security**: remove the public client-side Islamic API key; disable OS cloud backup of app data.
 - **Build**: fix all TypeScript errors, remove dead code and broken scripts, make CI typechecking/testing/auditing effective.
-
-### Added
-- Simplified Chinese locale (9 languages total) with fully synced keys.
-- Vitest unit tests for Hijri math, prayer times, non-repeating pickers and the Hadith MinHash core.
 
 ## [2.7.0] - 2026-12-09
 

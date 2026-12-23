@@ -31,6 +31,17 @@ const STORAGE_KEYS = {
 // Changelog data - ordered from newest to oldest
 export const CHANGELOG_DATA: VersionChangelog[] = [
   {
+    version: '2.7.1',
+    date: '2026-12-23',
+    title: 'Quran auto-advance, stable location & simpler nasheed protection',
+    changes: [
+      { type: 'fix', description: 'Quran audio now continues automatically to the next surah when one ends (reported by A Sister from Indonesia living in Russia). Repeat still loops the current surah.' },
+      { type: 'fix', description: 'Your saved city or GPS location no longer expires after a day and jumps to Mecca (reported by A Sister from Indonesia living in Russia).' },
+      { type: 'security', description: 'Nasheed protection now verifies Android attestation against the public F-Droid signing certificate — no Cloudflare secrets required.' },
+      { type: 'feature', description: 'Apple Music-inspired nasheed library and player, a Contribute resources page in Settings, and faster web loading with a valid PWA manifest.' },
+    ],
+  },
+  {
     version: '2.7.0',
     date: '2026-12-09',
     title: 'Nasheed access protection & full translation pass',

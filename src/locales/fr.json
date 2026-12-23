@@ -1668,5 +1668,6 @@
   "contributeTranslations": "Traductions",
   "contributeDevelopment": "Code et documentation",
   "contributeCta": "Contacter l'équipe",
-  "contributeCredit": "Les contributeurs sont cités dans l’application et la documentation."
+  "contributeCredit": "Les contributeurs sont cités dans l’application et la documentation.",
+  "feedbackSisterBugs": "A signalé l’arrêt du Coran audio en fin de sourate et le retour de la localisation à La Mecque"
 }

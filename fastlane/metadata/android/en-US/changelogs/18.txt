@@ -1,0 +1,1 @@
+FIXED: Quran recitation now continues to the next surah automatically, and your saved city/GPS location no longer resets to Mecca after a day (both reported by A Sister from Indonesia living in Russia). Also: nasheed protection without Cloudflare secrets, a new Apple Music-inspired player, a Contribute resources page, and faster web loading.

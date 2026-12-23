@@ -1,0 +1,1 @@
+Corrections : la récitation du Coran passe automatiquement à la sourate suivante, et votre ville/GPS ne revient plus à La Mecque après un jour (deux bugs signalés par une sœur d’Indonésie vivant en Russie). Aussi : protection des nashids sans secret Cloudflare, nouveau lecteur inspiré d’Apple Music, page « Contribuer » et chargement web plus rapide.
