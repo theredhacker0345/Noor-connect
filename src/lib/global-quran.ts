@@ -141,6 +141,15 @@ export const useGlobalQuran = () => {
     };
 };
 
+/** Next surah a reciter can play after `current`, or null at the end. */
+export function nextAvailableSurah(current: number, surahList?: number[]): number | null {
+    const MAX_SURAHS = 114;
+    const available = surahList?.length
+        ? [...new Set(surahList)].sort((a, b) => a - b)
+        : Array.from({ length: MAX_SURAHS }, (_, i) => i + 1);
+    return available.find(n => n > current) ?? null;
+}
+
 // Direct Audio Ref Access
 let globalAudioRef: HTMLAudioElement | null = null;
 export const getGlobalQuranAudioRef = () => globalAudioRef;

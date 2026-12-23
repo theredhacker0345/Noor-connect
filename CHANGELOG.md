@@ -19,6 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Nasheed library and now-playing player restyled with an Apple Music-inspired gradient layout, artwork tiles and segmented controls. The now-playing artwork is centered, and the library mounts 80 tracks at a time with a Load More button to keep the DOM small.
 
 ### Fixed
+- **Quran audio**: when a surah finishes, the global player now continues to the next surah available for the selected reciter (repeat still loops the current surah; the final surah stops).
 - **Web/PWA**: removed the broken `manifest.json` link — VitePWA already emits `manifest.webmanifest`, so the browser no longer reports a manifest syntax error.
 - **Nasheeds**: stream URLs now fetch the actual track file instead of the virtual API path, fixing `502 Bad Gateway` on `/api/v1/stream/:id`.
 - **Web/PWA**: hadith books no longer stay on "Loading..." when a CDN serves pre-compressed `.br` files with a `Content-Encoding: br` header. The loader now verifies the bytes instead of trusting the header, and the CSP permits the Brotli WASM decoder.

@@ -8,7 +8,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from ".
 import { Slider } from "./ui/slider";
 import { androidAudioHelper } from "@/lib/android-audio-helper";
 import { useGlobalRadio } from "@/lib/global-radio"; // To pause radio
-import { useGlobalQuran, setGlobalQuranAudioRef, Reciter } from "@/lib/global-quran";
+import { useGlobalQuran, quranActions, nextAvailableSurah, setGlobalQuranAudioRef, Reciter } from "@/lib/global-quran";
+import { getSurahInfo } from "@/lib/quran-service";
 import { downloadManager } from "@/lib/download-manager";
 
 const formatTime = (time: number): string => {
@@ -35,6 +36,14 @@ export function GlobalQuranPlayer() {
     // stale closure read the initial false forever, silently breaking repeat.
     const isRepeatingRef = useRef(false);
     useEffect(() => { isRepeatingRef.current = isRepeating; }, [isRepeating]);
+    // Refs for the once-registered `ended` listener so it always sees the
+    // current surah/reciter rather than the initial values.
+    const surahNumberRef = useRef(surahNumber);
+    const reciterRef = useRef(reciter);
+    useEffect(() => {
+        surahNumberRef.current = surahNumber;
+        reciterRef.current = reciter;
+    }, [surahNumber, reciter]);
     // Local seek position drives the slider + time labels at full update rate
     // WITHOUT touching the global store (which notifies every useGlobalQuran
     // consumer and writes localStorage). Global progress is pushed at ~1Hz.
@@ -179,9 +188,21 @@ export function GlobalQuranPlayer() {
             if (isRepeatingRef.current) {
                 audio.currentTime = 0;
                 audio.play().catch(() => {});
+                return;
+            }
+
+            const current = surahNumberRef.current;
+            const activeReciter = reciterRef.current;
+            const next = current != null
+                ? nextAvailableSurah(current, activeReciter?.surahList)
+                : null;
+
+            setSeekValue(0);
+            if (next != null && activeReciter) {
+                const info = getSurahInfo(next);
+                quranActions.playSurah(next, info?.englishName || `Surah ${next}`, activeReciter);
             } else {
-                setSeekValue(0);
-                updateState({ isPlaying: false, progress: 0 });
+                quranActions.updateState({ isPlaying: false, progress: 0 });
             }
         };
         const handleCanPlay = () => setIsAudioLoading(false);
