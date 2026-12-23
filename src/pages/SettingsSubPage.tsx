@@ -1003,7 +1003,7 @@ const SettingsSubPage: React.FC = () => {
                     </div>
                     <div className="min-w-0">
                       <p className="text-sm font-semibold text-slate-900 dark:text-slate-100" dir="auto">A Sister from Indonesia living in Russia</p>
-                      <p className="text-xs text-slate-400" dir="auto">{t('feedbackSisterBugs')} · 🇮🇩 → 🇷🇺</p>
+                      <p className="text-xs text-slate-400">{t('feedbackBugReports')}</p>
                     </div>
                   </div>
                   <span className="text-xs font-medium text-rose-600 dark:text-rose-400 shrink-0">{t('feedbackBadge')}</span>
