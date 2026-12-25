@@ -40,6 +40,8 @@ bun.lockb
 
 # Android
 android/app/noorconnectjks
+android/app/build/
+android/.gradle/
 
 # Build artifacts
 dist/
