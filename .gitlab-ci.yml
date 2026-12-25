@@ -125,7 +125,7 @@ build:apk:
     - 'mkdir -p dist-apk'
     - 'VERSION=$(node -p "require(\"./package.json\").version")'
     - 'UNSIGNED=$(find android/app/build/outputs/apk/foss/release -name "*unsigned.apk" -type f | head -n 1)'
-    - 'SIGNED=$(find android/app/build/outputs/apk/foss/release -name "*signed.apk" -type f | head -n 1)'
+    - 'SIGNED=$(find android/app/build/outputs/apk/foss/release -name "*signed.apk" ! -name "*unsigned.apk" -type f | head -n 1)'
     - |
       if [ -n "$SIGNED" ]; then
         cp "$SIGNED" "dist-apk/Noor-Connect-v${VERSION}-foss.apk"
@@ -138,6 +138,9 @@ build:apk:
         rm -f dist-apk/aligned.apk
       fi
     - 'cp "dist-apk/Noor-Connect-v${VERSION}-foss.apk" dist-apk/Noor-Connect-foss.apk'
+    # Fail the job if the published APK is not aligned and verifiably signed.
+    - '"$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/zipalign" -c -p 4 dist-apk/Noor-Connect-foss.apk'
+    - '"$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/apksigner" verify --verbose --print-certs dist-apk/Noor-Connect-foss.apk'
     - 'echo "APK: dist-apk/Noor-Connect-v${VERSION}-foss.apk"'
   artifacts:
     name: "noor-connect-apk-$CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA"

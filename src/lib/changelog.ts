@@ -37,6 +37,7 @@ export const CHANGELOG_DATA: VersionChangelog[] = [
     changes: [
       { type: 'fix', description: 'Quran audio now continues automatically to the next surah when one ends (reported by A Sister from Indonesia living in Russia). Repeat still loops the current surah.' },
       { type: 'fix', description: 'Your saved city or GPS location no longer expires after a day and jumps to Mecca (reported by A Sister from Indonesia living in Russia).' },
+      { type: 'fix', description: 'The APK downloaded from GitLab is now properly zipaligned and signed so Android installs it (F-Droid builds were unaffected).' },
       { type: 'security', description: 'Nasheed protection now verifies Android attestation against the public F-Droid signing certificate — no Cloudflare secrets required.' },
       { type: 'feature', description: 'Apple Music-inspired nasheed library and player, a Contribute resources page in Settings, and faster web loading with a valid PWA manifest.' },
     ],
