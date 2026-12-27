@@ -122,20 +122,27 @@ async function readBinaryWithProgress(
  */
 export async function loadPackagedBinary(
   url: string,
-  onProgress?: (pct: number) => void
+  onProgress?: (pct: number) => void,
+  expectedByteLength?: number
 ): Promise<ArrayBuffer> {
   const compressedResponse = await fetch(`${url}.br`);
-  if (compressedResponse.ok) {
+  if (compressedResponse.ok && !compressedResponse.headers.get("content-type")?.includes("text/html")) {
     const bytes = new Uint8Array(await readBinaryWithProgress(compressedResponse, onProgress));
-    // As above, the Content-Encoding header is not reliable on static *.br
-    // assets. Decode by inspection and fall back to the raw body.
+    // Some servers auto-decompress *.br, others serve raw Brotli bytes with a
+    // Content-Encoding header. Try both and prefer the expected size when known
+    // (e.g. the hadith MinHash index).
+    const candidates: ArrayBuffer[] = [bytes.buffer];
     try {
       const decoded = await decodeBrotli(bytes);
-      if (decoded.length) return decoded.buffer;
+      if (decoded.length) candidates.unshift(decoded.buffer);
     } catch {
       // Already decoded by the server, or the decoder is unavailable.
     }
-    return bytes.buffer;
+    if (expectedByteLength) {
+      const exact = candidates.find(c => c.byteLength === expectedByteLength);
+      if (exact) return exact;
+    }
+    return candidates[0];
   }
   const plainResponse = await fetch(url);
   if (!plainResponse.ok) {

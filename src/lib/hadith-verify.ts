@@ -13,7 +13,7 @@
  */
 
 import { SIGNATURE_LENGTH, normalizeArabic, normalizeEnglish, shingles, minhashSignature, signatureSimilarity } from "../../scripts/hadith-verify-core.mjs";
-import { loadGzippedJson, loadPackagedBinary } from "./gzip-loader";
+import { loadPackagedBinary, loadPackagedJson } from "./gzip-loader";
 
 export interface HadithVerifyMatch {
   collection: string;
@@ -68,10 +68,12 @@ export function loadEnglishIndex(onProgress?: (pct: number) => void): Promise<vo
   if (enIndexPromise) return enIndexPromise;
 
   enIndexPromise = (async () => {
-    const [binBuf, manifest] = await Promise.all([
-      loadPackagedBinary("/data/hadith-index-en.bin", onProgress),
-      loadGzippedJson<ManifestEntry[]>("/data/hadith-index-en-manifest.json.gz"),
-    ]);
+    const manifest = await loadPackagedJson<ManifestEntry[]>("/data/hadith-index-en-manifest.json");
+    const binBuf = await loadPackagedBinary(
+      "/data/hadith-index-en.bin",
+      onProgress,
+      manifest.length * SIGNATURE_LENGTH * 4
+    );
     const bin = new Uint32Array(binBuf);
     const expected = manifest.length * SIGNATURE_LENGTH;
     if (bin.length !== expected) {
@@ -90,10 +92,12 @@ export function loadVerifierIndex(onProgress?: (pct: number) => void): Promise<v
   if (indexPromise) return indexPromise;
 
   indexPromise = (async () => {
-    const [binBuf, manifest] = await Promise.all([
-      loadPackagedBinary("/data/hadith-index.bin", onProgress),
-      loadGzippedJson<ManifestEntry[]>("/data/hadith-index-manifest.json.gz"),
-    ]);
+    const manifest = await loadPackagedJson<ManifestEntry[]>("/data/hadith-index-manifest.json");
+    const binBuf = await loadPackagedBinary(
+      "/data/hadith-index.bin",
+      onProgress,
+      manifest.length * SIGNATURE_LENGTH * 4
+    );
     const bin = new Uint32Array(binBuf);
     const expected = manifest.length * SIGNATURE_LENGTH;
     if (bin.length !== expected) {
