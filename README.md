@@ -29,6 +29,7 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **More hadiths**: five additional authenticated collections (Sahih Ibn Hibban, Sahih Ibn Khuzaymah, Silsilah Sahihah, Sunan ad-Daraqutni, Sunan Sa'id ibn Mansur) — **21 collections / 77,028 hadiths**, with visible Tohed attribution and preserved grading credits.
 - **Web fixes**: valid PWA manifest, working HTTP `Range` streams (`206`) on the nasheed CDN, and hadith books that no longer hang when a CDN serves `.br` assets with a `Content-Encoding` header.
 - **Platform & CI**: GitLab CI builds the PWA, F-Droid APK and Linux packages (`.deb`, `.AppImage`) in the cloud; the downloadable GitLab APK is now zipaligned and test-signed with CI verification. Offline data stays Brotli-compressed with no quality or offline features removed.
+- **Hadith Verifier**: fixed the "Could not verify" error in the APK — offline index manifests now load in any packaged format.
 
 ## 🗂️ Feature Index
 
