@@ -610,5 +610,5 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - **[No Copyright Nasheed](https://nocopyrightnasheed.com/)** — the 400-track nasheed catalog under the NCN Community License.
 - **[Tohed](https://en.tohed.com)** — hadith text, translations and gradings.
-- **A Sister from Indonesia living in Russia** — Quran audio auto-advance and location persistence bug reports.
+
 - All contributors and translators listed in the in-app *About* screen.
