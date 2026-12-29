@@ -49,6 +49,10 @@ export function GlobalQuranPlayer() {
     // consumer and writes localStorage). Global progress is pushed at ~1Hz.
     const [seekValue, setSeekValue] = useState(0);
     const lastProgressPushRef = useRef(0);
+    const objectUrlRef = useRef<{ key: string; url: string } | null>(null);
+    useEffect(() => () => {
+        if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current.url);
+    }, []);
 
     // Use shared reciter hook
     const { reciters, isLoading: isReciterLoading, error: fetchError } = useReciters();
@@ -98,7 +102,14 @@ export function GlobalQuranPlayer() {
             try {
                 const blob = await downloadManager.getSurah(reciter.id, surahNumber);
                 if (blob) {
-                    sourceUrl = URL.createObjectURL(blob);
+                    const key = `${reciter.id}:${surahNumber}`;
+                    if (objectUrlRef.current?.key === key) {
+                        sourceUrl = objectUrlRef.current.url;
+                    } else {
+                        if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current.url);
+                        sourceUrl = URL.createObjectURL(blob);
+                        objectUrlRef.current = { key, url: sourceUrl };
+                    }
                     console.log(`Playing from Offline Cache: ${surahNumber}`);
                 } else {
                     const paddedSurah = surahNumber.toString().padStart(3, '0');
@@ -127,7 +138,7 @@ export function GlobalQuranPlayer() {
         };
 
         loadAudio();
-    }, [surahNumber, reciter?.id, isPlaying]); // Depend on ID to trigger change
+    }, [surahNumber, reciter?.id]); // Reload only on surah/reciter change; play/pause is handled separately
 
     // Sync the local seek display whenever a new track is loaded (new surah
     // starts at 0, same-surah resume restores the persisted position).

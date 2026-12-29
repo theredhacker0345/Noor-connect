@@ -69,6 +69,17 @@ export function GlobalRadioPlayer() {
   const playPromiseRef = useRef<Promise<void> | null>(null);
   const isTransitioning = useRef(false);
   const debounceTimerRef = useRef<NodeJS.Timeout | null>(null);
+  const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const activeStationRef = useRef<string | number | undefined>(globalRadio.currentStation?.id);
+  const isPlayingRef = useRef(globalRadio.isPlaying);
+  const retryCountRef = useRef(0);
+  activeStationRef.current = globalRadio.currentStation?.id;
+  isPlayingRef.current = globalRadio.isPlaying;
+  retryCountRef.current = retryCount;
+
+  useEffect(() => () => {
+    if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
+  }, []);
 
   // Initialize global audio reference
   const destroyHls = () => {
@@ -150,7 +161,7 @@ export function GlobalRadioPlayer() {
         // Ignore cleanup errors
       }
     };
-  }, [globalRadio.currentStation, globalRadio.isPlaying, globalRadio]);
+  }, [globalRadio.currentStation, globalRadio.isPlaying]);
 
   // Handle audio element events
   useEffect(() => {
@@ -159,13 +170,24 @@ export function GlobalRadioPlayer() {
 
     const handlePlaying = () => {
       isTransitioning.current = false;
-      globalRadio.updateRadioState({ isPlaying: true, sessionStartTime: Date.now() });
+      const statePatch: Parameters<typeof globalRadio.updateRadioState>[0] = { isPlaying: true };
+      if (!globalRadio.sessionStartTime) {
+        statePatch.sessionStartTime = Date.now();
+      } else {
+        const elapsed = Math.max(0, Math.floor((Date.now() - globalRadio.sessionStartTime) / 1000));
+        statePatch.accumulatedTime = globalRadio.accumulatedTime + elapsed;
+        statePatch.sessionStartTime = null;
+      }
+      globalRadio.updateRadioState(statePatch);
       setIsLoading(false);
       setRetryCount(0); // Reset retry count on success
     };
 
     const handlePause = () => {
+      const wasTransitioning = isTransitioning.current;
       isTransitioning.current = false;
+      // Programmatic pause during station switch/close is not a listening stop.
+      if (wasTransitioning) return;
 
       // Calculate additional time before updating state
       const additionalTime = globalRadio.sessionStartTime
@@ -221,31 +243,32 @@ export function GlobalRadioPlayer() {
         console.log(`Retrying playback... Attempt ${retryCount + 1}/${MAX_RETRIES}`);
         setRetryCount(prev => prev + 1);
 
-        // Brief delay before retrying
-        setTimeout(() => {
-          if (globalRadio.isPlaying && globalRadio.currentStation) {
-            const currentUrl = audioElem.src.split('?')[0];
-            
-            // Try different formats on retry
-            let retryUrl = currentUrl;
-            if (retryCount === 0) {
-              // First retry: try adding format extension
-              if (!currentUrl.includes('.mp3') && !currentUrl.includes('.aac') && !currentUrl.includes('.m3u8')) {
-                retryUrl = `${currentUrl}.mp3`;
-              }
-            } else if (retryCount === 1) {
-              // Second retry: try with cache buster
-              retryUrl = `${currentUrl}?cb=${Date.now()}`;
+        // Brief delay before retrying; abort if the station changed or radio stopped.
+        const stationId = activeStationRef.current;
+        const attempt = retryCountRef.current;
+        if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
+        retryTimerRef.current = setTimeout(() => {
+          retryTimerRef.current = null;
+          if (!isPlayingRef.current || activeStationRef.current !== stationId) return;
+          const currentUrl = audioElem.src.split('?')[0];
+
+          // Try different formats on retry
+          let retryUrl = currentUrl;
+          if (attempt === 0) {
+            if (!currentUrl.includes('.mp3') && !currentUrl.includes('.aac') && !currentUrl.includes('.m3u8')) {
+              retryUrl = `${currentUrl}.mp3`;
             }
-            
-            audioElem.src = retryUrl;
-            audioElem.load();
-            audioElem.play().catch(e => {
-              if (e.name !== 'AbortError' && e.name !== 'NotSupportedError') {
-                console.warn('Retry play failed:', e);
-              }
-            });
+          } else if (attempt === 1) {
+            retryUrl = `${currentUrl}?cb=${Date.now()}`;
           }
+
+          audioElem.src = retryUrl;
+          audioElem.load();
+          audioElem.play().catch(e => {
+            if (e.name !== 'AbortError' && e.name !== 'NotSupportedError') {
+              console.warn('Retry play failed:', e);
+            }
+          });
         }, 1500);
         return;
       }
@@ -346,6 +369,10 @@ export function GlobalRadioPlayer() {
         }
 
         try {
+          if (retryTimerRef.current) {
+            clearTimeout(retryTimerRef.current);
+            retryTimerRef.current = null;
+          }
           isTransitioning.current = true;
           audio.pause();
           destroyHls();
