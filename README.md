@@ -344,8 +344,6 @@ A unified backup service (v2.1) consolidates three generations of legacy backup 
 #### Settings and Personalization
 Settings live on a fast `/profile` index page that opens **12 modular, lazy-loaded sub-pages**: Appearance & Theme, Haptics, Personal Information, Prayer Calculation, Prayer Notifications, Adhan, Backup & Restore, Storage & Cache, Privacy & Security, About, Support, and Developer Contact. Each section renders only its own components (no 1,600-line monolith), with a single-pass deferred load that keeps navigation instant. Gender selection (male / female / prefer not to say) drives which features — like Noor Cycle — appear across the app, and everything from time format to animation preference is stored locally.
 
----
-
 ### Quality & Accessibility (v2.7.2)
 
 The 2.7.2 release is the QA-hardening build of 2.7.1, driven by a full hands-on pass over every screen:
