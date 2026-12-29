@@ -35,6 +35,21 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 
 ---
 
+## 📑 Table of Contents
+
+- [🎯 Our Mission](#-our-mission)
+- [🆕 What's New in v2.7.2](#-whats-new-in-v272)
+- [🗂️ Feature Index](#-feature-index)
+- [✨ Features](#-features)
+- [📦 Installation](#-installation)
+- [🏗️ Tech Stack](#-tech-stack)
+- [🔒 Privacy First](#-privacy-first)
+- [🤝 Contributing](#-contributing)
+- [📸 Screenshots](#-screenshots)
+- [📄 License](#-license)
+
+---
+
 ## 🆕 What's New in v2.7.2
 
 > v2.7.2 is the QA-hardening build of v2.7.1: the earlier F-Droid 2.7.1 (versionCode 18) shipped before the hands-on QA pass, so its fixes are delivered in 2.7.2 (versionCode 19).
@@ -52,10 +67,6 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **Web fixes**: valid PWA manifest, working HTTP `Range` streams (`206`) on the nasheed CDN, and hadith books that no longer hang when a CDN serves `.br` assets with a `Content-Encoding` header.
 - **Platform & CI**: GitLab CI builds the PWA, F-Droid APK and Linux packages (`.deb`, `.AppImage`) in the cloud; the downloadable GitLab APK is now zipaligned and test-signed with CI verification. Offline data stays Brotli-compressed with no quality or offline features removed.
 - **Hadith Verifier**: fixed the "Could not verify" error in the APK — offline index manifests now load in any packaged format.
-- **Arabic & Urdu polish**: English titles, dates and descriptions keep their reading order in RTL layouts (Hadith cards, book pages, nasheed mini-player); search icons and back arrows mirror correctly; toggle switches move in the RTL direction.
-- **Accessibility**: play/pause, previous/next, shuffle, repeat, close, mute and ±10 s controls in the nasheed, Quran and radio players now have translated screen-reader labels in all 9 locales.
-- **Player & reader stability**: the nasheed mini-player no longer sticks on "Buffering…" after a pause (and resumes immediately on play); e-books that PDF.js cannot finish loading fall back to the browser's PDF viewer; Hadith collections can be searched by Arabic title.
-- **Dashboard & settings**: the hero clock now follows the selected city's timezone, and settings toggles were redesigned with better contrast.
 
 ## 🗂️ Feature Index
 
@@ -522,3 +533,82 @@ Captured from v2.7.1 (phone layout, 780×1688).
     <td align="center"><img width="240" alt="Nasheeds" src="assets/screenshots/11_nasheeds.png" /><br/><b>Nasheeds</b></td>
   </tr>
 </table>
+
+---
+
+## 📦 Installation
+
+### Android (F-Droid)
+Install from [F-Droid](https://f-droid.org/packages/com.noorconnect.app/) — fully FOSS, no Google Play Services, automatic updates.
+
+### Android (GitLab APK)
+Download the signed `fossRelease` APK from the [latest release](https://gitlab.com/theredhacker0345/Noor-connect/-/releases/v2.7.2) and install (allow "install from unknown sources").
+
+### Linux
+Grab the `.deb` or `.AppImage` from the [latest release](https://gitlab.com/theredhacker0345/Noor-connect/-/releases/v2.7.2):
+```bash
+sudo dpkg -i noor-connect_2.7.2_amd64.deb
+# or run the AppImage directly:
+chmod +x Noor-Connect_2.7.2_amd64.AppImage && ./Noor-Connect_2.7.2_amd64.AppImage
+```
+
+### Web / PWA
+Visit the hosted PWA, or build it yourself:
+```bash
+git clone https://gitlab.com/theredhacker0345/Noor-connect.git
+cd Noor-connect
+npm ci && npm run build
+npx cap sync android   # only if you also want the native Android shell
+```
+
+---
+
+## 🏗️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| UI | React 18, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion |
+| State | React Context, localStorage, Capacitor Preferences |
+| Prayer math | `adhan` (on-device, offline) + Aladhan API fallback |
+| Quran | 604-page Madani Mushaf (WebP), mp3quran.net reciters |
+| Audio | HTML5 `<audio>`, Media Session API, Service Worker caching |
+| Hadith | 21 collections / 77,028 hadiths, MinHash fingerprint verifier |
+| Desktop | Tauri v2 (`.deb`, `.AppImage`, `.tar.gz`) |
+| Mobile | Capacitor v6 (`foss` flavor, no Play Services) |
+| Build | Vite, TypeScript, Vitest, GitLab CI + Sandcovery |
+| i18n | 9 languages (en, ar, ur, bn, ru, fr, ko, tr, zh) with full RTL |
+
+---
+
+## 🔒 Privacy First
+
+- **No tracking, no analytics, no accounts.** All data (prayer records, bookmarks, cycle logs, habits, notes) stays on your device.
+- **No cloud backup** of app data; OS-level backup is disabled.
+- **No Google Play Services** in the `foss` build — F-Droid compliant.
+- **Open source under GPL-3.0-or-later** — audit it yourself.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- 🐛 **Bug reports**: open an issue with device, OS, and reproduction steps.
+- 🌐 **Translations**: all UI strings live in `src/locales/*.json` + `scripts/ui-strings.json` (9 locales, identical keysets).
+- 🎵 **Nasheeds**: see the *Contribute resources* page in Settings or contact the team.
+- 📖 **Code**: PRs to `main` run lint, typecheck, unit tests and a production build in CI.
+
+---
+
+## 📄 License
+
+[GPL-3.0-or-later](LICENSE) — free to use, study, modify and redistribute. Contributions are credited in the app and documentation.
+
+---
+
+## 🙏 Acknowledgements
+
+- **[No Copyright Nasheed](https://nocopyrightnasheed.com/)** — the 400-track nasheed catalog under the NCN Community License.
+- **[Tohed](https://en.tohed.com)** — hadith text, translations and gradings.
+- **A Sister from Indonesia living in Russia** — Quran audio auto-advance and location persistence bug reports.
+- All contributors and translators listed in the in-app *About* screen.
