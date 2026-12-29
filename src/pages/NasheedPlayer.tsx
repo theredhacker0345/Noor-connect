@@ -56,14 +56,18 @@ const TrackRow = memo(function TrackRow({
     track, index, isCurrentTrack, isCurrentlyPlaying, isFav, isCached,
     onPlay, onToggleFav, onDeleteCache,
 }: TrackRowProps) {
+    const { t } = useLanguage();
     return (
         <div
+            role="button"
+            tabIndex={0}
             className={`group flex items-center gap-3 px-2.5 py-2 rounded-2xl cursor-pointer transition-colors ${
                 isCurrentTrack
                     ? 'bg-emerald-500/10 ring-1 ring-emerald-500/25'
                     : 'hover:bg-muted/60 active:opacity-80'
             }`}
             onClick={() => onPlay(track)}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPlay(track); } }}
             // contentVisibility lets browser skip off-screen paint/layout
             style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 68px' }}
         >
@@ -111,7 +115,8 @@ const TrackRow = memo(function TrackRow({
                     <button
                         className="w-8 h-8 rounded-full flex items-center justify-center text-emerald-500 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 transition-colors shrink-0"
                         onClick={(e) => { e.stopPropagation(); onDeleteCache(track.url); }}
-                        title="Remove from offline cache"
+                        title={t('removeFromCache')}
+                        aria-label={t('removeFromCache')}
                     >
                         <CheckCircle2 className="w-3.5 h-3.5 fill-current" />
                     </button>
@@ -123,7 +128,7 @@ const TrackRow = memo(function TrackRow({
                             : 'text-muted-foreground/60 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20'
                     }`}
                     onClick={(e) => { e.stopPropagation(); onToggleFav(track.id); }}
-                    aria-label={isFav ? 'Remove from favorites' : 'Add to favorites'}
+                    aria-label={isFav ? t('removeFromFavorites') : t('addToFavorites')}
                 >
                     <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
                 </button>
@@ -335,10 +340,10 @@ export default function NasheedPlayer() {
 
                     {/* ── Search ─────────────────────────────────────────── */}
                     <div className="relative">
-                        <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
+                        <Search className="absolute start-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
                         <Input
                             placeholder={t('searchNasheeds')}
-                            className="pl-11 h-12 bg-card/80 border-border/60 rounded-full text-[15px] shadow-sm focus-visible:ring-emerald-500/40"
+                            className="ps-11 h-12 bg-card/80 border-border/60 rounded-full text-[15px] shadow-sm focus-visible:ring-emerald-500/40"
                             value={inputValue}
                             onChange={handleSearchChange}
                         />
@@ -355,7 +360,7 @@ export default function NasheedPlayer() {
                                 onClick={handleClearAllCache}
                                 className="text-muted-foreground hover:text-rose-500 transition-colors"
                             >
-                                Clear cache
+                                {t('clearCache')}
                             </button>
                         </div>
                     )}
@@ -387,7 +392,7 @@ export default function NasheedPlayer() {
                                 <button
                                     onClick={clearAuthors}
                                     className="shrink-0 p-1.5 rounded-full bg-muted hover:bg-muted/70 transition-colors"
-                                    aria-label="Clear filter"
+                                    aria-label={t('clearFilters')}
                                 >
                                     <X className="w-3.5 h-3.5 text-muted-foreground" />
                                 </button>
@@ -413,7 +418,7 @@ export default function NasheedPlayer() {
                                     <Icon className={`w-3.5 h-3.5 ${tab.id === 'favorites' && isActive ? 'fill-current' : ''}`} />
                                     <span className="truncate">{tab.label}</span>
                                     {tab.count > 0 && (
-                                        <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${isActive ? 'bg-white/25 text-white' : 'bg-background/70 text-foreground'}`}>
+                                        <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${isActive ? 'bg-emerald-100 text-emerald-800 dark:bg-white/25 dark:text-white' : 'bg-background/70 text-foreground'}`}>
                                             {tab.count > 99 ? '99+' : tab.count}
                                         </span>
                                     )}

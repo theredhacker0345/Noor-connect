@@ -403,7 +403,10 @@ const Profile: React.FC = () => {
                   return (
                     <div
                       key={row.id}
+                      role="button"
+                      tabIndex={0}
                       onClick={() => navigate(row.route)}
+                      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); navigate(row.route); } }}
                       className="group flex items-center justify-between px-4 py-3.5 hover:bg-slate-50/80 dark:hover:bg-slate-800/50 active:bg-slate-100 dark:active:bg-slate-800 transition-all duration-150 cursor-pointer"
                     >
                       <div className="flex items-center gap-3.5 min-w-0 flex-1">
@@ -431,7 +434,7 @@ const Profile: React.FC = () => {
                             </span>
                           ) : null
                         )}
-                        <ChevronRight className="w-4 h-4 text-slate-300 dark:text-slate-600 group-hover:translate-x-0.5 transition-transform" />
+                        <ChevronRight className="w-4 h-4 text-slate-300 dark:text-slate-600 group-hover:translate-x-0.5 rtl:-translate-x-0.5 rtl:rotate-180 transition-transform" />
                       </div>
                     </div>
                   );

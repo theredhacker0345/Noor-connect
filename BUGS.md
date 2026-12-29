@@ -43,6 +43,19 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 
 ---
 
+## Visual / RTL findings (code-level; vision model could not open PNGs)
+
+| # | File:line | Bug | Suggested fix | Status |
+|---|---|---|---|---|
+| V1 | `src/components/BottomNav.tsx` | Nav order not RTL-reversed for Arabic/Urdu; flexbox reverses row automatically but expected Home-centered order isn't enforced. | Reverse `navItems` when `isRTL` or add `flex-row-reverse` on RTL. | Open |
+| V2 | `src/pages/SettingsSubPage.tsx:264-270` | Back button uses physical `-ml-2` and unflipped `ArrowLeft` in RTL. | `rtl:rotate-180` on icon; logical `me-2`/`-ms-2`. | Open |
+| V3 | `src/pages/SettingsSubPage.tsx:999-1010` | 4th contributor card has `gap-3` on both outer and inner flex vs other cards (inconsistent spacing). | Normalize all 4 card classNames. | Open |
+| V4 | `src/pages/Profile.tsx:434` | Chevron hover transform `group-hover:translate-x-0.5` nudges wrong way in RTL. | Add `rtl:-translate-x-0.5`. | Open |
+| V5 | `src/components/GlobalNasheedPlayer.tsx:393-397` | Mini-player seek math measures from `rect.left` always; mirrored seek position in RTL. | Invert percentage when `document.dir === 'rtl'`. | Open |
+| V6 | `src/index.css:322-329` | Global scrollbar hidden; horizontal artist chip row has no scroll affordance. | Thin scrollbar or fade hint on `overflow-x-auto`. | Open |
+
+(Also duplicates H12/M10 above; visual report's "file path mismatch" was a prompt path typo, not a real bug.)
+
 ## Not reproduced (verified in browser)
 
 - **`GlobalQuranPlayer.tsx` detached `<audio>` node on null → active transition** (media audit, claimed CRITICAL): empirically tested close → replay → `ended`; state advanced from surah 1 → 2 correctly. React appears to reuse the `<audio>` element. Keep an eye on it, but no action needed now.

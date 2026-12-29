@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Button } from "./ui/button";
 import { cn } from "@/lib/utils";
 import { goBackOrFallback } from "@/lib/navigation";
+import { useI18n } from "@/hooks/useI18n";
 
 interface AppBarProps {
   title: string;
@@ -22,6 +23,7 @@ export function AppBar({
   className
 }: AppBarProps) {
   const navigate = useNavigate();
+  const { t } = useI18n();
 
   return (
     <header className={cn("sticky top-0 z-40 transition-all duration-300", className)}
@@ -30,11 +32,11 @@ export function AppBar({
       <div className="relative flex items-center h-[56px] px-4 max-w-lg mx-auto">
         {showBack && (
           <button
-            aria-label="Back"
+            aria-label={t("goBack")}
             onClick={() => { if (onBack) { onBack(); } else { goBackOrFallback(navigate, "/dashboard"); } }}
-            className="w-9 h-9 flex items-center justify-center rounded-full transition-all duration-200 active:scale-90 border border-[#C9860A]/20 bg-card mr-3 hover:border-[#C9860A]/40"
+            className="w-9 h-9 flex items-center justify-center rounded-full transition-all duration-200 active:scale-90 border border-[#C9860A]/20 bg-card me-3 hover:border-[#C9860A]/40"
           >
-            <ArrowLeft className="w-4 h-4 text-foreground" />
+            <ArrowLeft className="w-4 h-4 text-foreground rtl:rotate-180" />
           </button>
         )}
 

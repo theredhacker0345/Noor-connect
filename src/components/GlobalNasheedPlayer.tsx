@@ -118,6 +118,11 @@ export function GlobalNasheedPlayer() {
 
         const myGeneration = ++generationRef.current;
         cancelRetry();
+        // Reset UI derived from the previous track before the new one loads.
+        lastStateUpdateRef.current = 0;
+        setSeekValue(0);
+        setDuration(0);
+        if (progressBarRef.current) progressBarRef.current.style.width = '0%';
 
         // Pause first — this resolves any in-flight play() promise as
         // AbortError (which safePlay() silently swallows), preventing the
@@ -393,7 +398,8 @@ export function GlobalNasheedPlayer() {
                             onClick={(e) => {
                                 const rect = e.currentTarget.getBoundingClientRect();
                                 const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
-                                const percentage = x / rect.width;
+                                const isRtl = document.dir === 'rtl' || getComputedStyle(e.currentTarget).direction === 'rtl';
+                                const percentage = isRtl ? 1 - x / rect.width : x / rect.width;
                                 const newTime = percentage * duration;
                                 if (audioRef.current && isFinite(newTime)) {
                                     audioRef.current.currentTime = newTime;

@@ -188,7 +188,7 @@ export default function HadithVerify() {
         await navigator.share({ title: t("verifyTitle"), text: payload });
       } else {
         await navigator.clipboard.writeText(payload);
-        toast({ title: t("verifyCopied") });
+        toast({ title: t("copiedToast") });
       }
     } catch { /* user cancelled */ }
   };
@@ -196,7 +196,7 @@ export default function HadithVerify() {
   const copyCitation = async (m: HadithVerifyMatch) => {
     try {
       await navigator.clipboard.writeText(citationFor(m));
-      toast({ title: t("verifyCopied") });
+      toast({ title: t("copiedToast") });
     } catch { /* ignore */ }
   };
 
@@ -275,10 +275,11 @@ export default function HadithVerify() {
             <Button
               variant="ghost"
               size="icon"
+              aria-label={t("goBack")}
               onClick={() => goBackOrFallback(navigate, "/hadith-collections")}
               className="rounded-full shrink-0"
             >
-              <ArrowLeft className="w-5 h-5" />
+              <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             </Button>
             <div className="flex-1 min-w-0">
               <h1 className="text-2xl font-black text-foreground tracking-tight flex items-center gap-2">

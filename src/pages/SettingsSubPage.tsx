@@ -263,10 +263,10 @@ const SettingsSubPage: React.FC = () => {
         <div className="max-w-md mx-auto flex items-center gap-3">
           <button
             onClick={() => navigate('/profile')}
-            className="p-2 -ml-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-95 transition-all"
+            className="p-2 -ms-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-95 transition-all"
             aria-label={t('goBackToProfile')}
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
           </button>
           <div className="flex-1">
             <h1 className="text-base font-bold text-slate-900 dark:text-slate-100 leading-tight">
@@ -996,8 +996,8 @@ const SettingsSubPage: React.FC = () => {
                   </div>
                   <span className="text-xs font-medium text-amber-600 dark:text-amber-400">{t('feedbackBadge')}</span>
                 </div>
-                <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-rose-400 dark:hover:border-rose-500 transition-all">
-                  <div className="flex items-center gap-3 min-w-0">
+                <div className="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-rose-400 dark:hover:border-rose-500 transition-all">
+                  <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-full bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center text-white font-bold text-sm shrink-0">
                       AS
                     </div>
