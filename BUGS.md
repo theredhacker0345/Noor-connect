@@ -24,6 +24,7 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 | H11 | `src/pages/NasheedPlayer.tsx:415-419` | Active tab count badge uses `bg-white/25 text-white` on a `bg-background` (white in light theme) active tab → count invisible in light mode (regression from our contrast fix). | Theme-aware badge: `bg-emerald-100 text-emerald-700 dark:bg-white/25 dark:text-white`. | Fixed |
 | H12 | `src/pages/NasheedPlayer.tsx:338,341` | Search icon uses physical `left-4` and input `pl-11` → icon/padding on the wrong side in Arabic/Urdu RTL. | Use logical utilities `start-4` / `ps-11`. | Fixed |
 | H13 | `src/components/PremiumDashboard.tsx:108-123,353` | `LiveClock` renders device-local wall clock next to prayer times of a selected city in another timezone (e.g. 15:41 device time beside London's 12:03 Dhuhr), contradicting the "IN 1h 16m" countdown. | Derive the clock from `location.timeZone` via `zonedNowHhmm`. | Fixed |
+| H14 | `src/components/NativePdfViewer.tsx:258-305` | PDF.js `getDocument` promise can stay pending without rejecting (chunked/streamed archive.org PDFs), leaving the reader on "Loading PDF..." forever with no fallback. | Race the document promise with a 25 s timeout, abort the task and fall back to the browser's native PDF viewer. | Fixed |
 
 ---
 

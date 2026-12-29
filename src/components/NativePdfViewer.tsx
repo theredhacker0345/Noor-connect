@@ -32,6 +32,16 @@ interface NativePdfViewerProps {
 
 type ViewerMode = 'loading' | 'pdfjs' | 'iframe' | 'error';
 
+/** Reject after `ms` so a stalled download can't leave the viewer loading forever. */
+const withTimeout = <T,>(promise: Promise<T>, ms: number, label: string): Promise<T> =>
+  new Promise<T>((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(label)), ms);
+    promise.then(
+      (value) => { clearTimeout(timer); resolve(value); },
+      (error) => { clearTimeout(timer); reject(error); }
+    );
+  });
+
 // Module scope (pure function, no props/state).
 // MUST live here: it was previously a `const` defined AFTER the loading/error
 // early-returns inside the component, so calling it from loadPdf() (which the
@@ -212,6 +222,7 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
   }, [isVertical, totalPages]);
 
   const loadPdf = async () => {
+    let loadingTask: any = null;
     try {
       setViewerMode('loading');
       setError(null);
@@ -255,7 +266,7 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
       const lib = await getPdfjsLib();
 
       // Configure PDF.js with proper settings
-      const loadingTask = lib.getDocument({
+      loadingTask = lib.getDocument({
         url: pdfUrl,
         cMapUrl: 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/cmaps/',
         cMapPacked: true,
@@ -267,7 +278,21 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
         disableStream: true,
       });
 
-      const pdf = await loadingTask.promise;
+      // Never hang on a slow/stalled server: pdf.js can leave the promise
+      // pending without rejecting (chunked archive.org URLs, proxy drops).
+      // Fall back to the browser's native PDF viewer instead of an eternal
+      // "Loading PDF..." spinner.
+      let pdf: any;
+      try {
+        pdf = await withTimeout(loadingTask.promise, 25000, 'PDF load timed out');
+      } catch (err: any) {
+        if (err?.message === 'PDF load timed out') {
+          try { loadingTask.destroy(); } catch { /* ignore */ }
+          setViewerMode('iframe');
+          return;
+        }
+        throw err;
+      }
       const savedProgress = getReadingProgress(effectiveProgressKey);
       const initialPage = savedProgress && savedProgress.currentPage >= 1 && savedProgress.currentPage <= pdf.numPages
         ? savedProgress.currentPage
@@ -287,6 +312,14 @@ export default function NativePdfViewer({ url, title, localKey, progressKey, onC
       saveReadingProgress(effectiveProgressKey, initialPage, pdf.numPages);
     } catch (err: any) {
       console.error('Failed to load PDF with pdf.js:', err);
+
+      // Timed out: cancel the in-flight request and let the browser render the
+      // PDF natively (handles large/streamed files pdf.js may stall on).
+      if (err?.message === 'PDF load timed out') {
+        try { loadingTask?.destroy(); } catch { /* ignore */ }
+        setViewerMode('iframe');
+        return;
+      }
 
       // Check if it's a CORS error
       const isCorsError = err?.message?.includes('Failed to fetch') ||
