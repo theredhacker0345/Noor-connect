@@ -490,6 +490,7 @@ Download them from each job's artifact button, or the `expose_as` links on the p
 | **Haris** | Feedback | Sri Lanka 🇱🇰 |
 | **Ibrahim Bn Tariq** | Feedback | Egypt 🇪🇬 |
 | **Daniel** | Found & reported the Android alarm-crash loop and the status-bar overlap bugs | — 🐛 |
+| **A Sister from Indonesia living in Russia** | Found & reported the Quran audio stopping at surah end and the location jumping to Mecca bugs | 🇮🇩 → 🇷🇺 🐛 |
 
 ## 🤝 Contributing
 
