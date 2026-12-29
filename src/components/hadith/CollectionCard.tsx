@@ -24,7 +24,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
               <BookIcon className="w-6 h-6 text-primary" />
             </div>
             <div>
-              <h3 className="font-bold text-lg text-foreground group-hover:text-primary transition-colors">
+              <h3 dir="auto" className="font-bold text-lg text-foreground group-hover:text-primary transition-colors">
                 {collection.title}
               </h3>
               <p className="text-sm text-muted-foreground font-arabic" dir="rtl">
@@ -32,13 +32,13 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
               </p>
             </div>
           </div>
-          <Badge variant="secondary" className="text-xs">
+          <Badge variant="secondary" dir="auto" className="text-xs">
             {collection.authenticity}
           </Badge>
         </div>
 
         {/* Description */}
-        <p className="text-sm text-muted-foreground leading-relaxed line-clamp-3">
+        <p dir="auto" className="text-sm text-muted-foreground leading-relaxed line-clamp-3">
           {collection.description}
         </p>
 
@@ -47,7 +47,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
           <div className="flex items-center gap-2">
             <BookIcon className="w-4 h-4 text-muted-foreground" />
             <div>
-              <p className="text-xs font-semibold text-foreground">{collection.totalBooks}</p>
+              <p dir="auto" className="text-xs font-semibold text-foreground">{collection.totalBooks}</p>
               <p className="text-xs text-muted-foreground">{t('statBooks')}</p>
             </div>
           </div>
@@ -55,7 +55,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
           <div className="flex items-center gap-2">
             <Users className="w-4 h-4 text-muted-foreground" />
             <div>
-              <p className="text-xs font-semibold text-foreground">{collection.totalHadith.toLocaleString()}</p>
+              <p dir="auto" className="text-xs font-semibold text-foreground">{collection.totalHadith.toLocaleString()}</p>
               <p className="text-xs text-muted-foreground">{t('hadithUnit')}</p>
             </div>
           </div>
@@ -63,7 +63,7 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
           <div className="flex items-center gap-2">
             <Calendar className="w-4 h-4 text-muted-foreground" />
             <div>
-              <p className="text-xs font-semibold text-foreground">{collection.death}</p>
+              <p dir="auto" className="text-xs font-semibold text-foreground">{collection.death}</p>
               <p className="text-xs text-muted-foreground">{t('diedLabel')}</p>
             </div>
           </div>
@@ -73,8 +73,8 @@ export function CollectionCard({ collection, onClick }: CollectionCardProps) {
         <div className="pt-3 border-t border-border/50">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-xs font-semibold text-foreground">{collection.author}</p>
-              <p className="text-xs text-muted-foreground">{collection.compilerPeriod}</p>
+              <p dir="auto" className="text-xs font-semibold text-foreground">{collection.author}</p>
+              <p dir="auto" className="text-xs text-muted-foreground">{collection.compilerPeriod}</p>
             </div>
             <div className="text-right">
               <p className="text-xs text-primary font-medium">{t('exploreCollection')}</p>

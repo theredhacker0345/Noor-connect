@@ -54,6 +54,7 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 | V4 | `src/pages/Profile.tsx:434` | Chevron hover transform `group-hover:translate-x-0.5` nudges wrong way in RTL. | Add `rtl:-translate-x-0.5`. | Fixed |
 | V5 | `src/components/GlobalNasheedPlayer.tsx:393-397` | Mini-player seek math measures from `rect.left` always; mirrored seek position in RTL. | Invert percentage when `document.dir === 'rtl'`. | Fixed |
 | V6 | `src/index.css:322-329` | Global scrollbar hidden; horizontal artist chip row has no scroll affordance. | Thin scrollbar or fade hint on `overflow-x-auto`. | Closed (intentional) |
+| V7 | `src/components/hadith/CollectionCard.tsx:27-77`, `src/components/GlobalNasheedPlayer.tsx:461-464` | English data (collection titles/descriptions/dates, mini-player titles) reorders under `html[dir=rtl]` — "99 Names Of Allah" → "Names Of Allah 99", "256 AH / 870 CE" → "AH / 870 CE 256", trailing punctuation jumps to line start. | Add `dir="auto"` to dynamic text nodes so each string picks its own base direction. | Fixed |
 
 (Also duplicates H12/M10 above; visual report's "file path mismatch" was a prompt path typo, not a real bug.)
 

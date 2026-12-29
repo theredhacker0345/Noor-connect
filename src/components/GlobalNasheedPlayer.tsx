@@ -458,8 +458,8 @@ export function GlobalNasheedPlayer() {
                                     )}
                                 </div>
                                 <div className="min-w-0">
-                                    <p className="font-bold text-sm truncate leading-none mb-0.5" style={{ color: '#fff' }}>{currentTrack.title}</p>
-                                    <p className="text-[11px] truncate leading-none uppercase tracking-wider font-medium" style={{ color: '#a1a1aa' }}>
+                                    <p dir="auto" className="font-bold text-sm truncate leading-none mb-0.5" style={{ color: '#fff' }}>{currentTrack.title}</p>
+                                    <p dir="auto" className="text-[11px] truncate leading-none uppercase tracking-wider font-medium" style={{ color: '#a1a1aa' }}>
                                         {isBuffering ? '● Buffering…' : isError ? 'Retrying…' : currentTrack.artist}
                                     </p>
                                 </div>
