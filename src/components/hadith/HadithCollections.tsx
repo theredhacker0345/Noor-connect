@@ -64,12 +64,12 @@ export function HadithCollections() {
 
         {/* Search Bar */}
         <div className="relative max-w-md mx-auto mb-8">
-          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+          <Search className="absolute start-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
             placeholder={t('searchCollections')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="pl-10 rounded-xl border-border/50 focus:border-primary/50"
+            className="ps-10 rounded-xl border-border/50 focus:border-primary/50"
           />
         </div>
 

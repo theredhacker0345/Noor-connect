@@ -124,7 +124,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
         )}
 
         {book.description && (
-          <p className="text-xs text-muted-foreground line-clamp-2">
+          <p dir="auto" className="text-xs text-muted-foreground line-clamp-2">
             {book.description}
           </p>
         )}
@@ -177,15 +177,15 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             onClick={() => navigate("/hadith-collections")}
             className="rounded-xl"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
           </Button>
           <div className="flex-1">
-            <h1 className="text-2xl font-bold text-foreground">{collectionData.title}</h1>
+            <h1 dir="auto" className="text-2xl font-bold text-foreground">{collectionData.title}</h1>
             <p className="text-muted-foreground font-arabic" dir="rtl">
               {collectionData.arabicTitle}
             </p>
           </div>
-          <Badge variant="secondary" className="text-xs">
+          <Badge variant="secondary" dir="auto" className="text-xs">
             {collectionData.authenticity}
           </Badge>
         </div>
@@ -196,8 +196,8 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div>
                 <h3 className="font-semibold text-foreground mb-2">{t('compilerLabel')}</h3>
-                <p className="text-sm text-muted-foreground">{collectionData.author}</p>
-                <p className="text-xs text-muted-foreground">{collectionData.compilerPeriod}</p>
+                <p dir="auto" className="text-sm text-muted-foreground">{collectionData.author}</p>
+                <p dir="auto" className="text-xs text-muted-foreground">{collectionData.compilerPeriod}</p>
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-2">{t('statisticsLabel')}</h3>
@@ -212,7 +212,7 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-2">{t('descriptionLabel')}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
+                <p dir="auto" className="text-sm text-muted-foreground leading-relaxed">
                   {collectionData.description}
                 </p>
               </div>
@@ -222,12 +222,12 @@ const BookCard = memo(function BookCard({ book, collection, navigate }: BookCard
 
         {/* Search Bar */}
         <div className="relative max-w-md mx-auto mb-6">
-          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+          <Search className="absolute start-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
             placeholder={t('searchBooks')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="pl-10 rounded-xl border-border/50 focus:border-primary/50"
+            className="ps-10 rounded-xl border-border/50 focus:border-primary/50"
           />
         </div>
 
