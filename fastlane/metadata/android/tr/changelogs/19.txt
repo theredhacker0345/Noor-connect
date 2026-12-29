@@ -1,0 +1,1 @@
+2.7.2: 2.7.1 üzerine QA düzeltmeleri — saat artık seçilen şehrin saat dilimini gösteriyor; Arapça/Urduca düzen düzeltmeleri (İngilizce metin sırası, ayna simgeler, anahtar yönü); oynatıcı düğmeleri için ekran okuyucu etiketleri; ilahi oynatıcı artık arabellekte takılmıyor; e-kitap PDF yedeği; Arapça hadis arama.

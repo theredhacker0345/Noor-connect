@@ -1,6 +1,6 @@
 # 🌙 Noor Connect - Your Ultimate Islamic Companion
 
-**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.1 | **Privacy-First** | **No Copyright Nasheed Partner**
+**License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.2 | **Privacy-First** | **No Copyright Nasheed Partner**
 
 **Noor Connect** is a comprehensive, privacy-focused Islamic application built as a hybrid Progressive Web App (PWA) with native mobile capabilities. It offers a complete Islamic toolkit without compromising your privacy — no tracking, no analytics, all data stays on your device.
 
@@ -20,7 +20,14 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 
 ---
 
-## 🆕 What's New in v2.7.1
+## 🆕 What's New in v2.7.2
+
+> v2.7.2 is the QA-hardening build of v2.7.1: the earlier F-Droid 2.7.1 (versionCode 18) shipped before the hands-on QA pass, so its fixes are delivered in 2.7.2 (versionCode 19).
+
+- **RTL fixed**: English titles, dates and descriptions no longer scramble in Arabic/Urdu (Hadith cards, book pages, nasheed mini-player); search icons and back arrows mirror; toggle switches move in the RTL direction.
+- **Accessibility**: play/pause, previous/next, shuffle, repeat, close, mute and ±10 s controls in the nasheed, Quran and radio players now have translated screen-reader labels in all 9 locales.
+- **Player & reader stability**: the nasheed mini-player no longer sticks on "Buffering…" after a pause; e-books that PDF.js cannot finish loading fall back to the browser's PDF viewer; Hadith collections can be searched by Arabic title.
+- **Dashboard & settings**: the hero clock follows the selected city's timezone, and settings toggles were redesigned for clearer contrast.
 
 - **Quran audio continues automatically**: when a surah finishes, the global player moves to the next surah available for the selected reciter instead of stopping. Repeat still loops the current surah.
 - **Your location stays put**: a saved city or GPS location no longer expires after 24 hours and jumps to a timezone guess (often Mecca).

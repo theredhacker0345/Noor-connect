@@ -1,0 +1,1 @@
+2.7.2 : correctifs qualité après 2.7.1 — l'horloge suit le fuseau de la ville choisie ; ordre des textes, icônes miroir et interrupteurs en RTL ; libellés lecteur d'écran pour les boutons ; le lecteur de nashids ne reste plus bloqué sur « Chargement » ; secours PDF pour les e-books ; recherche de hadiths en arabe.

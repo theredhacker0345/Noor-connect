@@ -1,0 +1,1 @@
+2.7.2: QA fixes on top of 2.7.1 — the dashboard clock now shows the selected city's timezone; Arabic/Urdu layout fixes (English text order, mirrored icons, switch direction); screen-reader labels for player controls; the nasheed player no longer sticks on "Buffering…"; e-book PDF fallback; Arabic hadith search.

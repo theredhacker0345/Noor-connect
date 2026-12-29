@@ -31,8 +31,21 @@ const STORAGE_KEYS = {
 // Changelog data - ordered from newest to oldest
 export const CHANGELOG_DATA: VersionChangelog[] = [
   {
-    version: '2.7.1',
+    version: '2.7.2',
     date: '2026-12-29',
+    title: 'QA hardening for 2.7.1 — RTL, accessibility & player fixes',
+    changes: [
+      { type: 'fix', description: 'The dashboard clock now shows the selected city\'s local time, matching the prayer times and countdown.' },
+      { type: 'fix', description: 'Arabic/Urdu layouts: English titles and dates keep their reading order, Hadith search icons and back arrows mirror correctly, and toggle switches move in the RTL direction.' },
+      { type: 'fix', description: 'The nasheed mini-player no longer sticks on "Buffering…" after a pause; player controls now have screen-reader labels in all 9 languages.' },
+      { type: 'fix', description: 'E-Books that the PDF renderer cannot load now fall back to your browser\'s PDF viewer instead of an endless loading screen.' },
+      { type: 'fix', description: 'Hadith collections can now be searched in Arabic; settings toggles were redesigned for clearer contrast.' },
+      { type: 'fix', description: 'Location source is preserved, stale location fetches can no longer overwrite a new city, and reminders use the selected city\'s timezone.' },
+    ],
+  },
+  {
+    version: '2.7.1',
+    date: '2026-12-23',
     title: 'Quran auto-advance, stable location & simpler nasheed protection',
     changes: [
       { type: 'fix', description: 'Quran audio now continues automatically to the next surah when one ends (reported by A Sister from Indonesia living in Russia). Repeat still loops the current surah.' },
@@ -41,11 +54,6 @@ export const CHANGELOG_DATA: VersionChangelog[] = [
       { type: 'fix', description: 'Hadith Verification no longer fails with "Could not verify" in the APK — it handles plain and compressed offline index files.' },
       { type: 'security', description: 'Nasheed protection now verifies Android attestation against the public F-Droid signing certificate — no Cloudflare secrets required.' },
       { type: 'feature', description: 'Apple Music-inspired nasheed library and player, a Contribute resources page in Settings, and faster web loading with a valid PWA manifest.' },
-      { type: 'fix', description: 'The dashboard clock now shows the selected city\'s local time, matching the prayer times and countdown.' },
-      { type: 'fix', description: 'Arabic/Urdu layouts: English titles and dates keep their reading order, Hadith search icons and back arrows mirror correctly, and toggle switches move in the RTL direction.' },
-      { type: 'fix', description: 'The nasheed mini-player no longer sticks on "Buffering…" after a pause; player controls now have screen-reader labels in all 9 languages.' },
-      { type: 'fix', description: 'E-Books that the PDF renderer cannot load now fall back to your browser\'s PDF viewer instead of an endless loading screen.' },
-      { type: 'fix', description: 'Hadith collections can now be searched in Arabic; settings toggles were redesigned for clearer contrast.' },
     ],
   },
   {
