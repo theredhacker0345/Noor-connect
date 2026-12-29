@@ -5,7 +5,7 @@ import { getAdhanUrlForPrayer, type PrayerName } from '@/lib/adhan-preferences';
 import { localNotifications } from '@/lib/local-notifications';
 import { adhanService, type AdhanConfig } from '@/lib/adhan-service';
 import { getFallbackLocationByTimezone, LOCATION_STORAGE_KEY } from '@/lib/location-config';
-import { zonedNowHhmm } from '@/lib/tz-time';
+import { zonedNowHhmm, zonedWallTimeToDate } from '@/lib/tz-time';
 import { getEffectiveAladhanMethodId } from '@/lib/prayer-method-resolver';
 import { getMadhab } from '@/lib/storage';
 import {
@@ -51,6 +51,8 @@ interface CachedPrayerTimes {
   times: PrayerTime[];
   date: string;
   timeZone?: string;
+  latitude?: number;
+  longitude?: number;
 }
 
 const normalizeTimeString = (time: string): string =>
@@ -148,10 +150,14 @@ export const GlobalPrayerAlarm = () => {
 
   const fetchAndCachePrayerTimes = useCallback(async (signal?: AbortSignal) => {
     try {
-      // Guard: skip geolocation if we already have today's prayer times cached
+      // Guard: skip fetching only if today's cache matches the current coordinates.
       const existingCache = readCachedPrayerTimes();
-      if (existingCache && existingCache.date === new Date().toDateString()) {
-        return; // Cache is fresh, no need to hit geolocation API
+      let currentCoords: { latitude?: number; longitude?: number } = {};
+      try { currentCoords = JSON.parse(localStorage.getItem(LOCATION_STORAGE_KEY) || '{}'); } catch { /* no stored location */ }
+      if (existingCache && existingCache.date === new Date().toDateString() &&
+          existingCache.latitude === currentCoords.latitude &&
+          existingCache.longitude === currentCoords.longitude) {
+        return; // Cache is fresh for this city
       }
 
       let latitude: number | undefined;
@@ -220,6 +226,8 @@ export const GlobalPrayerAlarm = () => {
         times: prayerTimes,
         date: new Date().toDateString(),
         timeZone: cachedTimeZone,
+        latitude,
+        longitude,
       } satisfies CachedPrayerTimes;
 
       localStorage.setItem(PRAYER_TIMES_KEY, JSON.stringify(cachedData));
@@ -387,15 +395,9 @@ export const GlobalPrayerAlarm = () => {
       }
 
       if (reminderMinutes > 0 && lastReminder !== reminderKey) {
-        const [prayerHour, prayerMinute] = prayerTime.split(':').map(Number);
-        const prayerDate = new Date();
-        prayerDate.setHours(prayerHour, prayerMinute, 0, 0);
-
+        const prayerDate = zonedWallTimeToDate(prayerTime, timeZone, now);
         const reminderTime = new Date(prayerDate.getTime() - reminderMinutes * 60 * 1000);
-        const reminderTimeStr = `${reminderTime.getHours().toString().padStart(2, '0')}:${reminderTime
-          .getMinutes()
-          .toString()
-          .padStart(2, '0')}`;
+        const reminderTimeStr = zonedNowHhmm(timeZone, reminderTime);
 
         if (currentTimeStr === reminderTimeStr) {
           localStorage.setItem(LAST_REMINDER_KEY, reminderKey);
@@ -494,11 +496,19 @@ export const GlobalPrayerAlarm = () => {
       handleConfigChange();
     };
 
+    // A new city/timezone invalidates today's cached alarm times.
+    const handleLocationChanged = () => {
+      try { localStorage.removeItem(PRAYER_TIMES_KEY); } catch { /* ignore */ }
+      stopChecking();
+      handleConfigChange();
+    };
+
     window.addEventListener('storage', handleStorageChange);
     window.addEventListener('adhan-config-changed', handleConfigChange as EventListener);
     window.addEventListener('adhan-preferences-changed', handleConfigChange as EventListener);
     window.addEventListener('prayer-method-changed', handleMethodChange as EventListener);
     window.addEventListener('madhab-changed', handleMethodChange as EventListener);
+    window.addEventListener('location-changed', handleLocationChanged as EventListener);
     window.addEventListener(PRAYER_ALARM_TOGGLE_EVENT, handleToggle as EventListener);
     window.addEventListener(PRAYER_ALARM_CONTROL_EVENT, handleControl as EventListener);
 
@@ -510,6 +520,7 @@ export const GlobalPrayerAlarm = () => {
       window.removeEventListener('adhan-preferences-changed', handleConfigChange as EventListener);
       window.removeEventListener('prayer-method-changed', handleMethodChange as EventListener);
       window.removeEventListener('madhab-changed', handleMethodChange as EventListener);
+      window.removeEventListener('location-changed', handleLocationChanged as EventListener);
       window.removeEventListener(PRAYER_ALARM_TOGGLE_EVENT, handleToggle as EventListener);
       window.removeEventListener(PRAYER_ALARM_CONTROL_EVENT, handleControl as EventListener);
     };

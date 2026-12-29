@@ -24,7 +24,8 @@ export function usePrayerNotifications(
       asr: formatPrayerTime(prayerTimes.asr, '24'),
       maghrib: formatPrayerTime(prayerTimes.maghrib, '24'),
       isha: formatPrayerTime(prayerTimes.isha, '24'),
-      location: `${location.latitude},${location.longitude}`
+      location: `${location.latitude},${location.longitude}`,
+      timeZone: location.timeZone || ''
     });
   }, [prayerTimes, location]);
 

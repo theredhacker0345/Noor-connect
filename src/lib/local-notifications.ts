@@ -165,7 +165,8 @@ const getPrayerEndsAtText = (
 const getPrayerEndDate = (
   prayerName: string,
   timings: AladhanPrayerTime,
-  targetDate: Date
+  targetDate: Date,
+  timeZone?: string
 ): Date | null => {
   try {
     let endTime: string | null = null;
@@ -199,11 +200,7 @@ const getPrayerEndDate = (
     if (!endTime) return null;
     const cleaned = endTime.replace(/\s*\(.*?\)\s*/g, '').trim();
     if (!/^\d{1,2}:\d{2}$/.test(cleaned)) return null;
-    const [endHours, endMinutes] = cleaned.split(':').map(Number);
-    if (!Number.isFinite(endHours) || !Number.isFinite(endMinutes)) return null;
-    const endDate = new Date(targetDate);
-    endDate.setHours(endHours, endMinutes, 0, 0);
-    return endDate;
+    return zonedWallTimeToDate(cleaned, timeZone, targetDate);
   } catch {
     return null;
   }
@@ -538,6 +535,7 @@ export class LocalNotificationManager {
         now.toDateString(),
         locationData.latitude.toFixed(3),
         locationData.longitude.toFixed(3),
+        locationData.timeZone || '',
         locationData.source || 'unknown',
         `window-${SCHEDULE_WINDOW_DAYS}`,
         `method-${method}`,
@@ -750,7 +748,7 @@ export class LocalNotificationManager {
           // the user can still pray within the window. Only when the end Date
           // is valid, lies after the prayer start, and is still in the future.
           if (prePostSettings.endEnabled && dayOffset < REMINDER_WINDOW_DAYS) {
-            const endDate = getPrayerEndDate(prayerName, dayData.timings, targetDate);
+            const endDate = getPrayerEndDate(prayerName, dayData.timings, targetDate, locationData.timeZone);
             if (endDate && endDate.getTime() > prayerDate.getTime()) {
               const remindDate = new Date(endDate.getTime() - prePostSettings.endMinutes * 60000);
               if (remindDate > now) {

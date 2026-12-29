@@ -49,19 +49,34 @@ const loadStoredLocation = (): LocationState => {
 
 // Save location to localStorage
 const saveLocation = (location: LocationState): void => {
+  let changed = true;
   try {
-    localStorage.setItem(LOCATION_STORAGE_KEY, JSON.stringify({
+    const prev = JSON.parse(localStorage.getItem(LOCATION_STORAGE_KEY) || '{}');
+    // Preserve the origin ('manual' / 'geolocation') and city metadata written
+    // by other location consumers; otherwise manual selections lose priority.
+    const source = prev.source === 'manual' || prev.source === 'geolocation'
+      ? prev.source
+      : (location.isIpBased ? 'ip' : 'stored');
+    changed = prev.latitude !== location.latitude || prev.longitude !== location.longitude ||
+      prev.timeZone !== location.timeZone || prev.source !== source;
+    const next = {
       latitude: location.latitude,
       longitude: location.longitude,
       locationName: location.locationName,
+      city: prev.city,
+      country: prev.country,
       timeZone: location.timeZone,
       isIpBased: location.isIpBased,
       lastUpdated: location.lastUpdated,
       timestamp: location.lastUpdated,
-      source: location.isIpBased ? 'ip' : 'stored'
-    }));
+      source,
+    };
+    localStorage.setItem(LOCATION_STORAGE_KEY, JSON.stringify(next));
   } catch (error) {
     console.error('Failed to save location to storage:', error);
+  }
+  if (changed) {
+    window.dispatchEvent(new CustomEvent('location-changed', { detail: location }));
   }
 };
 
@@ -186,7 +201,15 @@ export const useLocationState = () => {
   }, [location.isDetecting]);
 
   const resetToDefault = useCallback(() => {
-    const newLocation = { ...DEFAULT_LOCATION };
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const fallback = getFallbackLocationByTimezone(tz);
+    const newLocation: LocationState = {
+      ...DEFAULT_LOCATION,
+      latitude: fallback.lat,
+      longitude: fallback.lon,
+      locationName: `${fallback.name} (Offline)`,
+      timeZone: tz,
+    };
     setLocationState(newLocation);
     saveLocation(newLocation);
   }, []);

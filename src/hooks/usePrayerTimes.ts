@@ -94,6 +94,8 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
 
   // Track the last successful fetch signature so we only refresh once per location/method/day.
   const lastFetchSignatureRef = useRef<string | null>(null);
+  // Monotonic generation: stale in-flight fetches must never overwrite a newer city.
+  const locationGenRef = useRef(0);
 
   // Separate ref to track the previous prayer-times signature for notification scheduling
   const previousNotificationSignatureRef = useRef<string | null>(null);
@@ -236,6 +238,7 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
 
   // Fetch prayer times using coordinates
   const fetchPrayerTimesWithCoordinates = useCallback(async (locationData: LocationData) => {
+    const myGen = locationGenRef.current;
     try {
       // Prevent multiple simultaneous calculations or rapid re-calculations
       if (isCalculatingRef.current) {
@@ -368,22 +371,28 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
         midnight: { start: times.midnight, end: tomorrowResult.fajr }
       };
 
+      // A newer city or manual selection arrived while this fetch was in flight.
+      if (myGen !== locationGenRef.current) {
+        return;
+      }
+
       setPrayerTimes(times);
       setPrayerTimesWithEnd(withEnd);
       const finalLocation: LocationData = { ...locationData, timeZone };
 
+      lastFetchSignatureRef.current = fetchSignature;
       setLocation(finalLocation);
       saveLocation(finalLocation);
       setError(null);
-
-      lastFetchSignatureRef.current = fetchSignature;
 
 
     } catch (error) {
       console.error('Failed to calculate prayer times:', error);
       setError('Failed to calculate prayer times. Please try again.');
     } finally {
-      isCalculatingRef.current = false;
+      if (myGen === locationGenRef.current) {
+        isCalculatingRef.current = false;
+      }
     }
   }, [saveLocation]);
 
@@ -414,6 +423,7 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
         source: 'manual'
       };
 
+      locationGenRef.current++;
       saveLocation(locationData);
 
       await fetchPrayerTimesWithCoordinates(locationData);
@@ -487,6 +497,19 @@ export function usePrayerTimes(): UsePrayerTimesReturn {
       fetchPrayerTimes();
     }
   }, [fetchPrayerTimes]);
+
+  // Keep prayer times in sync when the dashboard or city search changes location.
+  useEffect(() => {
+    const handleLocationChanged = (e: Event) => {
+      const next = (e as CustomEvent<LocationData>).detail;
+      if (!next) return;
+      locationGenRef.current++;
+      isCalculatingRef.current = false;
+      void fetchPrayerTimesWithCoordinates(next);
+    };
+    window.addEventListener('location-changed', handleLocationChanged);
+    return () => window.removeEventListener('location-changed', handleLocationChanged);
+  }, [fetchPrayerTimesWithCoordinates]);
 
 // Auto-refresh prayer times only when day changes (midnight boundary)
    // Prayer times only change once per day, so hourly refresh is wasteful
