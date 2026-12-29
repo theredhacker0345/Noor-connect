@@ -39,7 +39,6 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 
 - [🎯 Our Mission](#-our-mission)
 - [🆕 What's New in v2.7.2](#-whats-new-in-v272)
-- [🗂️ Feature Index](#-feature-index)
 - [✨ Features](#-features)
 - [📦 Installation](#-installation)
 - [🏗️ Tech Stack](#-tech-stack)
@@ -67,51 +66,6 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **Web fixes**: valid PWA manifest, working HTTP `Range` streams (`206`) on the nasheed CDN, and hadith books that no longer hang when a CDN serves `.br` assets with a `Content-Encoding` header.
 - **Platform & CI**: GitLab CI builds the PWA, F-Droid APK and Linux packages (`.deb`, `.AppImage`) in the cloud; the downloadable GitLab APK is now zipaligned and test-signed with CI verification. Offline data stays Brotli-compressed with no quality or offline features removed.
 - **Hadith Verifier**: fixed the "Could not verify" error in the APK — offline index manifests now load in any packaged format.
-
-## 🗂️ Feature Index
-
-| Feature Area | One-line Summary | Documentation |
-|--------------|------------------|---------------|
-| 🏠 Home Dashboard | Prayer check-ins, next-prayer countdown, daily ayah & hadith | [Home Dashboard](#home-dashboard) |
-| 📖 Quran Reader | 604-page Madani Mushaf, 114 surahs, bookmarks, continue reading | [Quran Reader](#quran-reader-madani-mushaf) |
-| 🌐 Tafsir | 27 commentary editions in 6 languages, 3 bundled offline | [Tafsir Library](#tafsir-library) |
-| 🎧 Quran Audio | mp3quran.net reciter directory, offline surah downloads, global mini-player | [Quran Audio and Downloads](#quran-audio-and-downloads) |
-| 📊 Quran Progress | Page-based progress (X/604), streaks, achievements, bookmarks & notes | [Quran Progress and Streaks](#quran-progress-and-streaks) |
-| 📻 Quran Radio | 158 reciter & content stations in 9 categories with listening stats | [Quran Radio](#quran-radio) |
-| 📺 Live Streams | Makkah & Madinah 24/7 via the official SBA CDN with auto-fallback | [Live Streams: Makkah and Madinah](#live-streams-makkah-and-madinah) |
-| 🎵 Nasheeds | 400 licensed tracks, offline cache, artist filters, shuffle | [Nasheed Library](#nasheed-library) |
-| 🕌 Prayer Times | Offline calculation, 13 methods, Aladhan fallback, end times, optional times | [Prayer Times Engine](#prayer-times-engine) |
-| 📢 Adhan | Per-prayer adhan, 6 muezzin recordings, custom MP3 upload, native Android alarms | [Adhan System](#adhan-system) |
-| 🔔 Notifications | Tahajjud, Duha, fasting, bedtime, Ramadan & event reminders with action buttons | [Notification Suite](#notification-suite) |
-| 🕘 Notification History | Filterable log of every notification the app has shown | [Notification History](#notification-history) |
-| 🧭 Qibla | Native magnetometer compass with declination correction and web fallback | [Qibla Compass](#qibla-compass) |
-| 📅 Islamic Calendar | Hijri dates, event countdowns, Eid celebration overlay | [Hijri Calendar and Islamic Events](#hijri-calendar-and-islamic-events) |
-| 🌙 Ramadan Mode | Fasting log, Suhoor/Iftar countdowns, Taraweeh tracker, charity & deeds | [Ramadan Mode](#ramadan-mode) |
-| 🌸 Noor Cycle | Cycle tracking with pregnancy mode, fiqh engine, dhikr counter, self-care | [Noor Cycle](#noor-cycle-womens-wellness) |
-| 🕌 Salah Tracker | Time-validated prayer check-ins, streaks, weekly charts | [Salah Tracker and Prayer Statistics](#salah-tracker-and-prayer-statistics) |
-| ⏳ Qaza Tracker | Ledger of missed prayers with daily goals and auto-sync | [Qaza Tracker](#qaza-tracker) |
-| 🎯 Habit Tracker | Spiritual habits with streaks, stats and custom habits | [Habit Tracker](#habit-tracker) |
-| 📿 Digital Tasbeeh | 5 dhikrs, Zen Mode, lifetime totals, haptic ticks | [Digital Tasbeeh](#digital-tasbeeh) |
-| 🤲 Duas | 140 authentic supplications in 35 categories with audio & counters | [Duas and Supplications](#duas-and-supplications) |
-| ✨ 99 Names | Asma-ul-Husna with meanings, descriptions and favorites | [99 Names of Allah](#99-names-of-allah) |
-| 🧠 Islamic Quiz | 229 verified questions, 5 game modes, XP, lives, mystery boxes | [Islamic Quiz](#islamic-quiz) |
-| 🌿 Islamic Remedies | Mood-based Tibb-e-Nabawi index with 96 remedies | [Islamic Remedies (Tibb-e-Nabawi)](#islamic-remedies-tibb-e-nabawi) |
-| 📚 E-Books | 272-book library, PDF reader, offline downloads, collections | [E-Books Library](#e-books-library) |
-| 📜 Seerah | Ar-Raheeq Al-Makhtum in 33 story chapters with progress tracking | [Seerah of the Prophet (Peace Be Upon Him)](#seerah-of-the-prophet-peace-be-upon-him) |
-| 📖 Qisas | Complete stories of all 25 prophets, from Adam to Muhammad ﷺ | [Qisas Al-Anbiya (Stories of the Prophets)](#qisas-al-anbiya-stories-of-the-prophets) |
-| 📚 Hadith | 77,028 hadith across 21 collections with bookmarks | [Hadith Encyclopedia](#hadith-encyclopedia) |
-
-| 💰 Zakat | Gold & silver nisab with live prices and offline fallbacks | [Zakat Calculator](#zakat-calculator) |
-| 🧮 Fitrana | Per-family-member Zakat al-Fitr with multi-currency support | [Fitrana Calculator](#fitrana-calculator) |
-| ☑️ Eid Checklist | Preparation checklists for Eid al-Fitr and Eid al-Adha | [Eid Checklist](#eid-checklist) |
-| 🎛️ Services Hub | One-tap launcher for every feature, with seasonal cards | [Services Hub](#services-hub) |
-| 🔐 Backup & Data Safety | Auto-backup every 20 minutes, one-tap restore, update safety | [Backup, Restore and Data Safety](#backup-restore-and-data-safety) |
-| 🌍 Languages | 9 languages with full RTL, locale-aware formatting | [Languages and Accessibility](#languages-and-accessibility) |
-| ⚙️ Settings | 12 modular settings sections, gender profiles, haptics | [Settings and Personalization](#settings-and-personalization) |
-
-Hadith text, translations and gradings are sourced from [Tohed](https://en.tohed.com); grading attributions (e.g. al-Albani, Shu'ayb al-Arna'ut) are preserved with each report.
-
----
 
 ## ✨ Features
 
@@ -391,6 +345,15 @@ A unified backup service (v2.1) consolidates three generations of legacy backup 
 Settings live on a fast `/profile` index page that opens **12 modular, lazy-loaded sub-pages**: Appearance & Theme, Haptics, Personal Information, Prayer Calculation, Prayer Notifications, Adhan, Backup & Restore, Storage & Cache, Privacy & Security, About, Support, and Developer Contact. Each section renders only its own components (no 1,600-line monolith), with a single-pass deferred load that keeps navigation instant. Gender selection (male / female / prefer not to say) drives which features — like Noor Cycle — appear across the app, and everything from time format to animation preference is stored locally.
 
 ---
+
+### Quality & Accessibility (v2.7.2)
+
+The 2.7.2 release is the QA-hardening build of 2.7.1, driven by a full hands-on pass over every screen:
+
+- **RTL (Arabic/Urdu)** — English titles, dates and descriptions keep their reading order in Hadith cards, book pages and the nasheed mini-player; search icons and back arrows mirror; toggle switches move their thumb in the RTL direction.
+- **Accessibility** — play/pause, previous/next, shuffle, repeat, close, mute and ±10 s controls in the nasheed, Quran and radio players now have translated screen-reader labels in all 9 locales.
+- **Player & reader** — the nasheed mini-player no longer sticks on "Buffering…" after a pause; e-books that PDF.js cannot finish loading fall back to the browser's PDF viewer; Hadith collections can be searched by Arabic title.
+- **Dashboard & settings** — the hero clock follows the selected city's timezone; settings toggles were redesigned for clearer contrast.
 
 ## 🚀 Technical Architecture
 
