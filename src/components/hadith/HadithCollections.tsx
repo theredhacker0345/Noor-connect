@@ -23,7 +23,8 @@ export function HadithCollections() {
     return allCollections.filter(collection =>
       collection.title.toLowerCase().includes(term) ||
       collection.author.toLowerCase().includes(term) ||
-      collection.description.toLowerCase().includes(term)
+      collection.description.toLowerCase().includes(term) ||
+      collection.arabicTitle?.toLowerCase().includes(term)
     );
   }, [allCollections, searchTerm]);
 
