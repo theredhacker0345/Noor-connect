@@ -1,7 +1,7 @@
 # QA Bug Tracker
 
 Findings from the read-only multi-agent QA sweep (Dec 27 2026) plus direct verification.
-Status: **all open** — fixes are in progress. Version under test: 2.7.1 (`main` at `dffac42`), tag/release temporarily removed.
+Status: **2.7.2 released** — remaining items are minor/deferred. Version under test: 2.7.2 (`main` at `ac76ecb`), tag `v2.7.2` published.
 
 Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / accessibility / efficiency.
 

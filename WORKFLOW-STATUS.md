@@ -1,35 +1,34 @@
-# CI Workflow Status
+# CI / Build Status
 
-## Current workflows
+## Summary
 
-The repository uses **GitHub Actions** for PR quality gates and releases, plus a **GitLab CI** pipeline that builds a test APK.
-
-### GitHub Actions (`.github/workflows/`)
-
-| Workflow | Trigger | Purpose |
-|---|---|---|
-| `pr-validation.yml` | PR to `main` | Lint, typecheck both TS projects, Vitest unit tests, production build |
-| `lint-typecheck.yml` | push/PR to `main` | ESLint, both TS project checks, unit tests |
-| `npm-audit.yml` | weekly / manual | `npm audit --audit-level=high` (informational; remaining advisories need breaking major upgrades) |
-| `codeql-analysis.yml` | push/PR/weekly | CodeQL for JavaScript/TypeScript, Java/Kotlin and Rust |
-| `apk-size-check.yml` | schedule / manual | Unsigned APK size report |
-| `build-apks-signed.yml` | manual | Signed release APK using repository secrets |
-| `translation-sync.yml` | push/PR touching locales | Verifies all locale files have identical keys to `en.json` |
-| `vercel-preview.yml` | PR | Preview deployment |
-| `labeler.yml`, `welcome-bot.yml`, `stale-issue-closer.yml` | various | Repository housekeeping |
+The **main repository is GitLab** (`theredhacker0345/Noor-connect`); GitHub is a mirror. GitLab CI is the canonical pipeline, but its free minutes are exhausted, so release artifacts are currently built on-demand with **Sandcovery** (ephemeral 8-vCPU boxes) and uploaded to the GitLab release manually.
 
 ### GitLab CI (`.gitlab-ci.yml`)
 
-- Manual job `build-apk` builds the `fossRelease` APK with a **throwaway test key** (password `testtest`).
-- It is for smoke-testing only — never ship that artifact. F-Droid and Google Play re-sign with their own keys.
+| Stage | Job | Purpose |
+|---|---|---|
+| verify | lint / typecheck / tests | Fast gate before builds |
+| build | `build:web` | PWA + static site (`dist/`) |
+| build | `build:apk` | F-Droid `fossRelease` APK (test-signed unless keystore secrets are set; verifies zipalign + apksigner) |
+| build | `build:linux` | `.deb` + `.AppImage` + tar.gz via Tauri v2 |
+| release | publishes the GitLab release on tag pushes |
 
-## Signed release setup
+`release` runs on tag pushes and attaches the build artifacts to the release.
 
-`build-apks-signed.yml` expects four GitHub secrets:
+### F-Droid
+- Metadata: `metadata/com.noorconnect.app.yml` (`CurrentVersion: 2.7.2`, `CurrentVersionCode: 19`, `UpdateCheckMode: Tags`, `AutoUpdateMode: Version v%v`).
+- F-Droid builds and signs its own APK from the `v2.7.2` tag; the app's `AuthorName` MR is `!61729`.
 
-1. `KEYSTORE_BASE64`
-2. `KEYSTORE_PASSWORD`
-3. `KEY_ALIAS`
-4. `KEY_PASSWORD`
+### GitHub Actions (mirror)
+- Used for PR quality gates, CodeQL, npm audit, labeler and Vercel previews. The `build-apks-signed.yml` workflow is **not** the release path (GitHub Actions minutes are also exhausted).
 
-The Android build flavor is `foss` (F-Droid compatible); Gradle emits an unsigned APK when no signing properties are supplied.
+### Signed release setup (manual / Sandcovery)
+1. Spin up an 8-vCPU Sandcovery box (`node:24`, 90 min TTL).
+2. Clone the tag, install JDK 17 + Android SDK 36 + Tauri system libs, build web → APK → deb/AppImage.
+3. Download artifacts, verify SHA-256, upload to GitLab (uploads API for <100 MB, generic package registry for larger files).
+4. Create the GitLab release with asset links (omit `released_at` so GitLab collects evidence).
+5. Destroy the sandbox.
+
+### Verification
+Run `npm ci && npm test -- --run && npm run build` locally to verify.

@@ -1,4 +1,19 @@
-# 🌙 Noor Connect - Your Ultimate Islamic Companion
+<div align="center">
+
+<img src="public/icon-512x512.png" alt="Noor Connect" width="128" height="128" />
+
+# 🌙 Noor Connect
+
+**Your Ultimate Islamic Companion — Privacy-First, Offline-Ready, Open Source**
+
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.7.2-green.svg)](https://gitlab.com/theredhacker0345/Noor-connect/-/releases/v2.7.2)
+[![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Linux%20%7C%20PWA-orange.svg)](https://gitlab.com/theredhacker0345/Noor-connect/-/releases/v2.7.2)
+[![F-Droid](https://img.shields.io/badge/F--Droid-available-brightgreen.svg)](https://f-droid.org/packages/com.noorconnect.app/)
+[![Privacy](https://img.shields.io/badge/privacy-no%20tracking%20%7C%20no%20analytics-purple.svg)](#-privacy-first)
+[![GitLab](https://img.shields.io/badge/GitLab-main-orange.svg)](https://gitlab.com/theredhacker0345/Noor-connect)
+
+</div>
 
 **License**: GPL-3.0-or-later | **Status**: Stable | **Version**: 2.7.2 | **Privacy-First** | **No Copyright Nasheed Partner**
 

@@ -1,12 +1,12 @@
 # 🛠️ Building Signed APKs
 
-This project provides two ways to build signed APKs:
+The primary release pipeline is **GitLab CI** (`.gitlab-ci.yml`); GitHub is a mirror and its Actions minutes are exhausted. When CI quota is unavailable, release APKs are built on **Sandcovery** (ephemeral 8-vCPU boxes) following the exact steps in `.gitlab-ci.yml` (`build:apk`).
 
 ## 📋 Prerequisites
 
-1. **GitHub Account** with repository access
-2. **GitHub Actions** enabled for your repository
-3. **Keystore secrets** configured in your repository
+1. **GitLab repository** access (`theredhacker0345/Noor-connect`) or a Sandcovery account.
+2. **Keystore secrets** (optional): `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`. Without them the build is unsigned/test-signed (F-Droid builds its own signed APK).
+3. **Tooling**: Node 22, JDK 17, Android SDK 36, `zipalign` + `apksigner`, and (for Linux) Tauri v2 system libraries + Rust.
 
 ## 🔐 Setup Secret Instructions
 
