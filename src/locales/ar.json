@@ -1668,5 +1668,20 @@
   "contributeTranslations": "الترجمات",
   "contributeDevelopment": "البرمجة والتوثيق",
   "contributeCta": "تواصل مع الفريق",
-  "contributeCredit": "يُذكر المتطوعون في التطبيق والوثائق."
+  "contributeCredit": "يُذكر المتطوعون في التطبيق والوثائق.",
+  "playerPlay": "تشغيل",
+  "playerPause": "إيقاف مؤقت",
+  "playerPrevious": "المقطع السابق",
+  "playerNext": "المقطع التالي",
+  "playerShuffle": "ترتيب عشوائي",
+  "playerRepeat": "تكرار",
+  "playerMute": "كتم الصوت",
+  "playerCollapse": "تصغير المشغّل",
+  "playerClose": "إغلاق المشغّل",
+  "quranReciter": "القارئ",
+  "selectReciter": "اختر القارئ",
+  "playerEnableRepeat": "تفعيل التكرار",
+  "playerDisableRepeat": "إيقاف التكرار",
+  "playerBack10": "رجوع 10 ثوانٍ",
+  "playerForward10": "تقديم 10 ثوانٍ"
 }

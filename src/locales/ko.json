@@ -1668,5 +1668,20 @@
   "contributeTranslations": "번역",
   "contributeDevelopment": "코드 및 문서",
   "contributeCta": "팀에 연락하기",
-  "contributeCredit": "기여자는 앱과 문서에 이름이 적힙니다."
+  "contributeCredit": "기여자는 앱과 문서에 이름이 적힙니다.",
+  "playerPlay": "재생",
+  "playerPause": "일시정지",
+  "playerPrevious": "이전 트랙",
+  "playerNext": "다음 트랙",
+  "playerShuffle": "셔플",
+  "playerRepeat": "반복",
+  "playerMute": "음소거",
+  "playerCollapse": "플레이어 접기",
+  "playerClose": "플레이어 닫기",
+  "quranReciter": "낭독자",
+  "selectReciter": "낭독자 선택",
+  "playerEnableRepeat": "반복 켜기",
+  "playerDisableRepeat": "반복 끄기",
+  "playerBack10": "10초 뒤로",
+  "playerForward10": "10초 앞으로"
 }

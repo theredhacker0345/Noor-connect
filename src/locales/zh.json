@@ -1668,5 +1668,20 @@
   "contributeTranslations": "翻译",
   "contributeDevelopment": "代码与文档",
   "contributeCta": "联系团队",
-  "contributeCredit": "贡献者会在应用和文档中署名。"
+  "contributeCredit": "贡献者会在应用和文档中署名。",
+  "playerPlay": "播放",
+  "playerPause": "暂停",
+  "playerPrevious": "上一曲",
+  "playerNext": "下一曲",
+  "playerShuffle": "随机播放",
+  "playerRepeat": "重复播放",
+  "playerMute": "静音",
+  "playerCollapse": "收起播放器",
+  "playerClose": "关闭播放器",
+  "quranReciter": "诵读者",
+  "selectReciter": "选择诵读者",
+  "playerEnableRepeat": "开启重复",
+  "playerDisableRepeat": "关闭重复",
+  "playerBack10": "后退 10 秒",
+  "playerForward10": "前进 10 秒"
 }

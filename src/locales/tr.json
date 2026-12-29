@@ -1668,5 +1668,20 @@
   "contributeTranslations": "Çeviriler",
   "contributeDevelopment": "Kod ve belgeler",
   "contributeCta": "Ekiple iletişime geçin",
-  "contributeCredit": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir."
+  "contributeCredit": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir.",
+  "playerPlay": "Oynat",
+  "playerPause": "Duraklat",
+  "playerPrevious": "Önceki parça",
+  "playerNext": "Sonraki parça",
+  "playerShuffle": "Karıştır",
+  "playerRepeat": "Tekrar",
+  "playerMute": "Sessize al",
+  "playerCollapse": "Oynatıcıyı daralt",
+  "playerClose": "Oynatıcıyı kapat",
+  "quranReciter": "Kâri",
+  "selectReciter": "Kâri seç",
+  "playerEnableRepeat": "Tekrarı aç",
+  "playerDisableRepeat": "Tekrarı kapat",
+  "playerBack10": "10 saniye geri",
+  "playerForward10": "10 saniye ileri"
 }

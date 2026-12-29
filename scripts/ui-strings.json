@@ -4189,5 +4189,170 @@
     "ko": "기여자는 앱과 문서에 이름이 적힙니다.",
     "tr": "Katkıda bulunanlar uygulamada ve belgelerde belirtilir.",
     "zh": "贡献者会在应用和文档中署名。"
+  },
+  "playerPlay": {
+    "en": "Play",
+    "ar": "تشغيل",
+    "ur": "چلائیں",
+    "bn": "চালান",
+    "ru": "Воспроизвести",
+    "fr": "Lecture",
+    "ko": "재생",
+    "tr": "Oynat",
+    "zh": "播放"
+  },
+  "playerPause": {
+    "en": "Pause",
+    "ar": "إيقاف مؤقت",
+    "ur": "وقفہ",
+    "bn": "বিরতি",
+    "ru": "Пауза",
+    "fr": "Pause",
+    "ko": "일시정지",
+    "tr": "Duraklat",
+    "zh": "暂停"
+  },
+  "playerPrevious": {
+    "en": "Previous track",
+    "ar": "المقطع السابق",
+    "ur": "پچھلا ٹریک",
+    "bn": "আগের ট্র্যাক",
+    "ru": "Предыдущая дорожка",
+    "fr": "Piste précédente",
+    "ko": "이전 트랙",
+    "tr": "Önceki parça",
+    "zh": "上一曲"
+  },
+  "playerNext": {
+    "en": "Next track",
+    "ar": "المقطع التالي",
+    "ur": "اگلا ٹریک",
+    "bn": "পরের ট্র্যাক",
+    "ru": "Следующая дорожка",
+    "fr": "Piste suivante",
+    "ko": "다음 트랙",
+    "tr": "Sonraki parça",
+    "zh": "下一曲"
+  },
+  "playerShuffle": {
+    "en": "Shuffle",
+    "ar": "ترتيب عشوائي",
+    "ur": "شفل",
+    "bn": "এলোমেলো",
+    "ru": "Перемешать",
+    "fr": "Aléatoire",
+    "ko": "셔플",
+    "tr": "Karıştır",
+    "zh": "随机播放"
+  },
+  "playerRepeat": {
+    "en": "Repeat",
+    "ar": "تكرار",
+    "ur": "دہرائیں",
+    "bn": "পুনরাবৃত্তি",
+    "ru": "Повтор",
+    "fr": "Répéter",
+    "ko": "반복",
+    "tr": "Tekrar",
+    "zh": "重复播放"
+  },
+  "playerMute": {
+    "en": "Mute",
+    "ar": "كتم الصوت",
+    "ur": "خاموش",
+    "bn": "নিঃশব্দ",
+    "ru": "Без звука",
+    "fr": "Couper le son",
+    "ko": "음소거",
+    "tr": "Sessize al",
+    "zh": "静音"
+  },
+  "playerCollapse": {
+    "en": "Collapse player",
+    "ar": "تصغير المشغّل",
+    "ur": "پلیئر سمیٹیں",
+    "bn": "প্লেয়ার ছোট করুন",
+    "ru": "Свернуть плеер",
+    "fr": "Réduire le lecteur",
+    "ko": "플레이어 접기",
+    "tr": "Oynatıcıyı daralt",
+    "zh": "收起播放器"
+  },
+  "playerClose": {
+    "en": "Close player",
+    "ar": "إغلاق المشغّل",
+    "ur": "پلیئر بند کریں",
+    "bn": "প্লেয়ার বন্ধ করুন",
+    "ru": "Закрыть плеер",
+    "fr": "Fermer le lecteur",
+    "ko": "플레이어 닫기",
+    "tr": "Oynatıcıyı kapat",
+    "zh": "关闭播放器"
+  },
+  "quranReciter": {
+    "en": "Reciter",
+    "ar": "القارئ",
+    "ur": "قاری",
+    "bn": "তিলাওয়াতকারী",
+    "ru": "Чтец",
+    "fr": "Récitateur",
+    "ko": "낭독자",
+    "tr": "Kâri",
+    "zh": "诵读者"
+  },
+  "selectReciter": {
+    "en": "Select Reciter",
+    "ar": "اختر القارئ",
+    "ur": "قاری منتخب کریں",
+    "bn": "তিলাওয়াতকারী নির্বাচন করুন",
+    "ru": "Выберите чтеца",
+    "fr": "Choisir un récitateur",
+    "ko": "낭독자 선택",
+    "tr": "Kâri seç",
+    "zh": "选择诵读者"
+  },
+  "playerEnableRepeat": {
+    "en": "Enable repeat",
+    "ar": "تفعيل التكرار",
+    "ur": "دہرائیں فعال کریں",
+    "bn": "পুনরাবৃত্তি চালু করুন",
+    "ru": "Включить повтор",
+    "fr": "Activer la répétition",
+    "ko": "반복 켜기",
+    "tr": "Tekrarı aç",
+    "zh": "开启重复"
+  },
+  "playerDisableRepeat": {
+    "en": "Disable repeat",
+    "ar": "إيقاف التكرار",
+    "ur": "دہرائیں بند کریں",
+    "bn": "পুনরাবৃত্তি বন্ধ করুন",
+    "ru": "Выключить повтор",
+    "fr": "Désactiver la répétition",
+    "ko": "반복 끄기",
+    "tr": "Tekrarı kapat",
+    "zh": "关闭重复"
+  },
+  "playerBack10": {
+    "en": "Back 10 seconds",
+    "ar": "رجوع 10 ثوانٍ",
+    "ur": "10 سیکنڈ پیچھے",
+    "bn": "১০ সেকেন্ড পিছনে",
+    "ru": "Назад на 10 секунд",
+    "fr": "Reculer de 10 secondes",
+    "ko": "10초 뒤로",
+    "tr": "10 saniye geri",
+    "zh": "后退 10 秒"
+  },
+  "playerForward10": {
+    "en": "Forward 10 seconds",
+    "ar": "تقديم 10 ثوانٍ",
+    "ur": "10 سیکنڈ آگے",
+    "bn": "১০ সেকেন্ড সামনে",
+    "ru": "Вперёд на 10 секунд",
+    "fr": "Avancer de 10 secondes",
+    "ko": "10초 앞으로",
+    "tr": "10 saniye ileri",
+    "zh": "前进 10 秒"
   }
 }

@@ -1668,5 +1668,20 @@
   "contributeTranslations": "Translations",
   "contributeDevelopment": "Code & documentation",
   "contributeCta": "Contact the team",
-  "contributeCredit": "Contributors are credited in the app and documentation."
+  "contributeCredit": "Contributors are credited in the app and documentation.",
+  "playerPlay": "Play",
+  "playerPause": "Pause",
+  "playerPrevious": "Previous track",
+  "playerNext": "Next track",
+  "playerShuffle": "Shuffle",
+  "playerRepeat": "Repeat",
+  "playerMute": "Mute",
+  "playerCollapse": "Collapse player",
+  "playerClose": "Close player",
+  "quranReciter": "Reciter",
+  "selectReciter": "Select Reciter",
+  "playerEnableRepeat": "Enable repeat",
+  "playerDisableRepeat": "Disable repeat",
+  "playerBack10": "Back 10 seconds",
+  "playerForward10": "Forward 10 seconds"
 }

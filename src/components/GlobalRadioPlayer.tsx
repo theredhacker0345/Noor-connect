@@ -7,6 +7,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useGlobalRadio, getGlobalAudioRef, setGlobalAudioRef } from "@/lib/global-radio";
 import { getStationImage } from "@/data/radio-stations-extra";
 import { recordListeningTime } from "@/lib/radio-stats";
+import { useI18n } from "@/hooks/useI18n";
 import Hls from 'hls.js';
 
 // Helper to format seconds to MM:SS or HH:MM:SS
@@ -57,6 +58,7 @@ const ElapsedTimer = memo(function ElapsedTimer({ isPlaying, sessionStartTime, a
 
 export function GlobalRadioPlayer() {
   const { toast } = useToast();
+  const { t } = useI18n();
   const audioRef = useRef<HTMLAudioElement>(null);
   const hlsRef = useRef<Hls | null>(null);
   const globalRadio = useGlobalRadio();
@@ -604,6 +606,7 @@ export function GlobalRadioPlayer() {
                   <Button
                     size="icon"
                     variant="default"
+                    aria-label={globalRadio?.isPlaying ? t('playerPause') : t('playerPlay')}
                     onClick={handlePlayPause}
                     disabled={isLoading}
                     className="rounded-full w-10 h-10 shadow-md transform active:scale-95 transition-transform"
@@ -618,7 +621,7 @@ export function GlobalRadioPlayer() {
                   </Button>
 
                   {/* Mute Toggle */}
-                  <Button variant="ghost" size="icon" onClick={toggleMute} className="w-8 h-8 rounded-full">
+                  <Button variant="ghost" size="icon" aria-label={t('playerMute')} onClick={toggleMute} className="w-8 h-8 rounded-full">
                     {globalRadio?.isMuted ? (
                       <VolumeX className="w-4 h-4" />
                     ) : (
@@ -627,7 +630,7 @@ export function GlobalRadioPlayer() {
                   </Button>
 
                   {/* Close */}
-                  <Button variant="ghost" size="icon" onClick={handleClose} className="w-8 h-8 rounded-full opacity-50 hover:opacity-100">
+                  <Button variant="ghost" size="icon" aria-label={t('playerClose')} onClick={handleClose} className="w-8 h-8 rounded-full opacity-50 hover:opacity-100">
                     <X className="w-4 h-4" />
                   </Button>
                 </div>

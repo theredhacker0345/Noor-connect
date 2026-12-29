@@ -11,6 +11,7 @@ import { useGlobalRadio } from "@/lib/global-radio"; // To pause radio
 import { useGlobalQuran, quranActions, nextAvailableSurah, setGlobalQuranAudioRef, Reciter } from "@/lib/global-quran";
 import { getSurahInfo } from "@/lib/quran-service";
 import { downloadManager } from "@/lib/download-manager";
+import { useI18n } from "@/hooks/useI18n";
 
 const formatTime = (time: number): string => {
     if (!time || isNaN(time)) return "0:00";
@@ -22,6 +23,7 @@ const formatTime = (time: number): string => {
 const RECITER_STORAGE_KEY = 'mp3quran-selected-reciter';
 
 export function GlobalQuranPlayer() {
+    const { t } = useI18n();
     const audioRef = useRef<HTMLAudioElement>(null);
     const {
         isPlaying, surahNumber, surahName, reciter, volume, progress, duration, isBackgroundMode,
@@ -334,12 +336,13 @@ export function GlobalQuranPlayer() {
                                 size="icon"
                                 className="h-8 w-8 rounded-full"
                                 onClick={() => setIsRepeating((prev) => !prev)}
-                                title={isRepeating ? "Disable repeat" : "Enable repeat"}
+                                aria-label={isRepeating ? t('playerDisableRepeat') : t('playerEnableRepeat')}
+                                title={isRepeating ? t('playerDisableRepeat') : t('playerEnableRepeat')}
                             >
                                 <Repeat className="w-4 h-4" />
                             </Button>
 
-                            <Button size="icon" variant="ghost" onClick={togglePlayback} disabled={isLoading} className="text-foreground hover:text-primary hover:bg-muted rounded-full w-9 h-9">
+                            <Button size="icon" variant="ghost" aria-label={isPlaying ? t('playerPause') : t('playerPlay')} onClick={togglePlayback} disabled={isLoading} className="text-foreground hover:text-primary hover:bg-muted rounded-full w-9 h-9">
                                 {isLoading ? (
                                     <div className="w-4 h-4 border-2 border-primary border-t-transparent animate-spin rounded-full" />
                                 ) : isPlaying ? (
@@ -350,7 +353,7 @@ export function GlobalQuranPlayer() {
                             </Button>
 
                             {/* Close/Stop Button */}
-                            <Button size="icon" variant="ghost" onClick={() => { pause(); updateState({ surahNumber: null }); }} className="text-muted-foreground hover:text-destructive hover:bg-muted rounded-full w-8 h-8">
+                            <Button size="icon" variant="ghost" aria-label={t('playerClose')} onClick={() => { pause(); updateState({ surahNumber: null }); }} className="text-muted-foreground hover:text-destructive hover:bg-muted rounded-full w-8 h-8">
                                 <X className="w-4 h-4" />
                             </Button>
                         </div>
@@ -371,7 +374,7 @@ export function GlobalQuranPlayer() {
                             <h3 className="font-bold text-xl">{surahName}</h3>
                             <p className="text-sm text-primary font-medium">{reciter?.name}</p>
                         </div>
-                        <Button variant="ghost" size="icon" onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-muted">
+                        <Button variant="ghost" size="icon" aria-label={t('playerCollapse')} onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-muted">
                             <ChevronDown className="w-5 h-5" />
                         </Button>
                     </div>
@@ -379,11 +382,11 @@ export function GlobalQuranPlayer() {
                     <div className="space-y-6">
                         {/* Reciter Select */}
                         <div className="space-y-2">
-                            <label className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Reciter</label>
+                            <label className="text-xs font-medium text-muted-foreground uppercase tracking-wider">{t('quranReciter')}</label>
                             <Select value={reciter?.id} onValueChange={handleReciterChange}>
                                 <SelectTrigger className="h-12">
                                     <User className="w-4 h-4 me-2 text-primary" />
-                                    <SelectValue placeholder="Select Reciter" />
+                                    <SelectValue placeholder={t('selectReciter')} />
                                 </SelectTrigger>
                                 <SelectContent className="max-h-[200px] z-[200]">
                                     {reciters.map(r => (
@@ -419,18 +422,19 @@ export function GlobalQuranPlayer() {
                                 size="icon"
                                 className="h-10 w-10 rounded-full"
                                 onClick={() => setIsRepeating((prev) => !prev)}
-                                title={isRepeating ? "Disable repeat" : "Enable repeat"}
+                                aria-label={isRepeating ? t('playerDisableRepeat') : t('playerEnableRepeat')}
+                                title={isRepeating ? t('playerDisableRepeat') : t('playerEnableRepeat')}
                             >
                                 <Repeat className="w-5 h-5" />
                             </Button>
 
-                            <Button variant="outline" size="icon" className="h-10 w-10 rounded-full" onClick={() => {
+                            <Button variant="outline" size="icon" aria-label={t('playerBack10')} className="h-10 w-10 rounded-full" onClick={() => {
                                 if (audioRef.current) audioRef.current.currentTime -= 10;
                             }}>
                                 <SkipBack className="w-5 h-5" />
                             </Button>
 
-                            <Button size="icon" className="h-16 w-16 rounded-full shadow-lg hover:scale-105 transition-transform" onClick={togglePlayback} disabled={isLoading}>
+                            <Button size="icon" aria-label={isPlaying ? t('playerPause') : t('playerPlay')} className="h-16 w-16 rounded-full shadow-lg hover:scale-105 transition-transform" onClick={togglePlayback} disabled={isLoading}>
                                 {isLoading ? (
                                     <div className="w-6 h-6 border-4 border-primary-foreground border-t-transparent animate-spin rounded-full" />
                                 ) : isPlaying ? (
@@ -440,7 +444,7 @@ export function GlobalQuranPlayer() {
                                 )}
                             </Button>
 
-                            <Button variant="outline" size="icon" className="h-10 w-10 rounded-full" onClick={() => {
+                            <Button variant="outline" size="icon" aria-label={t('playerForward10')} className="h-10 w-10 rounded-full" onClick={() => {
                                 if (audioRef.current) audioRef.current.currentTime += 10;
                             }}>
                                 <SkipForward className="w-5 h-5" />

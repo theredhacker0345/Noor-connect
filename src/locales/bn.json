@@ -1668,5 +1668,20 @@
   "contributeTranslations": "অনুবাদ",
   "contributeDevelopment": "কোড ও ডকুমেন্টেশন",
   "contributeCta": "দলের সাথে যোগাযোগ করুন",
-  "contributeCredit": "অবদানকারীদের অ্যাপ ও ডকুমেন্টেশনে উল্লেখ করা হয়।"
+  "contributeCredit": "অবদানকারীদের অ্যাপ ও ডকুমেন্টেশনে উল্লেখ করা হয়।",
+  "playerPlay": "চালান",
+  "playerPause": "বিরতি",
+  "playerPrevious": "আগের ট্র্যাক",
+  "playerNext": "পরের ট্র্যাক",
+  "playerShuffle": "এলোমেলো",
+  "playerRepeat": "পুনরাবৃত্তি",
+  "playerMute": "নিঃশব্দ",
+  "playerCollapse": "প্লেয়ার ছোট করুন",
+  "playerClose": "প্লেয়ার বন্ধ করুন",
+  "quranReciter": "তিলাওয়াতকারী",
+  "selectReciter": "তিলাওয়াতকারী নির্বাচন করুন",
+  "playerEnableRepeat": "পুনরাবৃত্তি চালু করুন",
+  "playerDisableRepeat": "পুনরাবৃত্তি বন্ধ করুন",
+  "playerBack10": "১০ সেকেন্ড পিছনে",
+  "playerForward10": "১০ সেকেন্ড সামনে"
 }

@@ -1668,5 +1668,20 @@
   "contributeTranslations": "Переводы",
   "contributeDevelopment": "Код и документация",
   "contributeCta": "Связаться с командой",
-  "contributeCredit": "Участники упоминаются в приложении и документации."
+  "contributeCredit": "Участники упоминаются в приложении и документации.",
+  "playerPlay": "Воспроизвести",
+  "playerPause": "Пауза",
+  "playerPrevious": "Предыдущая дорожка",
+  "playerNext": "Следующая дорожка",
+  "playerShuffle": "Перемешать",
+  "playerRepeat": "Повтор",
+  "playerMute": "Без звука",
+  "playerCollapse": "Свернуть плеер",
+  "playerClose": "Закрыть плеер",
+  "quranReciter": "Чтец",
+  "selectReciter": "Выберите чтеца",
+  "playerEnableRepeat": "Включить повтор",
+  "playerDisableRepeat": "Выключить повтор",
+  "playerBack10": "Назад на 10 секунд",
+  "playerForward10": "Вперёд на 10 секунд"
 }

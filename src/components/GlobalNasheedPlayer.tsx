@@ -9,6 +9,7 @@ import { refreshNasheedProof } from "@/lib/nasheed-catalog";
 import { useGlobalRadio } from "@/lib/global-radio";
 import { useGlobalQuran } from "@/lib/global-quran";
 import { Equalizer } from "./Equalizer";
+import { useI18n } from "@/hooks/useI18n";
 
 const formatTime = (time: number): string => {
     if (!time || isNaN(time) || !isFinite(time)) return "0:00";
@@ -40,6 +41,7 @@ const safePlay = (
 };
 
 export function GlobalNasheedPlayer() {
+    const { t } = useI18n();
     const audioRef = useRef<HTMLAudioElement>(null);
 
     // ── Generation counter ─────────────────────────────────────────────────
@@ -467,10 +469,10 @@ export function GlobalNasheedPlayer() {
 
                             {/* Controls */}
                             <div className="flex items-center gap-1 shrink-0">
-                                <Button size="icon" variant="ghost" onClick={prevTrack} disabled={!hasPrev || showSpinner} className="hover:bg-white/10 rounded-full w-8 h-8 disabled:opacity-30" style={{ color: '#a1a1aa' }}>
+                                <Button size="icon" variant="ghost" aria-label={t('playerPrevious')} onClick={prevTrack} disabled={!hasPrev || showSpinner} className="hover:bg-white/10 rounded-full w-8 h-8 disabled:opacity-30" style={{ color: '#a1a1aa' }}>
                                     <SkipBack className="w-4 h-4 fill-current" />
                                 </Button>
-                                <Button size="icon" variant="ghost" onClick={togglePlayback} className="hover:bg-white/10 rounded-full w-9 h-9" style={{ color: '#fff' }}>
+                                <Button size="icon" variant="ghost" aria-label={isPlaying ? t('playerPause') : t('playerPlay')} onClick={togglePlayback} className="hover:bg-white/10 rounded-full w-9 h-9" style={{ color: '#fff' }}>
                                     {showSpinner ? (
                                         <div className="w-4 h-4 border-2 border-emerald-400 border-t-transparent animate-spin rounded-full" />
                                     ) : isPlaying ? (
@@ -479,10 +481,10 @@ export function GlobalNasheedPlayer() {
                                         <Play className="w-4 h-4 fill-current ml-0.5" />
                                     )}
                                 </Button>
-                                <Button size="icon" variant="ghost" onClick={nextTrack} disabled={!hasNext || showSpinner} className="hover:bg-white/10 rounded-full w-8 h-8 disabled:opacity-30" style={{ color: '#a1a1aa' }}>
+                                <Button size="icon" variant="ghost" aria-label={t('playerNext')} onClick={nextTrack} disabled={!hasNext || showSpinner} className="hover:bg-white/10 rounded-full w-8 h-8 disabled:opacity-30" style={{ color: '#a1a1aa' }}>
                                     <SkipForward className="w-4 h-4 fill-current" />
                                 </Button>
-                                <Button size="icon" variant="ghost" onClick={() => { pause(); updateState({ currentTrack: null, queue: [], currentIndex: -1 }); cancelRetry(); }} className="hover:bg-white/10 rounded-full w-7 h-7" style={{ color: '#52525b' }}>
+                                <Button size="icon" variant="ghost" aria-label={t('playerClose')} onClick={() => { pause(); updateState({ currentTrack: null, queue: [], currentIndex: -1 }); cancelRetry(); }} className="hover:bg-white/10 rounded-full w-7 h-7" style={{ color: '#52525b' }}>
                                     <X className="w-3.5 h-3.5" />
                                 </Button>
                             </div>
@@ -515,7 +517,7 @@ export function GlobalNasheedPlayer() {
                                 {currentIndex + 1} / {queue.length} tracks
                             </p>
                         </div>
-                        <Button variant="ghost" size="icon" onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-white/10 text-white/60 hover:text-white">
+                        <Button variant="ghost" size="icon" aria-label={t('playerCollapse')} onClick={() => setIsExpanded(false)} className="rounded-full hover:bg-white/10 text-white/60 hover:text-white">
                             <ChevronDown className="w-5 h-5" />
                         </Button>
                     </div>
@@ -600,17 +602,17 @@ export function GlobalNasheedPlayer() {
                     {/* Controls */}
                     <div className="px-5 mb-4">
                         <div className="flex items-center justify-between">
-                            <Button variant="ghost" size="icon" onClick={toggleShuffle}
+                            <Button variant="ghost" size="icon" aria-label={t('playerShuffle')} onClick={toggleShuffle}
                                 className={`rounded-full w-10 h-10 transition-all ${isShuffled ? 'text-emerald-300 bg-white/15' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>
                                 <Shuffle className="w-4 h-4" />
                             </Button>
 
-                            <Button size="icon" variant="ghost" onClick={prevTrack} disabled={!hasPrev}
+                            <Button size="icon" variant="ghost" aria-label={t('playerPrevious')} onClick={prevTrack} disabled={!hasPrev}
                                 className="text-white hover:text-emerald-300 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
                                 <SkipBack className="w-6 h-6 fill-current" />
                             </Button>
 
-                            <Button size="icon" onClick={togglePlayback}
+                            <Button size="icon" aria-label={isPlaying ? t('playerPause') : t('playerPlay')} onClick={togglePlayback}
                                 className="h-16 w-16 rounded-full shadow-xl hover:scale-105 active:scale-95 transition-transform bg-white hover:bg-white/90 text-zinc-900 border-0">
                                 {showSpinner ? (
                                     <div className="w-6 h-6 border-4 border-zinc-900 border-t-transparent animate-spin rounded-full" />
@@ -621,12 +623,12 @@ export function GlobalNasheedPlayer() {
                                 )}
                             </Button>
 
-                            <Button size="icon" variant="ghost" onClick={nextTrack} disabled={!hasNext}
+                            <Button size="icon" variant="ghost" aria-label={t('playerNext')} onClick={nextTrack} disabled={!hasNext}
                                 className="text-white hover:text-emerald-300 hover:bg-white/10 rounded-full w-12 h-12 disabled:opacity-30">
                                 <SkipForward className="w-6 h-6 fill-current" />
                             </Button>
 
-                            <Button variant="ghost" size="icon" onClick={cycleRepeat}
+                            <Button variant="ghost" size="icon" aria-label={t('playerRepeat')} onClick={cycleRepeat}
                                 className={`rounded-full w-10 h-10 transition-all ${repeatActive ? 'text-emerald-300 bg-white/15' : 'text-white/50 hover:text-white hover:bg-white/10'}`}>
                                 <RepeatIcon className="w-4 h-4" />
                             </Button>

@@ -1668,5 +1668,20 @@
   "contributeTranslations": "ترجمے",
   "contributeDevelopment": "کوڈ اور دستاویزات",
   "contributeCta": "ٹیم سے رابطہ کریں",
-  "contributeCredit": "معاونین کا تذکرہ ایپ اور دستاویزات میں کیا جاتا ہے۔"
+  "contributeCredit": "معاونین کا تذکرہ ایپ اور دستاویزات میں کیا جاتا ہے۔",
+  "playerPlay": "چلائیں",
+  "playerPause": "وقفہ",
+  "playerPrevious": "پچھلا ٹریک",
+  "playerNext": "اگلا ٹریک",
+  "playerShuffle": "شفل",
+  "playerRepeat": "دہرائیں",
+  "playerMute": "خاموش",
+  "playerCollapse": "پلیئر سمیٹیں",
+  "playerClose": "پلیئر بند کریں",
+  "quranReciter": "قاری",
+  "selectReciter": "قاری منتخب کریں",
+  "playerEnableRepeat": "دہرائیں فعال کریں",
+  "playerDisableRepeat": "دہرائیں بند کریں",
+  "playerBack10": "10 سیکنڈ پیچھے",
+  "playerForward10": "10 سیکنڈ آگے"
 }
