@@ -31,15 +31,15 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 | # | File:line | Bug | Suggested fix | Status |
 |---|---|---|---|---|
 | M1 | `src/hooks/usePrayerTimes.ts:241-243,255-257,417-419` | `setManualLocation` can be silently overwritten by an in-flight mount fetch that calls `saveLocation(finalLocation)` with old coordinates. | Monotonic location/request generation token; ignore stale fetches. | Fixed |
-| M2 | `src/sw.js:262-275`, `src/components/GlobalPrayerAlarm.tsx:310-314`, `src/lib/local-notifications.ts:625-650` | SW compares location wall-clock `PRAYER_TIMES` against device-local `now.getHours()`, firing an extra wrong-time Adhan on top of scheduled/native ones. | Disable SW `checkPrayerTimes` when scheduled notifications are active, or dedupe with a shared tag + timezone. | Open |
-| M3 | `src/components/GlobalNasheedPlayer.tsx:218-237,408-413` | 1 Hz `lastStateUpdateRef` throttle spans track switches, so `progress`/`duration` briefly show the previous track; mini progress bar width isn't reset on new track load. | Reset throttle timestamp, `seekValue`, bar width and `setDuration(0)` on `currentTrack?.url` change. | Open |
+| M2 | `src/sw.js:262-275`, `src/components/GlobalPrayerAlarm.tsx:310-314`, `src/lib/local-notifications.ts:625-650` | SW compares location wall-clock `PRAYER_TIMES` against device-local `now.getHours()`, firing an extra wrong-time Adhan on top of scheduled/native ones. | Disable SW `checkPrayerTimes` when scheduled notifications are active, or dedupe with a shared tag + timezone. | Deferred |
+| M3 | `src/components/GlobalNasheedPlayer.tsx:218-237,408-413` | 1 Hz `lastStateUpdateRef` throttle spans track switches, so `progress`/`duration` briefly show the previous track; mini progress bar width isn't reset on new track load. | Reset throttle timestamp, `seekValue`, bar width and `setDuration(0)` on `currentTrack?.url` change. | Fixed |
 | M4 | `src/components/GlobalRadioPlayer.tsx:160-195` | `handlePlaying` unconditionally resets `sessionStartTime` after buffering stalls without folding elapsed time into `accumulatedTime`; `handlePause` double-counts on programmatic pauses. | Only set `sessionStartTime` when null; distinguish user pause from source switch. | Fixed |
 | M5 | `src/components/GlobalRadioPlayer.tsx:92-153`, `460-500` | Media Session effect depends on whole `globalRadio` object (re-registers on every render); `isTransitioning.current = false` in `finally` runs before async `audio.play()` settles. | Depend on `currentStation`/`isPlaying` only; clear flag in `.finally()` of the play promise. | Fixed |
 | M6 | `src/components/GlobalQuranPlayer.tsx:229-246`, `src/components/GlobalNasheedPlayer.tsx:339-359` | Media Session handlers incomplete (`nexttrack`/`previoustrack`/`stop`/`seekto`), `playbackState` never synced; lock-screen/headset next/prev can't advance surahs. | Register ref-backed handlers and sync `playbackState`. | Partially fixed |
-| M7 | `src/pages/Profile.tsx:404-408`, `src/pages/NasheedPlayer.tsx:60-69` | Clickable `<div onClick>` rows without `role="button"`/`tabIndex`/key handler are keyboard-inaccessible. | Use `<button>` or add role/tabIndex/Enter+Space. | Open |
-| M8 | `src/pages/HadithVerify.tsx:275-282` | Unnamed icon-only back button; arrow not mirrored in RTL. | `aria-label={t("goBack")}` and `rtl:rotate-180` on the icon. | Open |
+| M7 | `src/pages/Profile.tsx:404-408`, `src/pages/NasheedPlayer.tsx:60-69` | Clickable `<div onClick>` rows without `role="button"`/`tabIndex`/key handler are keyboard-inaccessible. | Use `<button>` or add role/tabIndex/Enter+Space. | Fixed |
+| M8 | `src/pages/HadithVerify.tsx:275-282` | Unnamed icon-only back button; arrow not mirrored in RTL. | `aria-label={t("goBack")}` and `rtl:rotate-180` on the icon. | Fixed |
 | M9 | `src/pages/NasheedPlayer.tsx:114,126,307,352,358,390` | Hardcoded English `title`/`aria-label`/`Clear cache` where i18n keys already exist; cache button has only `title`. | Replace with `t(...)` and add `aria-label`. | Open |
-| M10 | `src/components/AppBar.tsx:33,37`, `src/pages/SettingsSubPage.tsx:269`, `src/pages/Profile.tsx:335,434` | `aria-label="Back"` is English-only; directional arrows lack `rtl:rotate-180`. | Use `t("goBack")` via `useI18n()` and add `rtl:rotate-180`. | Open |
+| M10 | `src/components/AppBar.tsx:33,37`, `src/pages/SettingsSubPage.tsx:269`, `src/pages/Profile.tsx:335,434` | `aria-label="Back"` is English-only; directional arrows lack `rtl:rotate-180`. | Use `t("goBack")` via `useI18n()` and add `rtl:rotate-180`. | Fixed |
 
 ---
 
@@ -47,12 +47,12 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 
 | # | File:line | Bug | Suggested fix | Status |
 |---|---|---|---|---|
-| V1 | `src/components/BottomNav.tsx` | Nav order not RTL-reversed for Arabic/Urdu; flexbox reverses row automatically but expected Home-centered order isn't enforced. | Reverse `navItems` when `isRTL` or add `flex-row-reverse` on RTL. | Open |
+| V1 | `src/components/BottomNav.tsx` | Nav order not RTL-reversed for Arabic/Urdu; flexbox reverses row automatically but expected Home-centered order isn't enforced. | Reverse `navItems` when `isRTL` or add `flex-row-reverse` on RTL. | Closed (non-bug) |
 | V2 | `src/pages/SettingsSubPage.tsx:264-270` | Back button uses physical `-ml-2` and unflipped `ArrowLeft` in RTL. | `rtl:rotate-180` on icon; logical `me-2`/`-ms-2`. | Fixed |
 | V3 | `src/pages/SettingsSubPage.tsx:999-1010` | 4th contributor card has `gap-3` on both outer and inner flex vs other cards (inconsistent spacing). | Normalize all 4 card classNames. | Fixed |
 | V4 | `src/pages/Profile.tsx:434` | Chevron hover transform `group-hover:translate-x-0.5` nudges wrong way in RTL. | Add `rtl:-translate-x-0.5`. | Fixed |
 | V5 | `src/components/GlobalNasheedPlayer.tsx:393-397` | Mini-player seek math measures from `rect.left` always; mirrored seek position in RTL. | Invert percentage when `document.dir === 'rtl'`. | Fixed |
-| V6 | `src/index.css:322-329` | Global scrollbar hidden; horizontal artist chip row has no scroll affordance. | Thin scrollbar or fade hint on `overflow-x-auto`. | Open |
+| V6 | `src/index.css:322-329` | Global scrollbar hidden; horizontal artist chip row has no scroll affordance. | Thin scrollbar or fade hint on `overflow-x-auto`. | Closed (intentional) |
 
 (Also duplicates H12/M10 above; visual report's "file path mismatch" was a prompt path typo, not a real bug.)
 
