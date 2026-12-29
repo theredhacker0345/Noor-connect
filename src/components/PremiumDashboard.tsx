@@ -2,6 +2,7 @@
 import { m } from "framer-motion";
 import { Bell, MapPin, ChevronRight, ChevronDown, Activity, Compass, X, Clock, Sparkles } from "lucide-react";
 import { formatTime } from "@/lib/time-formatter";
+import { zonedNowHhmm } from "@/lib/tz-time";
 import { Button } from "@/components/ui/button";
 import { useSettings } from "@/contexts/SettingsContext";
 import { useIslamicCalendar } from "@/hooks/useIslamicCalendar";
@@ -105,7 +106,7 @@ interface PremiumDashboardProps {
   toast: any;
 }
 
-function LiveClock({ animationEnabled, hijriDate, timeFormat }: { animationEnabled: boolean; hijriDate: string; timeFormat: '12' | '24' }) {
+function LiveClock({ animationEnabled, hijriDate, timeFormat, timeZone }: { animationEnabled: boolean; hijriDate: string; timeFormat: '12' | '24'; timeZone?: string }) {
   const [time, setTime] = useState(new Date());
 
   useEffect(() => {
@@ -113,9 +114,13 @@ function LiveClock({ animationEnabled, hijriDate, timeFormat }: { animationEnabl
     return () => globalTimerManager.removeCallback(timerId);
   }, []);
 
-  // Use the locale-aware formatter so RTL languages place the AM/PM marker
-  // correctly instead of rendering "PM 09:05" under bidi reordering.
-  const timeStr = formatTime(time, timeFormat as '12' | '24', { showAMPM: true });
+  // Show the selected city's wall clock so it agrees with the displayed prayer
+  // times; reuse the locale-aware formatter for correct RTL AM/PM placement.
+  const zone = timeZone || Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const [cityHour, cityMinute] = zonedNowHhmm(zone, time).split(':').map(Number);
+  const cityClock = new Date(time);
+  cityClock.setHours(cityHour, cityMinute, 0, 0);
+  const timeStr = formatTime(cityClock, timeFormat as '12' | '24', { showAMPM: true });
 
   return (
     <div className="text-center pt-3 pb-4 flex flex-col justify-center items-center gap-1">
@@ -350,7 +355,7 @@ function PremiumDashboardInner({
         </div>
 
         {/* ── Hero Time & Date ── */}
-        <LiveClock animationEnabled={animationEnabled} hijriDate={hijriDate} timeFormat={timeFormat} />
+        <LiveClock animationEnabled={animationEnabled} hijriDate={hijriDate} timeFormat={timeFormat} timeZone={location?.timeZone} />
 
         {/* ── Next Prayer Card (Azimuth dark style) ── */}
         <m.div
