@@ -162,7 +162,9 @@ export function GlobalNasheedPlayer() {
         const audio = audioRef.current;
         if (!audio || !audio.src) return;
 
-        if (isPlaying && audio.paused && audioStatus === 'ready') {
+        // Allow resuming from a stall as well: the audio can be paused and
+        // fully loaded while the last status was still "buffering".
+        if (isPlaying && audio.paused && (audioStatus === 'ready' || audioStatus === 'buffering')) {
             // Pause competing players first
             if (isRadioPlaying) updateRadioState({ isPlaying: false });
             if (isQuranPlaying) pauseQuran();
@@ -173,6 +175,11 @@ export function GlobalNasheedPlayer() {
             });
         } else if (!isPlaying && !audio.paused) {
             audio.pause();
+            // A user pause must not leave the mini-player stuck on
+            // "Buffering…" when the audio is actually loaded and waiting.
+            if (audioStatus === 'buffering' && audio.readyState >= 2) {
+                setAudioStatus('ready');
+            }
         }
     }, [isPlaying]);
 
@@ -394,7 +401,7 @@ export function GlobalNasheedPlayer() {
     };
 
     const isLoading = audioStatus === 'loading';
-    const isBuffering = audioStatus === 'buffering';
+    const isBuffering = audioStatus === 'buffering' && isPlaying;
     const isError = audioStatus === 'error';
     const showSpinner = isLoading || isBuffering;
 

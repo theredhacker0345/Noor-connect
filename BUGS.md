@@ -26,6 +26,7 @@ Severity: **H** = user-visible breakage or wrong data, **M** = degraded UX / acc
 | H13 | `src/components/PremiumDashboard.tsx:108-123,353` | `LiveClock` renders device-local wall clock next to prayer times of a selected city in another timezone (e.g. 15:41 device time beside London's 12:03 Dhuhr), contradicting the "IN 1h 16m" countdown. | Derive the clock from `location.timeZone` via `zonedNowHhmm`. | Fixed |
 | H14 | `src/components/NativePdfViewer.tsx:258-305` | PDF.js `getDocument` promise can stay pending without rejecting (chunked/streamed archive.org PDFs), leaving the reader on "Loading PDF..." forever with no fallback. | Race the document promise with a 25 s timeout, abort the task and fall back to the browser's native PDF viewer. | Fixed |
 | M11 | `src/components/hadith/HadithCollections.tsx:19-28` | Collection search only indexes English title/author/description, so Arabic queries like "بخاري" return "no collections found" despite the collection being present. | Include `collection.arabicTitle` in the filter. | Fixed |
+| M12 | `src/components/GlobalNasheedPlayer.tsx:165-177,397` | After a buffering stall followed by a pause, the mini-player stays on "Buffering…" with a spinner even though the audio is loaded; pressing play does nothing because the play effect requires status `ready`. | Allow resume from `buffering`, reset status to `ready` on pause when data is available, and only show buffering while actually playing. | Fixed |
 
 ---
 
