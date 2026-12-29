@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## [2.7.1] - 2026-12-23
+## [2.7.1] - 2026-12-29
 
 ### Added
 - Five authenticated Sunni hadith collections: Sahih Ibn Hibban (7,491), Sahih Ibn Khuzaymah (3,599), Silsilah Sahihah (4,518), Sunan ad-Daraqutni (4,859) and Sunan Sa'id ibn Mansur (4,173). **21 collections / 77,028 hadiths** total.
@@ -35,6 +35,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **Service worker**: validate message sources and restrict notification clicks to same-origin URLs.
 - **Security**: remove the public client-side Islamic API key; disable OS cloud backup of app data.
 - **Build**: fix all TypeScript errors, remove dead code and broken scripts, make CI typechecking/testing/auditing effective.
+
+### QA hardening — hands-on full-app pass (2026-12-29)
+- **Dashboard clock**: the hero time now shows the selected city's local time (not the phone's), so it agrees with the prayer times and countdown next to it.
+- **Arabic / Urdu (RTL)**: English titles, dates and descriptions no longer scramble in the Hadith cards, collection pages and nasheed mini-player; Hadith search icons and back arrows mirror correctly; toggle switches move their thumb in the RTL direction.
+- **Accessibility**: play/pause, previous/next, shuffle, repeat, close, mute and ±10 s controls in the global nasheed, Quran and radio players now have translated screen-reader labels in all 9 locales.
+- **Nasheed player**: the mini-player no longer gets stuck on "Buffering…" with a spinner after a pause; pressing play resumes immediately. Expired stream proofs refresh automatically and lock-screen next/previous controls work.
+- **E-Books**: PDFs that the built-in PDF.js renderer stalls on now fall back to the browser's native viewer after 25 s instead of showing "Loading PDF…" forever.
+- **Hadith search**: collections can now be found by Arabic title (e.g. "بخاري") and the search field keeps its icon on the correct side.
+- **Location & alarms**: the saved location source is preserved on save, a stale in-flight fetch can no longer overwrite a newly picked city, and prayer end-time reminders/alarms use the selected city's timezone.
+- **Player stability**: closed a cached Quran-audio blob-URL leak, cancelled stale radio retries on station change, and fixed listening-time double counting.
+- **Settings**: redesigned, higher-contrast toggle switches; settings pages leave room for the bottom nav and mini-player.
+- **i18n & copy**: added the missing UI strings and fixed RTL/i18n/accessibility issues across Hadith, Nasheed, Quran and Settings screens.
+- **Screenshots**: refreshed the README and Fastlane store screenshots as 780×1688 phone captures.
 
 ## [2.7.0] - 2026-12-09
 

@@ -30,6 +30,10 @@ We're proud to partner with **[No Copyright Nasheed](https://nocopyrightnasheed.
 - **Web fixes**: valid PWA manifest, working HTTP `Range` streams (`206`) on the nasheed CDN, and hadith books that no longer hang when a CDN serves `.br` assets with a `Content-Encoding` header.
 - **Platform & CI**: GitLab CI builds the PWA, F-Droid APK and Linux packages (`.deb`, `.AppImage`) in the cloud; the downloadable GitLab APK is now zipaligned and test-signed with CI verification. Offline data stays Brotli-compressed with no quality or offline features removed.
 - **Hadith Verifier**: fixed the "Could not verify" error in the APK — offline index manifests now load in any packaged format.
+- **Arabic & Urdu polish**: English titles, dates and descriptions keep their reading order in RTL layouts (Hadith cards, book pages, nasheed mini-player); search icons and back arrows mirror correctly; toggle switches move in the RTL direction.
+- **Accessibility**: play/pause, previous/next, shuffle, repeat, close, mute and ±10 s controls in the nasheed, Quran and radio players now have translated screen-reader labels in all 9 locales.
+- **Player & reader stability**: the nasheed mini-player no longer sticks on "Buffering…" after a pause (and resumes immediately on play); e-books that PDF.js cannot finish loading fall back to the browser's PDF viewer; Hadith collections can be searched by Arabic title.
+- **Dashboard & settings**: the hero clock now follows the selected city's timezone, and settings toggles were redesigned with better contrast.
 
 ## 🗂️ Feature Index
 
@@ -473,25 +477,26 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
 
 ## 📱 Screenshots
 
-Captured from v2.7.0.
+Captured from v2.7.1 (phone layout, 780×1688).
 
 <table>
   <tr>
-    <td align="center"><img width="280" alt="Home Dashboard" src="assets/screenshots/1_home.png" /><br/><b>Home Dashboard</b></td>
-    <td align="center"><img width="280" alt="Quran" src="assets/screenshots/2_quran.png" /><br/><b>Quran</b></td>
-    <td align="center"><img width="280" alt="Qibla Compass" src="assets/screenshots/3_qibla.png" /><br/><b>Qibla Compass</b></td>
+    <td align="center"><img width="240" alt="Home Dashboard" src="assets/screenshots/1_home.png" /><br/><b>Home Dashboard</b></td>
+    <td align="center"><img width="240" alt="Quran" src="assets/screenshots/2_quran.png" /><br/><b>Quran</b></td>
+    <td align="center"><img width="240" alt="Qibla Compass" src="assets/screenshots/3_qibla.png" /><br/><b>Qibla Compass</b></td>
   </tr>
   <tr>
-    <td align="center"><img width="280" alt="Hadith Collections" src="assets/screenshots/4_hadith.png" /><br/><b>Hadith Collections</b></td>
-    <td align="center"><img width="280" alt="Islamic Quiz" src="assets/screenshots/5_quiz.png" /><br/><b>Islamic Quiz</b></td>
-    <td align="center"><img width="280" alt="Services" src="assets/screenshots/6_services.png" /><br/><b>Services</b></td>
+    <td align="center"><img width="240" alt="Hadith Collections" src="assets/screenshots/4_hadith.png" /><br/><b>Hadith Collections</b></td>
+    <td align="center"><img width="240" alt="Islamic Quiz" src="assets/screenshots/5_quiz.png" /><br/><b>Islamic Quiz</b></td>
+    <td align="center"><img width="240" alt="Services" src="assets/screenshots/6_services.png" /><br/><b>Services</b></td>
   </tr>
   <tr>
-    <td align="center"><img width="280" alt="Settings" src="assets/screenshots/7_settings.png" /><br/><b>Settings</b></td>
-    <td align="center"><img width="280" alt="Prayer Statistics" src="assets/screenshots/8_prayer-stats.png" /><br/><b>Prayer Statistics</b></td>
-    <td align="center"><img width="280" alt="Quran Radio" src="assets/screenshots/9_radio.png" /><br/><b>Quran Radio</b></td>
+    <td align="center"><img width="240" alt="Settings" src="assets/screenshots/7_settings.png" /><br/><b>Settings</b></td>
+    <td align="center"><img width="240" alt="Prayer Statistics" src="assets/screenshots/8_prayer-stats.png" /><br/><b>Prayer Statistics</b></td>
+    <td align="center"><img width="240" alt="Quran Radio" src="assets/screenshots/9_radio.png" /><br/><b>Quran Radio</b></td>
   </tr>
   <tr>
-    <td align="center"><img width="280" alt="Ramadan Mode" src="assets/screenshots/10_ramadan.png" /><br/><b>Ramadan Mode</b></td>
+    <td align="center"><img width="240" alt="Ramadan Mode" src="assets/screenshots/10_ramadan.png" /><br/><b>Ramadan Mode</b></td>
+    <td align="center"><img width="240" alt="Nasheeds" src="assets/screenshots/11_nasheeds.png" /><br/><b>Nasheeds</b></td>
   </tr>
 </table>
