@@ -257,7 +257,7 @@ const SettingsSubPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 pb-28">
+    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 pb-40">
       {/* Header */}
       <header className="sticky top-0 z-30 backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800/80 px-4 py-3.5">
         <div className="max-w-md mx-auto flex items-center gap-3">
