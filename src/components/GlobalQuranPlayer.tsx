@@ -249,12 +249,39 @@ export function GlobalQuranPlayer() {
             navigator.mediaSession.setActionHandler('play', resume);
             navigator.mediaSession.setActionHandler('pause', pause);
 
+            const startSurah = (n: number) => {
+                const activeReciter = reciterRef.current;
+                if (!activeReciter) return;
+                const info = getSurahInfo(n);
+                quranActions.playSurah(n, info?.englishName || `Surah ${n}`, activeReciter);
+            };
+            navigator.mediaSession.setActionHandler('nexttrack', () => {
+                const cur = surahNumberRef.current;
+                if (cur == null) return;
+                const next = nextAvailableSurah(cur, reciterRef.current?.surahList);
+                if (next != null) startSurah(next);
+            });
+            navigator.mediaSession.setActionHandler('previoustrack', () => {
+                const cur = surahNumberRef.current;
+                if (cur == null) return;
+                const list = reciterRef.current?.surahList?.length
+                    ? [...new Set(reciterRef.current.surahList)].sort((a, b) => a - b)
+                    : Array.from({ length: 114 }, (_, i) => i + 1);
+                const prev = [...list].reverse().find(n => n < cur);
+                if (prev != null) startSurah(prev);
+            });
+            if ('playbackState' in navigator.mediaSession) {
+                navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
+            }
+
             return () => {
                 navigator.mediaSession.setActionHandler('play', null);
                 navigator.mediaSession.setActionHandler('pause', null);
+                navigator.mediaSession.setActionHandler('nexttrack', null);
+                navigator.mediaSession.setActionHandler('previoustrack', null);
             };
         }
-    }, [surahName, reciter]);
+    }, [surahName, reciter, isPlaying]);
 
     // Render nothing if no surah selected
     if (!surahNumber) return <audio ref={audioRef} />;

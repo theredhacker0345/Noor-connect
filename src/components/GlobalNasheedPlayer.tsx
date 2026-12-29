@@ -5,6 +5,7 @@ import { Card } from "./ui/card";
 import { Slider } from "./ui/slider";
 import { useGlobalNasheed, setGlobalNasheedAudioRef } from "@/lib/global-nasheed";
 import { nasheedCache } from "@/lib/nasheed-cache";
+import { refreshNasheedProof } from "@/lib/nasheed-catalog";
 import { useGlobalRadio } from "@/lib/global-radio";
 import { useGlobalQuran } from "@/lib/global-quran";
 import { Equalizer } from "./Equalizer";
@@ -61,6 +62,7 @@ export function GlobalNasheedPlayer() {
 
     // Retry state for weak-WiFi recovery
     const retryCountRef = useRef(0);
+    const proofRefreshedRef = useRef(false);
     const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const MAX_RETRIES = 3;
     const RETRY_DELAYS_MS = [1500, 3000, 5000]; // exponential backoff
@@ -118,6 +120,7 @@ export function GlobalNasheedPlayer() {
 
         const myGeneration = ++generationRef.current;
         cancelRetry();
+        proofRefreshedRef.current = false;
         // Reset UI derived from the previous track before the new one loads.
         lastStateUpdateRef.current = 0;
         setSeekValue(0);
@@ -295,6 +298,23 @@ export function GlobalNasheedPlayer() {
                     // canplay will trigger play again
                 }, delay);
             } else {
+                // A persisted stream URL carries the attestation proof, which
+                // expires after 6h. Refresh it once before giving up.
+                if (!proofRefreshedRef.current && currentTrack?.url.includes('/api/v1/stream/')) {
+                    proofRefreshedRef.current = true;
+                    cancelRetry();
+                    setAudioStatus('buffering');
+                    void refreshNasheedProof().then(params => {
+                        if (!params || generationRef.current !== currentGen) return;
+                        const refreshed = `${currentTrack.url.split('?')[0]}?${params}`;
+                        updateState({
+                            currentTrack: { ...currentTrack, url: refreshed },
+                            queue: queue.map(t => t.id === currentTrack.id ? { ...t, url: refreshed } : t),
+                            isPlaying: true,
+                        });
+                    });
+                    return;
+                }
                 // Exhausted retries
                 cancelRetry();
                 setAudioStatus('error');
@@ -328,7 +348,7 @@ export function GlobalNasheedPlayer() {
                 retryTimerRef.current = null;
             }
         };
-    }, [isPlaying, repeatMode, currentTrack?.url]);
+    }, [isPlaying, repeatMode, currentTrack?.url, queue]);
 
     // ── Pre-fetch next track in queue for instant "next" ─────────────────────
     // The service worker caches the response (CacheFirst), so when the user

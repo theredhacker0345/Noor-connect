@@ -54,9 +54,9 @@ interface AttestationProof {
  * public F-Droid signing certificate on each catalog/stream request, so no
  * server-side signing secret is involved.
  */
-async function getAttestationProof(): Promise<AttestationProof | null> {
+async function getAttestationProof(forceRefresh = false): Promise<AttestationProof | null> {
   try {
-    const cached = localStorage.getItem(PROOF_KEY);
+    const cached = forceRefresh ? null : localStorage.getItem(PROOF_KEY);
     if (cached) {
       const proof = JSON.parse(cached) as AttestationProof;
       if (proof.expiresAt > Date.now() && Array.isArray(proof.chain) && proof.chain.length && proof.nonce) return proof;
@@ -99,6 +99,12 @@ function proofParams(proof: AttestationProof | null): URLSearchParams {
     params.set('n', proof.nonce);
   }
   return params;
+}
+
+/** Force a fresh attestation proof — used when a persisted stream URL expires. */
+export async function refreshNasheedProof(): Promise<URLSearchParams | null> {
+  const proof = await getAttestationProof(true);
+  return proof ? proofParams(proof) : null;
 }
 
 /** Fetches the signed catalog; falls back to the bundled list when offline. */
